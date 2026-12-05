@@ -1,0 +1,3037 @@
+avgDifficulty,avgRating,department,firstName,lastName,legacyId,numRatings,wouldTakeAgainPercent
+2.7,4.1,Theology,Erik,van Versendaal,2040326,21,75.0
+3.7,3.5,Chemistry,Mirtha,Navarro,3066342,13,71.4286
+1.6,4.1,English,Jon,Decker,1507568,8,87.5
+2.2,5.0,Performing Arts,Peter,Fanone,3117793,6,100.0
+3.8,2.9,Biology,Manus,Patten,1570740,121,44.8598
+4.6,4.0,Public Policy,Barbara,Schone,1661503,11,71.4286
+2.1,4.6,History,Darcy,Kern,1633075,7,0.0
+3.0,4.0,International Politics,Badar,Khan Suri,3107827,2,100.0
+2.0,4.0,Classics,Lingxin,Zhang,3043759,2,66.6667
+3.4,4.2,Classics,Marden,Nichols,2143812,19,90.0
+2.1,4.9,Judaic Studies,Anna,Sommer,2738926,12,100.0
+3.5,2.9,Psychology,Deborah,Stearns,989884,93,24.1379
+2.9,3.5,Foreign Service,Parina,Patel,1787706,65,55.5556
+1.2,4.8,English,Jessica,Batychenko,3038410,11,100.0
+3.5,4.6,Spanish,Alexandra,Alonso,2876150,8,88.8889
+2.7,1.5,Justice Studies,Marisa,Ensor,2659763,6,0.0
+4.7,4.0,Philosophy,Veronica,Padilla,3327490,3,50.0
+3.3,3.7,Economics,David,Burk,2627020,216,71.2963
+1.1,5.0,English,Daniel,Atherton,2840482,19,100.0
+3.0,5.0,Asian Studies,Alexander,Hammer,2979015,4,100.0
+2.3,2.0,Linguistics,Michael,Obiri-Yeboah,2742900,4,40.0
+4.0,2.0,Security Studies,Sara,Moller,3101061,1,0.0
+3.8,3.0,Biology,Ronda,Rolfes,407725,54,55.5556
+1.3,2.9,Justice Studies,Helal,Khan,3045007,13,42.8571
+2.9,4.3,Russian,Irina,Denischenko,2652981,8,77.7778
+2.8,4.3,History,Allan ,Tulchin,3136905,4,100.0
+2.7,4.3,Mathematics,Christopher,Barr,3164894,3,75.0
+2.7,3.2,Theology,Christopher,"Steck, S.J.",535227,87,55.2632
+4.2,2.7,Political Science,Irfan,Nooruddin,2668066,41,47.619
+4.0,2.2,Finance,Claire,Liang,2663449,23,20.8333
+3.7,2.2,History,Phoebe,Musandu,1995264,17,37.5
+3.6,4.6,Theology,Elizabeth,Antus,3067032,11,91.6667
+3.1,3.9,Government,Hans,Noel,912672,40,65.625
+3.9,3.6,French,Guillaume,Daumas,2204724,33,69.697
+3.4,2.3,History,Greg,Beaman,3081421,7,37.5
+4.3,2.3,Biology,Jesse,Meiller,2975476,6,42.8571
+1.7,3.0,Business,Tommy,Jones,3155309,3,66.6667
+3.7,1.3,English,Amani,Morrison,2701775,3,25.0
+3.7,3.5,Physics,Patrick,Johnson,1966299,81,60.2564
+3.2,4.3,Theology,Luke,O'Connell,1917436,74,82.3529
+3.1,3.4,History,Christine,Kim,592248,55,68.0
+2.8,4.8,Foreign Service,Noureddine,Jebnoun,2696044,18,89.4737
+1.6,4.7,French,Theavy,Din,3153251,7,100.0
+2.9,3.7,Mathematics,Erblin,Mehmetaj,1933944,97,65.8228
+3.0,4.2,Theology,Jonathan,Ray,908650,94,80.0
+4.0,4.0,History,Chandra,Manning,734903,53,85.1852
+3.5,4.1,Russian,George,Mihaychuk,402837,35,40.0
+3.7,5.0,Art History,Andrea,Gallelli Huezo,2491323,27,100.0
+1.2,5.0,English,Monica,Maxwell,2324496,19,95.0
+2.9,2.6,Anthropology,Brandon,Hunter-Pazzara,2905301,11,41.6667
+1.9,5.0,Spanish,Rahma,Maccarone,2868469,7,100.0
+1.3,3.3,Philosophy,Bennett,Knox,3156105,4,60.0
+0.0,0.0,International Studies,Jane,Komori,3486576,0,100.0
+0.0,0.0,Continuing & Prof. Studies,Joseph ,Billy,3162233,0,0.0
+3.8,4.0,History,Tommaso,Astarita,308814,119,58.5714
+3.0,2.7,Computer Science,Willis Addison,Woods,1703435,112,43.6782
+3.4,2.7,Economics,Juhee,Bae,3030553,93,39.7849
+2.2,3.6,Technology,Sonia ,Kaestner ,1959120,43,73.1707
+2.3,4.2,Japanese,Kevin,Doak,573883,39,84.8485
+1.8,4.6,English,Nathaniel,Bump,2736000,20,90.0
+3.1,3.5,Government,Eric,Langenbacher,133047,177,59.5238
+3.1,4.5,History,Meredith,McKittrick,848276,49,100.0
+3.3,2.8,Finance,Jennie,Bai,1936152,40,51.2821
+3.8,4.7,Business,Lee,Pinkowitz,150069,21,93.3333
+2.4,5.0,Biology,Lucy,Zipf,3103515,5,100.0
+1.0,5.0,Economics,Silvio,Rendon,5093629,1,50.0
+0.0,0.0,Catholic Studies,Vanessa,Corcoran,5130131,0,0.0
+0.0,0.0,Science Technology & Society,Jorge,Huete,3147288,0,100.0
+1.4,3.7,Anthropology,Laurie,King-Irani,1236302,41,68.9655
+2.2,4.6,Sociology,Brian,McCabe,1745962,28,95.0
+3.0,4.2,Geopolitics,Erik,Voeten,1321297,28,65.0
+1.3,4.9,Justice Studies,Anthony,Jenkins,2494580,28,89.2857
+2.2,4.0,Business,Michael,Borbacs,2439747,19,80.0
+2.8,3.0,Economics,Caue,Dobbin,2936152,18,42.1053
+2.1,4.9,Greek,Lamb,Ismini,1718310,13,100.0
+2.4,4.7,Science,Rod,Schoonover,2590691,11,90.9091
+2.5,4.5,History,Anna,Smelova,3112315,2,100.0
+0.0,0.0,Political Science,Killian,Clarke,3131896,0,100.0
+2.7,2.3,Sociology,Carla,Shedd,2840412,3,0.0
+1.4,4.6,English,Ellen,Gorman,776495,60,95.4545
+3.5,3.4,Economics,Rubina,Verma,2329221,54,64.8148
+2.5,3.8,Italian,Fulvia,Musti,314641,46,63.1579
+2.3,4.1,Theology,Annalisa,Butticci,2703622,37,76.3158
+2.8,3.5,Philosophy,Benjamin,Elzinga,2129284,32,48.3871
+3.0,3.5,Philosophy,Larry,Huebner,1360018,25,90.9091
+2.7,3.5,Medicine,Anca,Dragomir,1881775,21,63.1579
+4.0,2.8,Classics,Andrew,Merritt,2986795,13,64.2857
+2.7,4.6,Theology,Andrew,Litke,2794010,9,90.0
+3.3,4.4,Biology,Mun Chun,Chan,2778949,9,90.0
+2.3,4.9,Theology,Jason,Farr,2579489,8,100.0
+1.0,5.0,Film,Melissa,Bruno,2137362,1,100.0
+3.6,2.1,History,Maurice,Jackson,473763,38,16.6667
+3.8,4.2,Theology,Jacques,Berlinerblau,745260,47,75.0
+2.3,4.7,Theology,Erin,Cline,1351638,57,92.6829
+2.3,3.1,Sociology,Kathleen,Guidroz,1859683,43,42.8571
+0.0,0.0,English,Fatima,Jafar,5112878,0,100.0
+3.5,2.8,Philosophy,Christian,Golden,1037736,37,31.8182
+2.2,3.2,Humanities,Kwame,Otu,3044562,5,66.6667
+3.8,4.6,History,Abdullah ,Al Arian ,3008602,5,83.3333
+3.6,4.3,Biology,Anne,Rosenwald,940560,18,81.8182
+3.7,1.0,Theology,Sohaira ,Siddiqui,3043805,3,0.0
+5.0,5.0,Biology,Jessica,Jones,2588501,1,100.0
+2.8,4.1,Chemistry,Diana,Glick,483021,158,75.8621
+1.0,5.0,Health Care Studies,Carol,Day,1440383,5,100.0
+2.7,4.7,Languages,Nini,Li,3044904,3,100.0
+0.0,0.0,Government,Peter,Hamilton,3160760,0,-1.0
+2.7,4.5,Mathematics,Oded,Meyer,1513029,192,88.9655
+3.3,3.8,Computer Science,Mahendran,Velauthapillai,328550,39,75.0
+2.0,4.7,History,Victoria,Broadus,2706206,6,85.7143
+3.4,4.3,Theology,Peter,Folan,2548498,40,80.0
+3.1,3.4,Management,Ricardo,Ernst,1040682,28,65.3846
+2.4,4.7,Journalism,Ann,Oldenburg,2270729,26,88.8889
+2.1,4.6,Judaic Studies,Zion,Evrony,2692721,10,90.9091
+2.0,5.0,International Politics,Joseph,Sassoon,2220300,4,80.0
+2.0,5.0,Theology,Cristina,Batt,3164665,1,50.0
+3.5,4.9,Government,Elizabeth,Grimm,2766553,47,97.8723
+3.0,4.6,Psychology,Anna,Johnson,1787437,40,100.0
+3.6,3.6,Government,Michael,Bailey,805349,21,55.0
+2.2,5.0,History,Susan,Perlman,3014449,13,100.0
+2.8,4.3,Finance,Rory,Smith,2727614,6,85.7143
+2.3,4.0,Anthropology,Nejm,Benessaiah,2652137,18,88.8889
+3.3,2.8,Humanities,Brienne ,Adams,2912288,4,40.0
+2.7,3.1,Accounting,Vicki,Tang,705790,57,75.0
+4.0,2.8,Accounting,Wei,Tang,1935159,5,50.0
+1.8,4.8,Theology,Julia,Watts Belser,1876716,42,96.7742
+3.7,3.4,Theology,Julia,Lamm,743207,97,37.5
+3.5,4.1,Business,Kenneth,Sawka,2958351,8,55.5556
+2.0,5.0,Linguistics,Ethan,Wilcox,3063073,1,100.0
+3.2,3.0,Accounting,April,Nguyen,3044531,5,40.0
+3.1,2.5,Economics,Santiago,Couto,2752249,14,40.0
+4.0,5.0,Economics,Jeffrey,Huther,3164077,2,100.0
+3.5,3.3,Accounting,Karen,Kitching,2948390,17,47.0588
+1.5,5.0,International Politics,Kristie,Kenney,2594658,2,100.0
+2.9,3.9,Government,Jonathan,Ladd,747367,42,67.6471
+3.0,4.9,English,Nathan,Hensley,1761641,27,87.5
+1.5,4.5,Theology,Ayman,Shabana,2945548,4,80.0
+2.3,2.3,English,Leeann,Rudd,3123286,3,66.6667
+4.5,2.5,Foreign Service,Marie,Hallward-Driemeir ,3035244,2,0.0
+2.8,4.6,Linguistics,Cynthia,Gordon,2008435,10,90.0
+2.9,2.6,Accounting,Viktoriya,Zotova,2892557,18,44.4444
+2.8,4.4,English,David,Lipscomb,399578,61,90.2439
+4.4,3.6,History,Karine,Walther,1606233,10,55.5556
+3.3,4.3,History,Nefertiti,Takla,3094051,6,83.3333
+2.4,3.7,Women's Studies,April,Sizemore-Barber,2143878,20,66.6667
+3.0,3.9,History,Dagomar,Degroot,2096645,14,61.5385
+1.3,4.0,Theology,Otto,Hentz,483754,50,85.7143
+3.9,4.2,Government,William,Schlickenmaier,2646206,88,78.4091
+3.5,1.0,Nursing,Pamela,Bolton,2574686,2,0.0
+0.0,0.0,International Politics,Nola,Haynes,2863120,0,0.0
+3.2,3.5,Mathematics,John,Extejt,2647187,30,54.8387
+3.7,2.2,International Studies,Nita,Rudra,2334655,18,26.3158
+3.7,3.0,Government,Richard,Elliott,3127080,13,46.1538
+3.1,4.5,French,Jennifer,Boum Make,2558211,13,92.8571
+3.5,4.0,Business,J. Bradford,Jensen,1145367,10,88.8889
+3.1,4.1,Accounting,Yifang,Xie,2911625,10,81.8182
+4.0,5.0,Nursing,Rashmi ,Venkatesh  ,3082368,1,100.0
+3.9,4.6,Arabic,Hana,Zabarah,883459,21,25.0
+4.2,4.2,Arabic,Ghayda,Al Ali,1808478,19,84.6154
+2.9,4.9,Philosophy,Joel,de Lara,2945342,8,100.0
+1.7,5.0,Spanish,Iván,De La Pava,3163507,3,100.0
+2.1,4.2,Government,Alexander,Slaski,2868156,71,76.0563
+2.8,4.7,Justice Peace & Conflict,Elham,Atashi,1835973,44,92.3077
+2.1,4.6,Philosophy,Olufemi,Taiwo,2565211,21,95.2381
+1.7,5.0,Justice Studies,Brian,Noland,2717240,3,100.0
+3.0,4.0,Continuing Education,Dennis,Goulet,2994515,1,100.0
+3.3,2.3,Chemistry,Janeth,Presores,2245137,39,37.5
+3.1,4.3,English,Sarah,McNamer,830993,26,85.7143
+3.0,5.0,Health,Saad,Chaudhry,2819183,6,100.0
+2.6,4.9,Government,Joseph,Hartman,2192092,65,100.0
+2.9,4.9,Government,Desha,Girod,1517935,7,100.0
+2.3,5.0,Government,Arie,Kacowicz,2787268,3,100.0
+2.0,4.0,International Studies,Nader ,Hashemi ,2975723,4,60.0
+2.4,3.9,Biology,Angela,van Doorn,2653663,35,69.4444
+2.9,5.0,Chinese,Pei-Shan,Yu,2242762,18,100.0
+2.4,4.6,Italian,Donatella,Melucci,1581751,19,92.8571
+3.6,3.7,Economics,Pinar,Wilber,1996864,44,62.5
+4.0,2.8,Government,LaiYee,Leong,3147289,4,25.0
+3.0,4.5,Spanish,Sebastián ,Patrón Saade ,2971781,4,75.0
+1.0,5.0,English,Marisa,Koulen,3117976,3,100.0
+2.8,3.8,Government,Catherine,Lotrionte-Yoran,538430,30,66.6667
+1.9,5.0,Languages,Mohammad,Fakhreddine,2958398,7,100.0
+3.1,3.3,Philosophy,Joshua,Mitchell,14432,83,52.381
+0.0,0.0,Humanities,Leah,Buchman,3008832,0,0.0
+4.3,2.9,Chemistry,Christian,Wolf,619417,41,52.1739
+4.8,1.6,Chemistry,Nag,Gavvalapalli,2549064,30,12.9032
+3.6,4.2,Biology,Dan,Isaac,2447959,12,84.6154
+3.8,2.3,French,Stella,Cohen-Scali,373581,83,20.8333
+2.0,2.8,Journalism,Rebecca,Sinderbrand,3132872,4,50.0
+3.3,3.2,Music,Robynn,Stilwell,596654,38,33.3333
+3.0,3.6,Psychology,W. Gerrod,Parrott,405666,111,63.9344
+2.4,3.8,Psychology,Kostadin,Kushlev,2401772,26,74.0741
+2.8,4.0,Theology,Michael,Slater,1343613,91,58.6207
+2.0,5.0,Art History,Ariel,Kline,3155376,1,50.0
+2.0,5.0,Science Technology & Society,Rowan,Ellis,5050460,1,100.0
+1.9,4.6,International Studies,Mark,Giordano,1845731,123,91.4894
+3.7,4.0,Economics,Alan,Bester,2596814,92,81.5217
+2.4,3.9,International Studies,Jonathan,Brown,1505955,51,75.0
+2.6,4.5,Mathematics,Nicole,Meyer,2243502,45,84.4444
+2.8,4.0,Anthropology,Sylvia,Onder,1029721,39,57.8947
+3.6,4.2,Anthropology,Arjun,Shankar,2649621,24,72.0
+2.8,4.7,Spanish,Tatevik,Gevorgyan,2790791,21,95.4545
+2.8,4.1,Arabic,Rochelle,Davis,809208,17,66.6667
+2.3,4.9,Mathematics,Matthew,Hawks,3052602,14,100.0
+2.0,4.8,Theology,Hallah,Attallah,2957069,11,100.0
+2.0,4.2,Journalism,Saeed,Ahmed,2908259,6,71.4286
+3.5,5.0,Spanish,Allison,Goldman,3088689,4,100.0
+2.7,2.7,History,Rebecca,Andrews,3106152,3,25.0
+3.0,4.5,Political Science,Marie,van den Bosch,3101917,2,100.0
+4.0,1.0,Biochem.  Molecular Biology,Hakima,Amri,2109122,2,0.0
+0.0,0.0,Arabic,Fida,Adely,2463780,0,100.0
+1.6,3.6,Political Science,Lydia,Brown,2667624,11,66.6667
+4.6,1.8,Finance,Janet,Gao,2841741,15,20.0
+2.5,4.6,Spanish,Monica,Simorangkir,1474050,37,93.75
+4.1,4.4,African-American Studies,Rosemary,Ndubuizu,2299572,25,88.0
+3.1,3.4,Theology,Kerry,Danner-Mcdonald,1582555,100,53.9474
+4.0,3.1,Chemistry,Angel,De Dios,2916302,10,70.0
+3.4,4.9,Security Studies,Kenneth,Pollack,2713003,7,87.5
+1.9,4.7,Management,Renee ,Kathawalla,2904698,22,100.0
+4.1,2.3,Computer Science,Nazli,Goharian,1879652,26,26.087
+2.3,4.5,Theology,Lauve,Steenhuisen,202826,152,97.5
+3.3,2.6,Biology,Martha,Weiss,585392,34,28.5714
+3.7,3.1,Chemistry,Ronald B,Davis,1366856,30,64.0
+1.8,3.9,Philosophy,Laura,Bishop,2561260,12,83.3333
+2.6,4.8,French,Patrick,Laude,372261,16,100.0
+4.0,4.6,Health Science,Theodore,Nelson,1902871,53,92.0
+2.6,5.0,Medicine,Lakshmi,Krishnan,2762657,9,100.0
+3.0,4.6,Music,Benjamin,Harbert,1581655,34,80.0
+2.3,5.0,Music,Russell,Weismann,2794869,7,100.0
+4.0,3.0,Continuing & Prof. Studies,Jorhena ,Thomas,3018500,2,0.0
+3.5,4.9,Theology,Erika,Seamon,1660099,14,100.0
+0.0,0.0,Humanities,Tim,Bartley,3067037,0,100.0
+3.4,4.7,Classics,Charles,McNelis,263494,58,95.6522
+3.0,3.3,English,Maureen,Corrigan,380593,50,60.0
+3.1,3.0,Philosophy,Sean,Aas,2582808,33,44.1176
+2.4,3.5,Government,Katherine,Marshall,942284,13,55.5556
+2.6,4.5,Theology,Matthew,Eaton,2958497,11,83.3333
+2.7,4.7,Government,Andrew,Gibson,3095117,6,100.0
+3.7,3.3,International Studies,Dale,Murphy,549183,24,35.2941
+2.5,4.0,Fine Arts,B. G.,Muhn,2135666,2,33.3333
+3.0,5.0,Science Technology & Society,Laura,DeNardis,4470376,1,100.0
+0.0,0.0,International Business,Mario,Ramirez,3155678,0,100.0
+2.3,4.2,French,Nezha,Erradi,2643957,28,89.2857
+3.2,4.3,Philosophy,Clark,Donley,2366820,39,71.7949
+1.6,4.7,English,Phil,Sandick,2452375,34,94.2857
+4.2,2.6,Biology,dylan ,Audette,2893127,21,28.5714
+1.9,5.0,Mathematics,Zeiad,Hassoun,3058008,9,100.0
+3.0,2.5,Philosophy,William,Sullivan,3153143,2,33.3333
+3.2,3.6,Economics,Ian,Gale,271108,74,70.0
+2.0,4.1,Theology,Ori,Soltes,441546,73,65.2174
+3.2,3.5,History,Erick,Langer,176666,46,65.2174
+1.9,4.3,Philosophy,Adam,Jurkiewicz,2696483,21,81.8182
+3.6,4.0,Science,Cynthia,Wei,2419508,70,68.4932
+2.5,4.6,Business,Emisa,Nategh,2735326,67,91.1765
+3.0,3.7,Business,Bonnie,Montano,593705,62,77.4194
+3.5,3.9,Finance,Vladimir,Mukharlyamov,2365770,37,71.0526
+3.3,2.8,International Studies,Margaret,Baker,1527214,6,100.0
+3.1,4.1,Government,Michele,Swers,323774,67,82.5
+3.3,3.4,Philosophy,Karen,Stohr,199839,63,60.0
+2.9,4.1,Public Policy,Eva,Rosen,3016570,10,81.8182
+1.6,5.0,Humanities,B. Niles,Tomlinson,1426605,62,100.0
+2.0,4.8,Korean,Bokyung,Mun,2202835,28,92.8571
+2.7,4.9,Government,Amanda,d'Urso,3051180,10,100.0
+3.1,4.3,Government,Mark,Fisher,2502478,36,88.8889
+2.8,4.6,Women's Studies,Tricia,Hoefling,2910811,16,87.5
+4.2,2.5,Education,Sabrina,Wesley-Nero,2638865,14,21.4286
+3.4,4.5,Economics,Jeffrey,Franks,2972654,13,92.3077
+2.2,5.0,Spanish,Jhon,Gonzalez Lindarte,3045939,10,100.0
+3.6,3.3,Economics,Mary,Bronson,3057753,9,33.3333
+2.5,5.0,Government,Sarah ,Mucha,2939135,6,100.0
+1.8,4.0,Humanities,Tad,Howard,1507510,4,0.0
+2.8,4.3,History,Emily,Matson,3131827,4,75.0
+5.0,4.0,Economics,Callum,Jones,3282259,1,100.0
+1.8,4.7,Religion,Mehmet,Sayilgan,1861415,65,96.7213
+2.7,4.5,History,Adam,Rothman,521511,61,94.1176
+2.7,3.9,Mathematics,Maryam,Yashtini,2354718,44,65.9091
+3.4,2.6,Business,Amrita,Kundu,2724898,31,38.7097
+3.0,4.3,Finance,Matthew,Cypher,1952101,25,83.3333
+2.2,4.1,Business,Sahar,Akhtar,2913979,21,76.1905
+3.0,4.1,Marketing,Michael,ODonnell,2561190,20,80.0
+3.5,3.1,Not Specified,Turan,Bali,1708206,13,27.2727
+3.0,3.1,Women's Studies,Brady,forrest,2527524,12,50.0
+2.4,3.1,Philosophy,Justin,Tosi,2962624,9,44.4444
+1.3,3.8,Management,Shye,Gilad,2745853,8,62.5
+3.5,4.8,Economics,Juan,Riaño,2974876,4,100.0
+1.0,4.5,Management,Greg,Frazier,2776993,4,100.0
+1.3,4.3,Women's Studies,Ashley,Daniels,2785529,3,100.0
+0.0,0.0,Nursing,Omar,Aljawfi,3164506,0,-1.0
+3.0,3.8,Theology,Frederick,Ruf,384006,138,65.6716
+2.8,4.6,English,Angelyn,Mitchell,429193,19,87.5
+3.2,5.0,Computer Science,James,Hickman,3039329,5,100.0
+3.2,3.6,Economics,Arik,Levinson,212290,210,63.2353
+2.6,4.6,Classics,Catherine,Keesling,371205,53,85.7143
+2.4,4.9,Italian,Louise,Hipwell,1046632,40,100.0
+2.0,4.3,Biology,William,Hahn,1305029,28,78.9474
+3.9,3.4,Mathematics,Daniel,Cuzzocreo,2858153,20,60.0
+3.2,5.0,Government,Elizabeth,Grimm-Arsenault,1544392,14,100.0
+1.8,4.2,Marketing,Ziwei,Cong,2852247,12,83.3333
+4.1,3.7,Finance,Quentin,Dupont,2741715,9,66.6667
+3.2,3.8,Literature,Ian,Almond,2763242,5,60.0
+3.5,3.9,Accounting,Kirsten,Anderson,35201,82,83.3333
+2.8,4.3,Mathematics,Michael,Raney,1044881,76,85.0
+2.6,5.0,Accounting,Ross,Cooper,3039793,32,100.0
+2.5,4.9,Theology,Christine,Trotter,2948834,30,96.7742
+2.4,1.7,Management,Travis,Elliot,3142767,17,17.6471
+2.0,3.2,Women's Studies,Jaime,Madden,2187646,10,50.0
+3.6,2.6,Science,Victoria,Gunderson,2562325,8,37.5
+2.9,3.9,Accounting,Seyoung,Park,2972992,7,100.0
+2.8,3.5,Spanish,Lina,Angulo Amaya,2968443,6,66.6667
+2.7,4.7,Science Technology & Society,Rebecca,Helm,2912688,6,83.3333
+1.8,5.0,Music,Frederick,Binkholder,2867532,4,100.0
+2.8,5.0,Business,Ivana,Katic,3099794,4,100.0
+3.0,1.0,Latin American Studies,Elcior,Santana,2169416,2,0.0
+4.2,3.3,History,Alison,Games,320189,52,37.037
+3.2,3.8,Government,Joshua,Cherniss,1933934,46,69.0476
+2.4,4.0,History,Erica,Lally,3117585,7,85.7143
+3.6,4.7,Hebrew,Meital,Orr,2223818,47,91.6667
+2.5,4.6,English,Christopher,Shinn,1305546,46,87.5
+3.6,3.4,History,Christopher,Stolarski,2661109,36,59.4595
+3.1,4.6,History,Mustafa,Aksakal,1889242,34,93.9394
+2.7,4.7,Chinese,Fei,Ren,1508064,17,100.0
+3.5,4.9,Health Administration,John,Kraemer,1492878,13,100.0
+2.7,3.2,Mathematics,Xin,Li,2982999,6,83.3333
+3.3,2.7,Women's Studies,Erin,Kilbride,3155340,3,33.3333
+1.3,4.7,Music,Calvin,Evans,3164138,3,66.6667
+3.5,2.5,Economics,Ignacio,Presno,3164460,2,50.0
+3.0,5.0,English,Aia,Yousef,3014237,1,100.0
+2.3,4.7,English,Rebecca,Tarsa,2316159,37,91.8919
+2.8,4.9,Chinese,Li Hong,Huang,986018,37,100.0
+2.4,3.9,Philosophy,Mark,MacCarthy,927630,13,100.0
+2.1,4.9,International Studies,Sinan,Ciddi,2188224,10,100.0
+2.0,4.6,Management,Charles,Dorison,3007340,10,100.0
+2.4,5.0,History,Darragh,Gannon,2898428,9,100.0
+2.9,4.7,Health Science,Jan,Larocque,1802833,9,100.0
+2.1,3.9,Government,EJ,Dionne,912665,8,80.0
+2.0,4.7,Humanities,Firat,Oruc,1856437,5,80.0
+0.0,0.0,Mathematics,Christopher,Irving,3145268,0,50.0
+0.0,0.0,Economics,Giovanni,Trovato,3166563,0,0.0
+3.3,4.6,History,Amy,Leonard,284572,59,86.3636
+2.9,2.7,Mathematics,Haitao,Fan,490071,52,82.3529
+3.3,4.2,English,Christine,So,492082,39,85.7143
+4.1,2.7,Chemistry,Milena,Shahu,1305570,34,64.7059
+2.6,4.3,Mathematics,Sara,Gharahbeigi,2093928,34,93.1034
+3.0,4.3,Studio Art,Roberto,Bocci,1327509,24,93.75
+3.6,4.0,English,Lindsay,Kaplan,587184,23,81.8182
+2.7,3.9,Physics,Daniel,Blair,1042849,18,92.8571
+2.1,3.7,Justice Studies,Eli,McCarthy,1721328,14,72.7273
+1.8,4.9,Religion,Ray,Kim,2958546,12,100.0
+1.9,4.0,Linguistics,Meri,Wimberly,2755386,7,71.4286
+3.0,3.7,Biology,Jeanetta,Floyd,2921070,6,71.4286
+1.4,4.2,French,Laurel,Iber,3155315,5,66.6667
+3.2,4.6,Psychology,Casey,Brown,2912740,5,85.7143
+3.0,5.0,Accounting,Mark,Rouchard,2647451,3,100.0
+2.5,5.0,Fine Arts,Nataliya ,Gurshman,3094485,2,100.0
+3.0,5.0,History,Emma,Moesswilde,3036848,1,100.0
+0.0,0.0,Women's Studies,Carla,Koppell,3166814,0,-1.0
+0.0,0.0,History,Kelsey,Moore,3164602,0,100.0
+2.2,3.8,Italian,Giuseppe,Tosi,273443,43,76.1905
+2.0,4.5,Justice Studies,Deepa,Iyer,3099152,6,83.3333
+0.0,0.0,Government,Rebecca,Johnson,942299,0,100.0
+4.1,4.4,Government,Diana,Kapiszewski,1984312,19,82.3529
+3.2,4.9,History,Elizabeth,Cross,2476295,17,100.0
+2.3,4.6,Physics,Leanne,Doughty,2524110,11,91.6667
+1.7,5.0,Music,Derek,Baron,3112317,3,100.0
+1.9,4.7,Chemistry,Michelle,Bertke,2589490,18,100.0
+3.8,3.3,Sociology,Becky,Hsu,1667836,12,41.6667
+3.2,4.4,Biology,Isaac,Cervantes Sandoval,2904287,5,83.3333
+3.0,1.0,Sociology,Alyssa,Newman,2903569,3,0.0
+2.5,4.4,Psychology,Andrea,Bonior,1222996,66,85.1064
+3.4,3.5,History,Gregory,Afinogenov,2359021,21,59.0909
+2.9,4.6,Spanish,Martina,Thorne,2366938,18,89.4737
+2.9,4.9,Biology,Blythe,Shepard,2361085,7,100.0
+1.3,4.3,Mathematics,Ojonugwa,David,3132116,3,100.0
+2.5,4.0,Arabic,Ahmad,Alqassas,2620944,2,100.0
+0.0,0.0,English,Peggy,Lee,3161664,0,0.0
+0.0,0.0,Continuing & Prof. Studies,Elena,Bailey,3162240,0,100.0
+3.2,3.6,History,Aviel,Roshwald,315741,44,65.3846
+2.8,4.1,Psychology,Dick,Dubbelde,2952601,21,77.2727
+2.5,5.0,Theology,Kim,Daniels,2764863,2,100.0
+3.5,4.2,History,David,Collins,618610,61,88.0
+4.2,3.0,Computer Science,Bala,Kalyanasundaram,672182,15,37.5
+3.0,4.2,International Business,Lindsay,Oldenski,1432743,11,100.0
+3.6,2.2,Education,Toby,Long,2700126,5,20.0
+3.0,4.0,Spanish,Leopoldo,Gonzalez Barajas,2880811,4,80.0
+3.7,4.3,French,Milena,Santoro,775783,47,71.4286
+3.5,2.4,Computer Science,Jami,Montgomery,1649288,44,28.125
+3.5,2.9,Economics,Mark,Huggett,315749,34,31.8182
+0.0,0.0,Political Science,Matthew,Levitt,3076430,0,0.0
+3.7,3.6,Economics,Fuad,Hasanov,1897685,61,69.2308
+2.5,4.3,Theology,Min-ah,Cho,2527990,81,79.0123
+2.7,4.3,Mathematics,David,Caraballo,203001,50,50.0
+2.4,4.8,Philosophy,Molly,Wilder,2327484,26,96.2963
+2.1,4.9,English,Andrew,Gretes,2788837,13,92.8571
+2.5,5.0,Literature,Andrew,Gretes,2864937,2,66.6667
+3.5,3.0,Government,Maraam,Dwidar,2971905,37,52.6316
+1.5,5.0,International Studies,Shenila,Khoja-Moolji,2949765,15,100.0
+1.8,5.0,Spanish,Julia,Tendero-Vicente,3136081,4,100.0
+3.0,2.7,Biology,Leslie,Ries,2243087,3,25.0
+2.0,5.0,African-American Studies,Lamonda,Horton-Stallings,3049024,2,100.0
+4.0,2.3,Biology,Matthew,Hamilton,796471,44,25.0
+2.5,4.3,Physics,Andrea,Carosso,3070603,10,81.8182
+3.4,3.8,Philosophy,William,Blattner,484925,86,78.5714
+3.0,4.7,History,Joseph,McCartin,775870,47,88.4615
+4.0,4.4,Government,Brian,Kritz,942292,8,50.0
+1.1,5.0,Theology,Andrew,Wadsworth,3003546,7,100.0
+2.3,4.6,Spanish,Molly,Borowitz,2619728,7,87.5
+2.3,5.0,Languages,Johann,Le Guelte,2960318,6,100.0
+2.9,4.5,Theology,Tod,Linafelt,376328,95,77.3585
+1.5,4.8,Philosophy,Sherry Ya-Yun,Kao,2550603,37,97.2973
+3.4,4.3,Chinese,Di,Qi,1902340,24,75.0
+3.4,4.4,Mathematics,Sivan,Leviyang,1323410,20,90.0
+2.9,4.0,Spanish,Alfonso,Morales Front,1019779,13,88.8889
+3.0,5.0,International Politics,Bulelani ,Jili,3126524,6,100.0
+3.2,4.8,Computer Science,Clay,Shields,489262,59,100.0
+3.2,4.0,Linguistics,Amir,Zeldes,2314220,6,85.7143
+3.1,4.6,Government,Kathleen,Smith,747357,12,100.0
+2.3,4.3,Theology,Alan,Mitchell,246674,85,83.7838
+2.1,5.0,English,Lindsey,O'Neil,2829481,17,100.0
+3.1,2.9,Government,Mehran,Kamrava,2655469,10,45.4545
+1.0,4.5,Anthropology,Rogaia,Abusharaf,2772278,2,100.0
+4.0,3.0,Journalism,Molly,O'toole,3151020,1,0.0
+4.0,5.0,Science Technology & Society,Megan,Lickley,2912689,1,100.0
+2.0,5.0,International Studies,Diana,Rayes,3162353,1,100.0
+3.0,3.6,Psychology,Yulia,Chentsova-Dutton,1115578,38,64.2857
+2.5,4.1,Continuing & Prof. Studies,Richard,Marianos,2669240,24,80.0
+2.6,5.0,Film,Elyse,Kelly,2610179,7,100.0
+0.0,0.0,Health,Jennifer,Bouey,3097932,0,100.0
+0.0,0.0,Continuing & Prof. Studies,John,Kavanagh,2910786,0,100.0
+3.4,4.2,Accounting,Xiaoli,Tian,2313241,37,84.2105
+3.4,2.8,Economics,Cao,Dan,1492939,24,36.0
+3.5,4.1,Finance,Kelly,Sewell Nagel,2887020,8,88.8889
+3.5,4.3,Economics,Mitch,Kaneda,14434,78,72.2222
+2.3,4.4,English,Sherry,Linkon,2495762,13,85.7143
+4.6,3.3,Chemistry,Kevin,Holman,480968,67,55.5556
+3.6,3.9,History,Stefan,Zimmers,323766,87,58.3333
+2.9,3.1,Theology,Ariel,Glucklich,615964,44,33.3333
+1.3,4.5,Korean,Min Koo ,Choi,1953578,29,80.9524
+1.8,4.8,French,Peter,Janssens,1644231,23,94.1176
+3.1,4.7,History,Timothy,Newfield,2329863,18,94.4444
+3.3,2.3,History,Calla,Cameron,2708151,12,33.3333
+2.6,4.3,History,Tariq,Ali,2688633,8,87.5
+3.1,3.7,Chemistry,Song,Gao,2993133,21,66.6667
+3.6,3.0,Women's Studies,Safoura,Nourbakhsh,2434414,20,50.0
+3.2,4.1,Psychology,Adam,Green,1673770,18,72.7273
+3.1,3.4,History,Mike,Amezcua,2658813,10,60.0
+1.9,5.0,Religion,Ryann,Craig,2646951,9,100.0
+3.2,5.0,Spanish,Rachel,Milito,3008155,6,100.0
+4.1,3.0,Economics,Garance,Genicot,777597,39,44.0
+2.4,4.8,Spanish,Linxi,Zhang,3120490,8,100.0
+2.5,4.3,Theology,William,Boyce,3148002,4,50.0
+2.9,3.9,Marketing,Michael,O'Donnell,2649006,17,76.4706
+3.2,4.7,Theology,Paul,Elie,2219088,27,96.2963
+1.8,4.9,English,Schuler,Benson,2865172,13,100.0
+3.1,3.7,Biology,Dail,Chapman,2778945,18,83.3333
+3.5,4.4,Physics,Amy,Liu,413509,11,87.5
+2.0,4.6,French,Iris,Smorodinsky,1235486,48,91.3043
+2.6,4.2,Health,Myriam,Vuckovic,2204508,11,90.9091
+3.0,4.3,Philosophy,David,Lindeman,2674555,32,84.375
+2.6,4.8,Nursing,Carol,Taylor,2099002,9,100.0
+3.5,5.0,Finance,Matthew,Baron,3140271,6,100.0
+3.2,4.9,Finance,Francesco,D'Acunto,3080510,11,100.0
+2.1,5.0,Theater,April,Brassard,3112262,12,100.0
+3.8,4.9,Public Policy,Ning,Leng,2584350,9,100.0
+3.4,3.2,Business,Eric,Petrosinelli,3154203,5,60.0
+1.5,3.0,Public Policy,Wouter,van Acker,3027236,2,50.0
+4.3,4.0,Government,Marc,Busch,940518,76,71.4286
+1.1,4.8,Fine Arts,Scip,Barnhart,940554,14,100.0
+4.3,2.4,Economics,Emily,Nix,3085747,8,37.5
+1.2,4.8,Government,Patrick,McSweeney,3095119,5,100.0
+3.5,3.6,Theology,Paul,Heck,503499,50,25.0
+4.3,2.8,Theology,Jamall,Calloway,3092472,36,36.1111
+2.6,4.9,Judaic Studies,Ofra,Amihay,1974799,5,100.0
+4.0,3.3,English,John,Glavin,356454,37,72.7273
+2.0,4.7,Theology,Kathleen,Bonnette,2745253,23,91.3043
+3.0,4.2,English,Brian,Hochman,1721025,18,85.7143
+2.5,5.0,Latin American Studies,Michael,Shifter,2954641,4,100.0
+2.4,4.8,Art History,Barrett,Tilney,410440,64,100.0
+2.5,4.7,Classics,Josiah,Osgood,180982,44,100.0
+3.0,2.7,Government,Daniel,Brumberg,747363,24,53.8462
+4.3,2.8,History,Wang,You,3144514,12,25.0
+4.0,5.0,International Politics,Chuck,Rosenberg,2760385,3,100.0
+2.6,4.6,Business,David,Ahlstrom,1313756,16,100.0
+2.0,5.0,Linguistics,Jack,Pruett,3045067,1,100.0
+3.0,5.0,Arabic,Mohamed,Lamallam,3054812,4,100.0
+3.4,3.4,Theology,Brandon,Dotson,2204758,39,53.8462
+1.0,5.0,Women's Studies,Sara,Paiva,3138549,1,100.0
+1.9,4.9,Korean,Aimee,Lee,2733657,7,100.0
+3.3,5.0,Business,Justin,Smith,2950125,4,100.0
+3.0,4.0,Business,Travis,Elliott,3134241,1,0.0
+2.0,4.9,Finance,Alberto,Rossi,2703219,7,100.0
+2.3,5.0,Mathematics,Jeffrey,Kurtz,2972098,3,100.0
+3.0,5.0,Languages,Wafadar ,Hussain,3065889,1,100.0
+4.4,4.2,Nursing,Berta,Emily,1878436,20,72.2222
+3.3,2.0,Political Science,Lynda,Iroulo,2916180,3,0.0
+2.0,5.0,Spanish,Luis,Toquero Perez,3126830,1,100.0
+2.0,3.5,Languages,Zhongya,Liu,2971048,2,50.0
+3.8,3.6,Computer Science,Marcus,Maloof,430306,43,53.3333
+4.6,1.1,Nursing,Elissa,Carney,2199895,9,0.0
+3.1,1.5,Asian Studies,Robert,Wang,2174161,19,5.2632
+2.4,5.0,Languages,Kumi,Sato,495904,46,100.0
+3.3,4.1,Science Technology & Society,Theresa,Sabonis-Helf,1761781,28,70.8333
+2.3,4.8,French,Aaron,Emmitte,1952825,54,92.0
+2.3,4.6,Government,Lahra,Smith,915975,42,91.6667
+3.0,3.3,History,Gabor,Agoston,906913,87,60.4651
+3.4,4.1,Computer Science,Calvin,Newport,2078106,17,88.2353
+3.6,4.3,Government,Charles,King,269820,98,81.8182
+2.9,3.6,Philosophy,David,Shope,2960022,27,62.963
+4.2,5.0,Chinese,Kyle,shernuk,2917774,5,100.0
+3.8,4.7,Classics,Alexander,Sens,310532,29,100.0
+4.9,1.1,Mathematics,Farshid,Farshid Abadizaman,2999466,14,0.0
+2.2,4.8,International Studies,Jonathan,Lincoln,2863657,5,100.0
+3.5,4.0,Government,Zenobia,Chan,3152156,2,0.0
+2.4,3.7,Philosophy,Quill,Kukla,1583987,33,72.0
+3.0,5.0,Business,Timothy,DeStefano,2909936,1,100.0
+1.0,2.5,Theology,Stephen,Murray,3093399,4,50.0
+2.8,4.9,Biology,Alexandra,DeCandia,2765548,16,100.0
+4.0,1.0,Nursing,Lorna,Woodhall,3138692,1,0.0
+3.5,4.1,History,Toshihiro,Higuchi,2205807,35,74.2857
+3.2,2.6,International Politics,Amanda,Pinheiro,3097400,5,40.0
+2.0,4.9,International Politics,Alan,Tidwell,784490,38,100.0
+3.0,5.0,International Politics,Molly,McKew,3008188,2,100.0
+3.7,4.3,Military Science,James,Morningstar,1543470,6,83.3333
+3.2,4.0,English,Rebecca,Boylan,992333,51,78.125
+3.3,4.1,Government,Keir,Lieber,1438415,45,77.1429
+2.7,4.4,Government,Richard,Boyd,1073355,66,87.037
+2.3,4.7,International Business,Charles,Skuba,1072160,52,100.0
+2.5,3.2,Women's Studies,Donna,Brazile,489452,32,33.3333
+2.9,4.2,Business,Dennis,Quinn,1031991,22,100.0
+2.9,4.3,Psychology,Rebecca,Ryan,1429044,21,71.4286
+2.4,3.5,Philosophy,Alisa,Carse,284579,68,78.9474
+3.1,3.1,Economics,Jonathan,Ostry,2820431,61,52.459
+2.1,4.1,Women's Studies,You-Me,Park,585130,42,100.0
+4.3,4.2,Foreign Service,Karl,Widerquist,1350013,17,64.7059
+3.2,4.3,International Business,David,Dunahay,1971014,16,86.6667
+3.3,4.0,Business,Reena,Aggarwal,1012084,8,85.7143
+3.8,4.3,Literature,Victoria,Googasian,3014560,6,83.3333
+2.5,4.0,Economics,Sharat ,Ganapati,2914199,2,100.0
+3.1,3.6,Economics,Behzad,Diba,44345,102,46.3415
+2.9,3.9,Theology,Francisca,Cho,540083,42,53.8462
+3.0,3.6,Computer Science,Raymond,Essick,2410990,42,71.4286
+2.9,4.6,Economics,Shareen,Joshi,1267740,39,91.3043
+3.2,2.8,English,Mark,McMorris,378070,28,50.0
+2.0,4.9,Philosophy,Andy,Sullivan,3068904,11,100.0
+3.2,3.6,English,Molly,Chehak,2872214,5,20.0
+3.2,4.2,Government,Marc,Howard,989703,29,94.1176
+5.0,1.0,Foreign Service,Wesley,Joe,3155725,1,0.0
+1.8,4.4,Anthropology,Amrita,Ibrahim,2143273,42,90.2439
+1.5,4.8,Theater,Christine,Evans,2014188,15,100.0
+1.0,4.0,English,Heather,Steffen,3089131,2,100.0
+3.5,3.0,Linguistics,Heidi,Getz,3150101,2,50.0
+2.0,5.0,Anthropology,Melinda,González,3064970,1,100.0
+3.4,3.8,Italian,Nicoletta,Pireddu,772082,25,47.0588
+2.3,4.7,English,Stacy,Day,2585426,15,85.7143
+1.9,5.0,Studio Art,Marissa,Stratton,2918324,9,100.0
+2.2,4.8,Business,Jeff,Reid,2445644,6,83.3333
+3.4,4.5,Psychology,Abigail,Marsh,1121766,62,83.3333
+2.8,4.3,English,Libbie,Rifkin,489863,45,81.25
+3.3,4.1,Theology,Stephen,Wilson,2218273,39,71.7949
+2.3,3.3,Political Science,John,Griffin,2960044,24,45.8333
+2.3,4.9,Theology,Andrew,Prevot,2961607,22,90.9091
+3.4,2.5,International Politics,Kris,Inman,2226346,16,37.5
+2.1,4.8,Mathematics,Urshila,Choubal,2969869,15,93.3333
+3.3,4.1,Government,Mark,Richardson,2699184,15,73.3333
+3.8,4.2,Spanish,Sacramento,Roselló-Martínez,2942732,12,91.6667
+2.2,4.7,Linguistics,Sue,Lorenson,475656,41,100.0
+2.8,5.0,French,Joseph,Johnson,2441258,22,100.0
+2.4,3.7,Marketing,Karthik,Easwar,1882383,15,66.6667
+2.9,4.2,Italian,Francesco,Ciabattoni,1491328,13,85.7143
+2.0,5.0,International Politics,Pauliina,Patana,3005244,5,100.0
+3.8,3.6,Health Science,Joe,Garman,1444365,33,50.0
+2.5,2.7,Mathematics,Paul,Kainen,388701,20,0.0
+2.8,4.4,Art History,Michelle,Wang,1509485,12,80.0
+3.8,2.4,Philosophy,Nancy,Sherman,494118,44,7.1429
+2.4,4.1,Fine Arts,Evan,Reed,592507,23,100.0
+2.0,5.0,Linguistics,Saurav,Goswami,3002626,3,100.0
+2.8,4.4,Philosophy,Tom,Mulherin,1776757,41,76.0
+3.2,4.9,Classics,Claire,Catenaccio,2646894,37,94.5946
+3.6,2.6,English,Robert,Patterson,1526535,28,33.3333
+2.0,5.0,Philosophy,Jeremy,Koons,3154283,2,100.0
+3.5,3.0,Government,Marilyn,McMorrow,521780,65,48.7179
+2.8,2.8,Economics,Matthew,Canzoneri,756419,46,42.8571
+2.4,4.1,Languages,Farima,Mostowfi,436470,44,91.6667
+2.6,3.3,Business,Erjona,Prifti,2404013,28,50.0
+2.3,4.6,Spanish,Sophie,Heller,2418068,22,86.3636
+3.2,3.3,Management,Jennifer,Logg,2520664,17,52.9412
+2.6,4.1,Classics,Justin,Haynes,2635303,10,80.0
+1.3,4.5,English,Nicholas,Seifert,2876152,6,83.3333
+2.8,4.8,Spanish,Jorge,Ramos,2703399,4,100.0
+3.0,3.8,History,Jakob,Burnham,2913203,4,50.0
+5.0,2.0,Economics,Daniel,Rappoport,3155446,1,0.0
+2.6,4.3,French,Susanna,Lee,492676,24,81.8182
+2.6,4.8,French,Anne,O''Neil-Henry,1718258,14,100.0
+2.2,3.7,Nursing,Sarah,Vittone,1281271,5,100.0
+2.0,5.0,English,Kelly,Coyne,2975691,2,100.0
+3.0,4.0,History,Denise,Ho,3089696,1,100.0
+2.5,4.0,Theology,Stephen,Fields,267457,77,81.8182
+1.9,4.3,English,Lisbeth,Fuisz,1097245,35,84.2105
+4.2,2.3,Theology,Steven,Gertz,2716327,22,18.1818
+3.6,4.2,European Studies,Diana,Dumitru,2969337,11,81.8182
+3.8,2.9,Chemistry,Steven,Metallo,1520071,8,62.5
+2.7,5.0,Spanish,Julia ,Alexandrakis,3040963,3,100.0
+4.7,4.0,Biology,Steven,Singer,2589021,3,66.6667
+2.8,4.2,Asian Studies,Charles,Udomsaph,1874621,24,80.0
+4.1,2.6,Science,Jason,Tilan,1915083,20,35.2941
+1.7,4.8,English,Elizabeth,Catchmark,3085314,6,100.0
+3.3,4.4,Accounting,Reining,Petacchi,2255138,15,80.0
+2.4,2.6,Foreign Service,Aqil,Shah,3039672,8,37.5
+2.2,4.3,Marketing,Ronald,Goodstein,940593,21,75.0
+2.9,5.0,Spanish,Leah,Metzger,3008150,7,100.0
+2.0,4.3,Theology,Akintunde,Akinade,120643,33,100.0
+2.6,3.6,Psychology,Rachel,Barr,278874,33,85.7143
+3.3,4.3,Mathematics,Zhe ,Liu,2963916,9,88.8889
+2.3,4.9,Justice Studies,Sheherazade,Jafari,2585037,8,100.0
+2.6,3.6,History,Michael,Douma,2707537,8,62.5
+1.0,5.0,Spanish,Julia,Vicente,3128434,1,100.0
+2.7,4.7,Art History,William,Bourland,2819791,3,100.0
+3.4,3.7,History,Osama,Abi-Mershed,304533,76,48.1481
+3.4,2.5,Management,Harvey,Iglarsh,789544,73,38.0
+2.6,4.7,Music,Anthony,Del Donna,480845,49,88.4615
+3.0,5.0,Asian Studies,Jeffrey ,Hornung,2972937,2,100.0
+2.3,4.3,Spanish,Maria,Moreno Gonzalez,883619,20,78.5714
+2.3,3.9,Philosophy,Jacob,Tuttle,2865193,13,84.6154
+3.3,4.5,Philosophy,Mark,Murphy,271112,50,100.0
+3.3,2.9,Government,Jay,Parker,910941,30,100.0
+3.8,4.0,Chinese,Philip,Kafalas,2700410,5,80.0
+2.3,5.0,Graphic Arts,Toni-Lee,Sangastiano Mackin,2559921,3,100.0
+1.5,2.5,Public Policy,James,Habyarimana,3132122,2,100.0
+2.5,3.5,History,Eric,Gettig,2061759,2,100.0
+3.0,4.7,Russian,Jill,Neuendorf,1490568,24,95.4545
+3.0,2.9,Mathematics,Judith,Miller,503455,59,39.1304
+2.6,4.9,Chinese,Peng,Wang,488914,40,100.0
+3.8,1.8,Computer Science,Kobbi,Nissim,2378786,10,30.0
+2.5,4.3,Education,Christi,Smith,2957372,4,75.0
+3.8,4.8,Economics,Alexandre,Poirier,2498848,4,100.0
+3.3,3.7,Biology,Shauna,Bennett,2660171,20,70.0
+4.3,4.5,Sociology,Karolyn,Tyson,3007506,4,100.0
+2.2,4.9,Government,Jeffrey,Anderson,747354,17,100.0
+3.9,3.0,Arabic,Elliott,Colla,2358169,9,55.5556
+4.2,1.4,Economics,Laurent,Bouton,1970460,9,0.0
+3.4,2.4,Finance,Rohan,Williamson,942708,7,33.3333
+1.8,4.8,Fine Arts,Kelly,Carr,3007292,4,100.0
+1.5,5.0,Nursing,Teresa,Clare,2784278,4,100.0
+3.6,2.3,Theology,Beverly,Goines,2649011,45,20.0
+2.2,4.8,Spanish,Anne,Thinglum,2583160,25,100.0
+1.6,5.0,Management,Eliot,Sherman,2948785,14,100.0
+3.5,4.9,Slavic Languages,Bradley,Gorski,2747685,11,90.9091
+3.0,4.7,Spanish,Julie,Walsh,1509001,3,100.0
+3.0,5.0,Humanities,Kelly,Coyne,2792335,3,100.0
+3.5,5.0,Economics,Ramon,Cano,2836466,2,100.0
+3.5,3.2,Chemistry,Angel,Dedios,613699,70,52.1739
+3.0,4.0,Government,Mariee,van den Bosch,3111094,7,42.8571
+2.3,4.3,Health Science,Matthew,Kavanagh,2976029,3,66.6667
+3.5,4.0,Health,Wu,Zeng,2730696,2,100.0
+3.0,5.0,Philosophy,Phillip,Piper,3152551,1,100.0
+3.0,3.9,Biology,Jennifer,Fox,1433155,23,66.6667
+1.6,5.0,Science Technology amp Society,Jeremy,Mathis,2439450,11,100.0
+3.8,3.3,Theology,David,Hollenbach,2436520,8,50.0
+1.8,4.7,English,Nick,Seifert,2867091,6,100.0
+2.6,4.6,History,Nicole,Albrecht,3053887,7,85.7143
+2.7,4.8,French,Erin,Twohig,1929951,20,100.0
+3.0,5.0,Foreign Service,Emma,Smith,3147012,1,100.0
+2.6,4.8,Sociology,Kimberlee,Holland,2907300,15,93.3333
+2.6,3.9,Political Science,Paul,Manuel,2903565,21,76.1905
+3.3,3.8,French,Zohreh,Mirsharif,2537382,16,68.75
+2.5,4.0,Accounting,James,Dalkin,589672,77,100.0
+1.6,3.0,Government,Stephen,King,403103,26,81.8182
+1.4,4.3,Theology,Bryant,Oskvig,1930664,23,76.4706
+2.7,3.4,Computer Science,Philip,Buffum,2445365,18,72.2222
+3.1,4.4,Spanish,Emily,Francomano,935080,14,77.7778
+3.6,4.3,Science Technology  Society,Emily,Mendenhall,2267893,11,81.8182
+3.2,4.3,Biology,Gina,Wimp,1508471,10,77.7778
+2.3,4.9,Science,Sarah,Johnson,2094529,8,100.0
+2.2,5.0,Women's Studies,Jen,Schweer,2646160,5,100.0
+3.0,5.0,Languages,Sally,Simpson,2958405,3,100.0
+2.3,5.0,Women's Studies,Laura,Kovach,2646156,3,100.0
+2.8,3.8,Government,Matthew,Kroenig,1207180,89,71.875
+2.1,4.1,English,Dennis,Williams,1010140,14,83.3333
+3.4,2.1,Government,James,Glass,912686,9,0.0
+3.3,4.9,Health Science,Ilona,Argirion,3009617,9,100.0
+1.5,5.0,Music,Carlos,Simon,2702912,2,100.0
+2.6,4.8,English,Kelly,Cole,1115574,22,100.0
+2.3,5.0,German,Verena,Kick,2689089,7,100.0
+3.3,5.0,International Politics,Jacob,Ware,2702048,4,100.0
+2.0,1.0,Public Policy,christopher,warshaw,3147631,1,0.0
+3.0,4.5,Computer Science,Shira,Wein,2854540,4,100.0
+4.0,5.0,English,Manu,Chander,3069667,1,100.0
+2.6,4.7,Finance,George,Ferris,2134117,5,100.0
+2.3,5.0,Theology,Mark,Bosco,3013580,4,100.0
+3.0,3.3,Health Care Studies,Ipsita,Smolinski,3014629,12,58.3333
+3.0,5.0,Theater,Sarah,Marshall,1282211,4,100.0
+2.7,4.0,Government,Alexandra,Clark,3060067,3,66.6667
+2.0,5.0,Religion,Allyson,Huval,3131625,1,100.0
+3.3,3.3,Philosophy,John,Greco,2784984,12,50.0
+2.4,5.0,Foreign Service,Quinten,Dreesmann,3114416,5,80.0
+4.0,2.3,Health,Eva,Jarawan,2856466,3,33.3333
+1.5,4.0,Music,Jessica,Boykin-Settles,2911617,2,50.0
+3.1,4.6,Economics,Dennis,McCornac,2623378,11,90.9091
+3.0,5.0,Security Studies,Ryan,Fedasiuk,3072369,1,100.0
+2.9,3.4,Economics,Robin,King,985247,7,50.0
+3.0,4.8,Spanish,Ángeles,Ortega-Luque,2871832,5,100.0
+3.7,1.0,Security Studies,Richard,Schroeder,1459758,3,0.0
+2.3,4.0,History,Elizabeth,Zelensky,491369,26,50.0
+3.0,4.7,History,Crystal,Luo,3068835,3,100.0
+3.6,3.9,English,Amanda,Phillips,2256482,8,75.0
+4.0,4.0,History,Nadya, Sbaiti,3075751,1,100.0
+4.0,3.0,Foreign Service,Mohammed,Zayani,3068742,1,100.0
+2.9,4.6,German,Anja,Banchoff,1117371,28,76.4706
+2.6,3.7,Government,Kathleen,McNamara,319672,21,42.8571
+2.8,3.7,Computer Science,Phillip,Buffum,2437055,20,75.0
+3.4,4.7,History,Anna,Von der Goltz ,2007854,16,87.5
+1.8,5.0,Spanish,Israel,Hernandez Luna,2873928,8,100.0
+3.2,2.9,Philosophy,Wilfried,Ver Eecke,134573,79,35.1351
+2.0,3.6,Government,Jamil,Scott,2470366,7,83.3333
+1.5,3.5,Science Technology & Society,Taylor,Jones,3104748,2,50.0
+2.3,4.3,Business,Arthur,Dong,1093119,44,71.4286
+3.0,5.0,Spanish,Juan,Menjivar,2735337,2,100.0
+2.4,4.7,English,Aaron,Hanlon,1777604,18,100.0
+3.4,3.5,History,Kathryn,De Luna,1848167,46,68.4211
+3.4,2.6,Finance,James,Angel,931217,22,27.2727
+5.0,1.0,Public Policy,Micah,Jensen,3112257,1,0.0
+1.5,5.0,Spanish,Tess,Renker,3066549,2,100.0
+3.4,4.7,Spanish,Hector,Campos,261439,88,93.1818
+3.5,4.0,Mathematics,Bogdan,Raita,2950255,15,66.6667
+2.1,4.1,International Studies,Touqir,Hussain,942687,9,75.0
+3.3,3.7,Spanish,Zaya,Rustamova,910812,9,100.0
+4.3,3.5,Foreign Service,Princeton,Lyman,1390657,3,50.0
+3.3,3.4,Spanish,Adam,Lifshey,985496,27,27.2727
+3.0,3.4,Philosophy,James,Olsen,2265172,15,60.0
+3.0,1.0,Management,Evelyn,Williams,2826675,1,0.0
+2.8,4.0,Philosophy,Peter,Jaworski,1818201,25,77.2727
+1.7,3.0,English,Tamar,LeRoy,2760896,7,42.8571
+4.3,3.6,Not Specified,Volodymyr,Babich,1659473,4,66.6667
+4.2,4.9,Linguistics,Ruth,Kramer,1441161,17,88.8889
+2.9,2.8,Philosophy,James,Mattingly,443044,37,25.0
+2.9,4.8,Philosophy,Joel,Reynolds,3005118,15,93.3333
+2.6,4.8,Government,Anthony,Arend,143515,42,100.0
+2.1,4.8,Business,Michael,Rossetti,3035986,11,100.0
+3.4,4.4,French,Sylvie,Durmelat,521530,42,70.0
+2.0,5.0,Foreign Service,Alexander,Loucopoulos,3110134,1,100.0
+3.0,5.0,International Studies,Victoria,Herrmann,3114015,1,100.0
+2.2,4.5,Women's Studies,Emerald,Christopher,1934438,22,83.3333
+2.2,4.8,Sociology,Corey,Fields,2368130,19,100.0
+3.0,5.0,Health Administration,Daniel,Kim,3054692,1,100.0
+2.3,4.7,English,Casey,Bieda,2743437,6,83.3333
+5.0,1.0,Nursing,Damon,Cottrell,2197385,3,0.0
+4.5,2.3,Neuroscience,James,Giordano,1847608,2,0.0
+2.0,5.0,International Politics,Paul, Musgrave,3112371,1,100.0
+2.1,4.1,Performing Arts,Kate,Al-Shamma,2445152,8,75.0
+3.7,3.4,Philosophy,Huaping,Lu-Adler,1814612,43,52.9412
+2.0,5.0,Economics,Emilio,Muñiz,3111230,1,100.0
+2.8,4.7,Government,James,Vreeland,1384326,31,100.0
+2.7,4.2,Classics,Brett,Evans,2765113,6,83.3333
+2.6,3.8,Health,Zhihuan Jennifer,Huang,966836,5,100.0
+4.5,4.7,Computer Science,Jeremy,Fineman,2228519,6,83.3333
+2.5,4.5,American Studies,Patrick,Desbois,2515765,2,100.0
+3.6,2.7,Philosophy,Henry,Richardson,527576,51,41.1765
+2.3,4.3,English,Jennifer,Fink,491236,32,60.0
+2.9,3.4,Psychology,Fathali,Moghaddam,308372,80,34.2857
+3.5,3.4,English,Coilin,Parsons,1792355,19,53.3333
+2.9,4.1,Economics,Anna,Mayda,388219,22,85.7143
+2.7,4.9,Art History,Alfred,Acres,1001768,20,100.0
+2.9,4.2,Spanish,Tania,Gentic,1446867,9,83.3333
+2.4,4.4,Spanish,Michael,Sciacca,2843916,7,85.7143
+3.3,3.9,Spanish,Ana,Levenson,373909,71,76.4706
+1.3,3.7,Government,Gerd,Nonneman,2787269,3,66.6667
+2.6,3.9,History,Joann,Moran Cruz,407809,25,62.5
+2.2,4.2,Music,Paul,Bratcher,2458667,6,83.3333
+1.0,3.0,Linguistics,Caitlyn,Pineault,3106151,1,100.0
+3.9,4.8,English,Nicole,Rizzuto,1762447,24,95.0
+3.6,3.3,Economics,Susan,Vroman,14435,24,72.7273
+3.0,4.4,Business,Dawson,Kaaua,2628115,20,90.0
+3.3,4.3,Continuing Education,Larry,Ventresca,2174725,25,100.0
+2.4,4.1,Theology,Leo,Lefebure,591640,50,84.6154
+2.1,4.5,Philosophy,Thomas,Williams,2859571,19,100.0
+3.9,2.4,Economics,James,Albrecht,1541478,60,20.5882
+4.5,3.3,History,Khaled,Esseissah,2637367,6,33.3333
+3.6,3.7,English,Andrew,Rubin,534956,33,75.0
+2.7,4.6,International Politics,Gregory,Brown,758956,15,100.0
+2.9,3.0,Philosophy,Joshua,Miller,2313248,9,44.4444
+3.4,3.4,International Studies,Kelly,McFarland,2183967,5,60.0
+1.8,5.0,Health,Shabab,Wahid,2852095,4,100.0
+4.4,3.8,Asian Studies,Evan,Medeiros,2408523,5,80.0
+4.0,2.5,Management,Qiuping,Yu,3103677,2,0.0
+3.3,4.7,English,Patrick,O'Malley,266750,47,100.0
+2.7,5.0,Geography,Alexander,O'Neill,2984080,3,100.0
+2.3,4.6,Theology,Rosanne,Morici,1351654,99,95.4545
+3.3,4.4,History,Michael,Kazin,643228,45,87.5
+3.7,2.8,Philosophy,David,Williams,2397607,27,44.4444
+3.0,3.2,Biology,Orissa,Moulton,2948771,5,60.0
+3.8,2.3,Health Care Studies,Vincent,Turbat,2565604,4,50.0
+1.0,5.0,English,Jason (J),Palmeri,3068810,4,100.0
+3.1,3.9,Business,Safak,Yucel,2381896,21,71.4286
+2.0,5.0,Theology,Jordan,Denari Duffner,3088454,3,100.0
+3.2,3.8,Mathematics,Mahlet,Tadesse,1386230,22,42.8571
+3.4,4.3,Political Science,Brent,Sterling,523425,18,83.3333
+2.1,4.4,Marketing,Suh Yeon,Kim,2697593,16,81.25
+2.3,4.9,Philosophy,Philipp,Kremers,2942042,12,100.0
+4.6,1.1,Computer Science,Marck,Vaisman,2580968,12,0.0
+3.3,3.8,Theology,Hemal,Trivedi,2945048,6,66.6667
+3.3,4.3,Philosophy,Katherine,Withy,1342620,41,72.0
+2.8,4.5,Languages,Sebastian,Patron,2962902,12,91.6667
+1.4,4.4,Theology,Anne,Koester,805016,29,84.6154
+3.5,2.6,Chemistry,Sarah,Stoll,940548,24,80.0
+3.4,3.2,History,Michael,David-Fox,1629864,21,68.75
+2.4,3.6,Public Policy,Nora,Gordon,2251956,18,72.2222
+2.6,4.4,Anthropology,Jessica,Roda,2459077,16,81.25
+2.5,4.3,Latin American Studies,Patricia,Biermayr-Jenzano,1711711,8,83.3333
+1.3,5.0,Linguistics,Eunae,Kim,3095865,3,100.0
+4.0,3.0,Accounting,Amparo,Mercader,3101803,1,100.0
+2.8,4.3,German,Astrid,Weigert,371753,44,100.0
+2.9,4.4,Government,Stefan,Eich,2590235,35,82.8571
+1.9,4.8,Management,Robert,Bies,1073326,30,94.7368
+3.2,4.1,Business,Nick,Lovegrove,2376624,22,81.8182
+3.2,2.7,Mathematics,Elena,Rantou,2319542,22,45.4545
+2.4,5.0,Mathematics,Yu,Chen,3061461,8,100.0
+2.8,2.9,French,Guy,Spielmann,229202,37,42.8571
+2.4,3.8,French,Paul,Young,992538,37,73.6842
+2.9,4.9,English,Duncan,WU,1280556,14,100.0
+2.0,5.0,Spanish,Cesar,Portillo,2666626,4,100.0
+2.7,4.7,Philosophy,Dominick,Cooper,3040356,3,66.6667
+2.7,3.7,Theology,Zachary,Margulies,2728514,3,66.6667
+4.0,3.2,Economics,Margit,Reischer,2621411,11,63.6364
+3.3,4.1,Russian,Olga,Meerson,503345,22,57.1429
+3.5,3.1,Science Technology & Society,Joanna,Lewis,1392038,11,33.3333
+2.1,2.9,History,Mireya,Loza,2975505,7,42.8571
+1.6,4.8,Anthropology,Heath,Pearson,2802804,5,100.0
+3.3,4.8,Arabic,Felicitas,Opwis,2733275,4,100.0
+3.7,2.5,History,James,Shedel,133031,61,33.3333
+3.0,3.7,History,Katherine,Benton-Cohen,1091832,32,80.0
+3.1,3.9,Finance,Jay,Wright,2499172,8,75.0
+2.3,5.0,International Studies,Yoon Jung,Park,1934636,7,100.0
+2.5,4.8,Foreign Service,Shiloh,Krupar,1336892,25,100.0
+3.4,3.2,Not Specified,Vishal,Agrawal,1708326,10,50.0
+1.0,5.0,Continuing & Prof. Studies,Jonida,Spahija,3097963,1,100.0
+1.7,4.0,Studio Art,Ann,Schlesinger,2657674,6,83.3333
+2.8,4.8,Nursing,Janis,Jibrin,2538065,4,100.0
+2.7,3.3,Mathematics,Stuart,Price,2378792,3,66.6667
+2.0,4.7,Computer Science,Sasha,Golovnev,3000972,3,100.0
+3.3,4.4,German,Peter,Pfeiffer,520653,16,100.0
+2.2,5.0,African-American Studies,Titilola,Somotan,3009420,5,100.0
+4.0,2.5,Economics,Louise,Laage,2896264,2,50.0
+1.5,5.0,Mathematics,Nicholas,Barone,3061978,4,100.0
+4.0,2.9,Mathematics,Mark,Meyer,2378800,16,25.0
+3.0,4.3,Philosophy,Yo-ran,Yang ,3021428,8,87.5
+2.8,5.0,History,Joao Gabriel,Rabello Sodre,3043044,4,100.0
+3.0,4.3,Spanish,Ronald,Leow,773619,19,100.0
+3.9,2.9,Business,Ben,Dussault,2957447,14,50.0
+1.8,4.7,Not Specified,Jason,Brennan,1762983,13,100.0
+3.3,1.7,Mathematics,Leonard,Djoni,2875565,3,0.0
+3.3,4.0,International Studies,Raj,Desai,787157,57,67.6471
+2.4,4.4,Theater,Maya,Roth,424427,15,75.0
+2.6,5.0,Spanish,Sandra,Ruiz,2950301,11,100.0
+2.5,4.5,Philosophy,Minji,Jang,3013340,2,100.0
+1.5,1.5,Justice Studies,Maria,Ensor,2209236,2,0.0
+3.3,3.6,Government,George,Shambaugh,796740,15,60.0
+4.0,5.0,Business,Cynthia ,Thomas ,3093239,1,100.0
+3.3,4.7,Business,Michael,O'Leary,2439745,19,89.4737
+1.6,4.8,Film,Rebecca,Sitney,2328796,5,100.0
+2.7,3.7,African-American Studies,Dayo,Gore,2765879,3,66.6667
+2.8,4.6,Government,Phillip,Karber,420392,49,100.0
+1.5,3.7,French,Pierre,Taminiaux,507528,31,42.8571
+2.6,4.5,Science Technology amp Society,Rajesh,Veeraraghavan,2331066,11,81.8182
+3.0,4.1,Theology,William,Werpehowski,1792331,40,70.5882
+1.4,4.8,Theology,Judd,Birdsall,2744503,18,94.4444
+2.8,4.8,Russian,Svetlana,Moser,2245626,16,93.75
+1.0,5.0,Women's Studies,Julia,Cunningham,3089711,1,100.0
+3.5,3.6,Government,Douglas,Reed,586399,31,45.4545
+2.6,4.6,Spanish,Alejandro,Yarza,260150,25,90.0
+2.6,4.0,Nursing,Rosina,Aguiar,2425576,5,60.0
+3.6,4.4,Accounting,Jason,Schloetzer,1260549,10,80.0
+3.7,3.3,Biology,Netra,Meena,3063932,3,33.3333
+1.6,4.5,English,Sara,Schotland,2108281,20,84.2105
+1.9,4.9,Japanese,Motoko,Omori,375389,17,100.0
+4.0,2.8,German,Katrin,Sieg,940522,10,33.3333
+2.3,4.9,Languages,Iwona,Sadowska,864921,33,100.0
+3.0,3.6,Spanish,Gorka,Santiso,2691975,5,40.0
+2.6,4.1,Spanish,Sara,Ramirez,2319076,10,80.0
+3.3,4.8,French,Alissa,Webel,376571,71,89.7436
+3.0,4.0,Linguistics,Ping Hei,Yeung,3082980,1,100.0
+3.0,4.0,Linguistics,Wesley,Scivetti,3082983,1,100.0
+3.5,2.5,Chemistry,Milos,Kertesz,504776,12,100.0
+3.5,3.5,Chemistry,Rodrigo,Maillard,2361272,4,75.0
+3.0,2.6,Chemistry,Yuye,Tong,940549,4,0.0
+3.3,2.4,Theology,Bulbul,Tiwari,2313149,11,27.2727
+3.1,4.7,Business,John,Cui,2006263,22,89.4737
+3.8,3.0,Business,Robin,Dillon-Merrill,940692,8,42.8571
+5.0,1.0,Communication,Wendy,Zajack,3076518,1,0.0
+4.5,3.3,Economics,Lamis,Kattan,3059564,4,50.0
+3.0,4.8,Arabic,Hany,Fazza,2078839,15,100.0
+2.7,5.0,Management,Aber,Elsaleiby,2832656,10,100.0
+2.8,4.5,Arabic,Abdul Rahman,Chamseddine,2260585,4,75.0
+3.0,5.0,Science,Brian,Griffiths,3001037,1,100.0
+2.5,4.1,Philosophy,Terry,Pinkard,672053,99,77.7778
+3.0,3.8,Spanish,Diana,Hajjar,2309850,4,75.0
+2.7,4.6,Computer Science,Purna,Gamage,2853719,21,90.4762
+2.0,2.0,Biology,Elise,Larsen,3073121,1,0.0
+3.0,4.5,Spanish,Bohumira,Smidakova,1779193,25,85.7143
+2.4,4.0,Accounting,Jerry,Solomon,626707,17,100.0
+2.7,4.7,Languages,Megan,Montee,3053045,3,100.0
+5.0,1.0,Nursing,Mirella,Brooks,3071926,2,0.0
+4.2,1.4,Anthropology,Erica,Farmer,2546556,12,8.3333
+2.7,2.7,Philosophy,Megan,Ritz,2852738,6,33.3333
+3.9,3.5,Government,Martha,Thomas,2367631,14,71.4286
+3.0,4.6,International Business,Lizhi Liz,Liu,2420593,7,85.7143
+1.7,3.0,Science Technology & Society,Raha,Hakimdavar,2802198,3,66.6667
+2.0,4.0,Public Policy,Rachel,Milner Gillers,3071385,1,100.0
+4.8,2.6,Journalism,Christopher,Cillizza,3040426,5,0.0
+3.0,3.6,English,David,Gewanter,134126,33,80.0
+4.1,1.6,Biology,Shaun,Brinsmade,2434412,18,11.1111
+2.3,4.8,Linguistics,Marissa,Fond,2526876,15,93.3333
+2.3,4.2,Mathematics,Kevin,Dayaratna,3013814,6,100.0
+2.0,3.5,International Business,Eylem,Senyuz,2765284,4,100.0
+3.6,3.7,Arabic,Belkacem,Baccouche,641308,11,75.0
+4.0,2.9,Government,Joel,Simmons,2353641,60,43.3333
+3.8,2.4,History,John,Tutino,505817,37,26.6667
+2.7,3.7,Latin American Studies,Jenny,Guardado,2478536,3,66.6667
+3.0,5.0,Business,Catherine,Novelli,2649969,3,100.0
+2.5,4.4,History,Bryan,McCann,176664,40,100.0
+4.8,1.8,Biology,Tatyanna,Kliorina,3063923,4,25.0
+3.8,3.8,Finance,Xiaomeng,Lu,3055876,4,75.0
+2.5,4.8,Finance,Michael,Ryan,315742,22,75.0
+4.4,2.8,Economics,Toshihiko,Mukoyama,2853729,5,20.0
+3.2,5.0,Spanish,Alyssa,Yarbrough,2698648,5,100.0
+2.7,2.7,International Business,Jeffrey,Wheeler,2648189,3,0.0
+3.0,5.0,Foreign Service,Andrew,Olson,3068812,1,100.0
+2.6,4.0,Spanish,Francisco,Cornejo,487917,49,85.0
+3.5,5.0,History,Thomas,Zimmer,2872799,2,100.0
+4.0,1.7,Computer Science,Nathan,Schneider,2356177,3,33.3333
+3.3,3.7,Technology,Gregory,Smith,2333066,3,33.3333
+1.5,5.0,English,Edith,Frampton,2973278,2,100.0
+2.5,3.5,International Studies,Teresita,Schaffer,2978980,2,50.0
+2.6,3.4,Philosophy,John,Keown,977031,29,73.3333
+4.0,5.0,Theology,Sherie,Gayle,3067076,1,100.0
+3.0,4.3,Italian,Laura,Benedetti,940920,12,100.0
+4.0,4.4,Biology,Heidi,Elmendorf,23424,135,79.4872
+1.7,4.1,Sociology,Gregory,White,2700852,10,60.0
+2.4,5.0,Spanish,Annie,Ornelles,2296968,8,100.0
+3.9,2.8,Spanish,Victor,Fernandez-Mallat,2589955,9,44.4444
+2.3,5.0,Philosophy,Shannon,Brick,2912739,3,100.0
+2.7,4.9,International Studies,Abraham,Newman,910250,26,100.0
+3.5,3.8,International Politics,Ken,Opalo,2258108,19,68.4211
+3.0,1.0,Technology,Kathy,Trimble,3065603,1,0.0
+3.6,3.1,Mathematics,Sophia,Vassiliadou,403101,50,43.3333
+3.7,3.7,Spanish,Sofie,Brown,3009896,3,66.6667
+2.7,4.7,Economics,Wes,Austin,2970572,3,100.0
+2.7,5.0,Economics,Adam,Theising,2970552,3,100.0
+1.0,3.0,Science Technology amp Society,Vaughan,Turekian,2697728,1,0.0
+2.4,3.8,Biology,Ali,Whitmer,2625627,5,60.0
+3.0,2.5,Mathematics,Leonard,Gjoni,2973205,2,50.0
+2.5,3.0,International Business,Xiang,Ding,3013815,2,100.0
+2.6,3.8,Asian Studies,Phillip,Kafalas,797147,22,66.6667
+3.9,4.9,Arabic,Elham,Alzoubi,2551154,8,100.0
+2.8,5.0,Foreign Service,Sanford,Ungar,2642749,6,100.0
+3.0,3.5,Spanish,Austin,Vander Wel,2868755,2,50.0
+1.7,4.0,Management,Rachel,Pacheco,2906139,7,71.4286
+3.8,2.5,Computer Science,Ophir,Frieder,2378782,6,16.6667
+2.2,4.4,Spanish,Aned,Ladino,2661904,5,80.0
+3.5,5.0,Biology,Shweta,Bansal,1897543,4,100.0
+1.5,5.0,Spanish,Natalia,Chavez,2947076,2,100.0
+3.4,3.0,Chemistry,Mohammad,Itani,2327777,9,55.5556
+2.2,5.0,Chinese,Chao,Yu,2667237,5,100.0
+3.7,3.3,Chemistry,Muhammad,Itani,2299582,3,33.3333
+2.0,5.0,Health Care Studies,Amy,Bronick,2806181,1,100.0
+3.5,1.7,Philosophy,David,Pratt,2551614,15,20.0
+2.0,4.8,Foreign Service,Jill,Dougherty,2958669,5,100.0
+3.5,5.0,Biology,Beth,Peshkin,2566332,4,100.0
+2.0,5.0,Linguistics,Jungyoon,Koh,2792471,2,100.0
+1.5,4.5,Nursing,Anissa,Nahabedian,2768775,2,100.0
+3.0,5.0,Latin American Studies,Varun,Biddanda,2860933,2,100.0
+3.2,3.9,Government,Lise,Howard,803752,67,77.3585
+2.5,3.9,Philosophy,Matthew,Stripling,2794039,18,66.6667
+1.9,3.8,Linguistics,Deborah,Tannen,8918,18,100.0
+3.8,4.0,Nursing,Carrie,Bowman,1018827,4,50.0
+3.0,3.0,Management,Dominic,Lepore,2691656,1,100.0
+2.3,4.8,French,Boutheina,Bridaa,2146759,24,95.8333
+2.5,5.0,Philosophy,Will,Fleisher,2820299,2,100.0
+3.4,3.2,Economics,Axel,Anderson,135627,132,65.1163
+2.5,4.4,Accounting,Thomas,Cooke,373577,125,68.9655
+2.9,3.8,Mathematics,Ali,Arab,1533900,17,58.3333
+3.8,3.4,Economics,Manolis,Chatzikonstantinou,2763240,5,40.0
+3.0,5.0,Government,Adrianne,Goldsmith Romero,3054906,1,100.0
+2.4,4.7,English,David,Ebenbach,1808582,14,100.0
+1.5,3.5,Religion,Alexandra,Lupu,2909676,2,50.0
+4.0,4.0,Government,Matthew,Carnes,1322053,128,56.9444
+2.5,4.4,Psychology,Ian,Lyons,2253534,17,94.1176
+2.5,2.0,Finance,Anthony,Annan,2950110,11,27.2727
+2.0,4.8,Spanish,Katherine,Vargas Henao,2755382,4,100.0
+2.5,5.0,Nursing,Mary Alice,O'Brien,2742789,4,100.0
+2.6,3.8,Government,Mark,Rom,134563,79,66.6667
+3.0,5.0,Foreign Service,Vanessa,Opalo,2745036,1,100.0
+3.9,3.0,History,Ananya,Chakravarti,2087939,24,42.8571
+2.2,4.4,Italian,Gianni,Cicali,1072635,11,85.7143
+1.5,4.5,Women's Studies,Amena,Johnson,2966528,2,100.0
+3.5,5.0,English,Dennis,Winston,2815262,2,100.0
+3.2,3.2,Business,John,Mayo,458839,10,83.3333
+1.5,5.0,International Politics,John,Gordon,2740280,2,100.0
+2.3,4.8,Spanish,Rina,Tseng,2325654,19,94.7368
+2.3,4.1,Public Policy,Andreas,Kern,1781950,4,66.6667
+3.9,3.0,Economics,Marius,Schwartz,44344,157,87.5
+3.0,1.0,Public Policy,Massoud,Moussavi,3039624,1,0.0
+3.0,4.0,German,Lorna,McCarron,3038850,1,0.0
+3.2,4.2,Science Technology amp Society,Douglas,Howard,2370923,5,80.0
+1.7,5.0,Medicine,Umayr,Shaikh,3017368,3,100.0
+3.7,3.3,Theology,Marc,Rugani,2484342,6,33.3333
+3.0,5.0,Spanish,Fernanda,Martinez,2809698,1,100.0
+2.6,3.9,Management,Ella,Washington,2579937,8,75.0
+4.5,1.5,Business,Kenneth,Dodelin,3031169,2,0.0
+1.9,4.4,Women's Studies,Theodora,Danylevich,2544654,13,84.6154
+3.6,3.7,Theology,John,Rakestraw,884935,29,0.0
+3.0,3.7,Theology,Lisa,Zaina,2650563,21,52.381
+3.1,4.5,Business,Victor,Jose,1360175,20,100.0
+5.0,1.0,Education,Lisa,Stokes,3030514,1,0.0
+1.5,3.9,International Studies,Holger,Wolf,521670,20,80.0
+3.3,4.6,French,Amandine,Andrade,1966472,40,85.2941
+1.0,5.0,History,Conor,Donnan,3010409,2,100.0
+2.0,5.0,Spanish,Alex,Pereira,2729518,1,100.0
+2.0,5.0,Biology,Haiyan,He,3028700,1,100.0
+3.2,3.7,International Studies,Victor,Cha,395086,38,53.8462
+3.0,5.0,Asian Studies,Yeonju,Lee,3028664,1,100.0
+2.0,5.0,Asian Studies,Yukhi,Tajima,3028659,1,100.0
+2.0,4.7,Public Policy,Chris,Molino,2853868,3,100.0
+2.5,4.0,Asian Studies,Patricia,O'Brien,2976370,2,100.0
+2.0,5.0,Journalism,Emma,Lacey Bordeaux,3012758,1,100.0
+1.8,4.6,Justice Studies,Randall,Amster,2095261,16,93.3333
+3.0,4.0,Government,Laia,Balcells,2326487,4,75.0
+3.5,2.0,Nursing,Gina,Haffner,2665170,2,0.0
+3.4,3.4,Mathematics,Tahseen,Rabbani,2729694,7,71.4286
+1.3,4.7,Health Administration,Ryung,Suh,2911404,3,100.0
+3.0,4.7,Government,Uday,Chandra,2522637,3,100.0
+2.8,4.5,Portuguese,Vivaldo,Santos,198320,4,66.6667
+0.0,0.0,Linguistics,Youngah,Do,2135673,0,-1.0
+3.3,3.6,Biology,Peter,Armbruster,384511,49,66.6667
+4.0,3.0,Continuing Education,Peter,Bockelman,2145679,2,50.0
+3.0,4.0,Business,Jing,Deng,2893001,2,50.0
+3.1,3.5,Government,Daniel,Nexon,375399,45,66.6667
+3.0,3.7,Foreign Service,Prem,Trivedi,2692636,6,66.6667
+3.0,5.0,English,Rabih,Alameddine,3017341,1,100.0
+3.9,1.9,Management,Kerrie,Carfagno,2951280,8,12.5
+2.4,5.0,Chinese,Sicheng,Wang,2856684,8,100.0
+1.7,2.7,International Studies,Cynthia,Schneider,971750,15,60.0
+3.0,3.5,History,Susan,Pinkard,807437,60,53.8462
+2.6,3.2,Philosophy,Mark,Lance,138750,50,75.0
+2.7,5.0,Education,Nardos,Ghebreab,2902515,3,100.0
+3.0,3.8,Business,Nina,Simon,2296482,14,71.4286
+4.0,4.0,Foreign Service,Megan,Baker,2688923,2,50.0
+3.1,3.4,Biology,Janet,Mann,620984,22,66.6667
+2.3,3.1,Biology,Christian,Wagner,2538960,12,50.0
+1.0,5.0,History,Leigh,Stephens,2971570,1,100.0
+3.8,3.5,Economics,Benjamin,Solow,2752461,31,67.7419
+3.5,4.0,Biology,Thomas,Coate,2587189,6,66.6667
+3.5,5.0,Economics,Peter,Kim,3007679,2,100.0
+1.4,4.9,Fine Arts,John,Morrell,771236,15,100.0
+3.7,3.1,Security Studies,Kai-Henrik,Barth,1028286,10,0.0
+3.5,4.0,Philosophy,Kate,Wojtkiewicz,2919265,4,75.0
+3.3,3.3,Government,Shannon,Stimson,2662932,3,66.6667
+4.0,1.0,International Politics,Danyel,Reiche,3008556,4,0.0
+2.9,4.2,Spanish,Ximena,Suarez-de-Cornejo,2407405,18,83.3333
+2.7,3.8,English,Mary Jane,Barnett,628551,51,68.4211
+2.0,3.3,Sociology,Elif,Andac-Jones,2416945,15,53.3333
+1.9,4.4,Sociology,Yuki,Kato,2299563,10,80.0
+2.3,4.8,Linguistics,Lara,Bryfonski,2136514,6,100.0
+3.2,4.2,English,Davide,Carozza,2819879,5,80.0
+3.8,4.6,Economics,Minsu,Chang,2589975,8,87.5
+2.4,4.8,Theater,Derek,Goldman,605380,7,100.0
+4.0,5.0,Spanish,Zyanya,Doniz,2920377,3,100.0
+4.1,3.4,History,John,McNeill,134102,27,100.0
+3.0,5.0,History,Xenia,Wilkinson,3007297,1,100.0
+3.7,4.5,English,Dana,Luciano,584398,13,66.6667
+4.1,4.8,Accounting,Melanie,Demirtas,2538036,15,100.0
+2.3,5.0,Asian Studies,Dennis,Wilder,2258047,3,100.0
+2.5,4.5,Computer Science,Matt,Blaze,2700192,2,100.0
+3.0,5.0,History,Matthew,Goetz,3005134,1,100.0
+1.3,3.8,French,Roger,Bensky,1047843,6,100.0
+2.8,5.0,German,Forrest,Finch,2314222,6,100.0
+3.1,4.4,History,Trishula,Patel,2708456,8,87.5
+2.5,3.0,Finance,James,Bodurtha,913679,22,31.25
+4.1,2.0,Russian,Elena,Boudovskaia,1677167,29,29.6296
+3.8,3.4,Theology,Christian,Cintron,2314297,12,50.0
+3.0,5.0,African-American Studies,Melanie,White,2960607,1,100.0
+3.1,3.6,Government,Thane,Gustafson,545175,52,81.25
+2.3,4.4,Women's Studies,Michelle,Ohnona,1848143,7,66.6667
+2.5,5.0,Foreign Service,Tom,Carroll,2411888,2,100.0
+2.0,4.8,Spanish,Annie,Robinson,2851927,4,100.0
+4.3,3.3,Nursing,Lisa,Chaplin,2322831,4,50.0
+2.4,3.8,English,Seth,Perlow,2365652,12,75.0
+2.6,4.9,Business,Eddie,Deschapelles,2263113,8,100.0
+1.8,5.0,Spanish,Tris,Faulkner,2468931,6,100.0
+2.0,5.0,Spanish,Gabriella,Reyes,2948380,2,100.0
+3.0,4.0,Real Estate,Glenn,Williamson,2253510,2,50.0
+3.1,4.4,Asian Studies,Kristen,Looney,1856228,7,100.0
+3.7,4.8,Business,Paul,Almeida,24208,24,0.0
+3.2,5.0,Business,David,McLean,2202116,5,100.0
+2.0,5.0,Business,Abby,Rael,2868331,4,100.0
+1.3,4.7,Sociology,Sarah,Stiles,1090325,64,88.2353
+3.0,4.3,Anthropology,Denise,Brennan,716285,12,60.0
+3.8,3.7,International Studies,Deepa,Ollapally,942688,5,50.0
+3.0,5.0,Languages,Emma,Eisenbeis,2981489,1,100.0
+4.5,4.4,International Studies,Keith,Hrebenak,521510,71,90.3226
+2.8,4.5,Computer Science,Micah,Sherr,2137108,12,100.0
+2.5,4.0,Biology,Dail,"Chapman, PhD",2944273,2,50.0
+3.7,2.2,Marketing,Marlene,Towns,2087455,3,50.0
+4.0,4.0,Spanish,Maggie,Dunlap,2976365,2,100.0
+2.7,3.3,Philosophy,Jon,Greco,2974919,3,33.3333
+4.0,5.0,International Politics,Barbara,Bodine,2330346,2,100.0
+2.7,4.9,Theology,John,Crowley-Buck,2634378,18,88.8889
+3.2,4.8,Spanish,Diego,Maggi,2557772,6,83.3333
+2.7,4.8,International Politics,Rory,Miller,2078824,6,100.0
+2.3,5.0,French,Christine,Grand Favre,2868815,4,100.0
+2.0,3.0,English,Kathleen,Kearney,2963492,2,50.0
+4.0,3.0,Economics,Kenneth,Swinnerton,2977733,1,0.0
+1.0,4.5,English,Johnathan,Compo,2956291,2,100.0
+4.0,5.0,Mathematics,Alaeldin ,Abdelbaki,2948291,1,100.0
+3.0,3.0,History,Michael ,Gelb,2895746,1,100.0
+1.0,5.0,German,Cooper,Dougherty,2845960,2,100.0
+2.0,4.0,Theology,Emma,Nagler,2933049,1,100.0
+3.5,4.5,Neuroscience,Kathleen,Maguire-Zeiss,2579963,4,100.0
+2.6,4.1,Philosophy,Margaret,Little,940573,10,71.4286
+1.0,5.0,Studio Art,Michael,Dowley,2067993,3,100.0
+1.5,4.5,Biology,Chiranjeev,Dash,2528277,2,100.0
+1.5,5.0,Biology,Christopher,Loffredo,2528275,2,100.0
+3.3,4.0,Mathematics,Nate,Strawn,2141363,22,70.5882
+2.7,4.4,History,Michael,Wall,388227,65,94.5946
+1.9,3.9,History,Pamela,Sodhy,493331,47,71.4286
+3.5,4.3,Spanish,Cristina,Sanz,773618,28,90.9091
+2.8,4.8,English,Ricardo,Ortiz,492140,13,100.0
+3.3,3.4,Psychology,Jessica,Chiang,2700864,8,62.5
+1.0,2.0,Philosophy,Ari ,Watson,2947061,1,0.0
+3.0,2.0,Physics,John,Currie,1792333,10,14.2857
+2.0,5.0,American Studies,Colva,Weissenstein,2295300,5,100.0
+2.7,4.3,English,Pamela,Fox,493214,18,75.0
+3.2,4.0,Physics,James,Freericks,2228522,11,72.7273
+3.0,2.0,Women's Studies,C.,Fair,2220270,5,20.0
+2.5,3.3,History,Christopher,England,2905290,4,75.0
+4.0,3.9,Philosophy,Jack,Degioia,143517,23,71.4286
+1.5,4.0,International Studies,John ,Mullen,2044654,2,100.0
+3.0,5.0,Security Studies,Peter,Strzok,2897055,1,100.0
+1.0,4.0,Performing Arts,Kimberly,Schraf,2964842,1,100.0
+2.7,4.3,Mathematics,Tyler,White,2807749,3,100.0
+1.0,2.0,Foreign Service,Leona,Ba,2970559,1,0.0
+4.0,3.0,Spanish,Sara,Roca-Ramírez,2954659,1,0.0
+2.1,4.4,Mathematics,Der-Chen,Chang,482440,41,88.8889
+2.9,4.0,Political Science,Danielle,Pletka,2458778,7,85.7143
+1.5,4.5,Business,Ziwei,Cong,2877161,2,100.0
+4.0,5.0,Languages,Christine,Favre,2855587,2,100.0
+2.8,3.8,Computer Science,Richard,Squier,915067,19,76.9231
+3.2,3.7,German,Olga,Liamkina,310208,6,100.0
+3.0,5.0,Spanish,Sebastian,Parton-Saade,2951526,1,100.0
+2.3,4.8,Spanish,Leah,Adelson,2450214,6,100.0
+2.5,3.3,Philosophy,Neil,Lewis,939903,26,66.6667
+2.0,5.0,Journalism,Stefan,Fatsis,2943406,1,100.0
+3.5,4.8,Foreign Service,Mark,Kauppi,1573952,13,100.0
+3.0,3.3,Business,Quan,Wen,2433969,12,66.6667
+3.1,4.9,Spanish,Maude,Havenne,2557284,9,100.0
+1.5,4.0,Spanish,Drue,Edne,2927340,2,100.0
+4.5,4.0,Languages,Jason,Sanderson,2866526,2,50.0
+4.0,5.0,Not Specified,Thomas,Coaker,1676011,1,100.0
+2.0,1.0,African-American Studies,Elijah,Zehyoue,2747146,1,0.0
+2.7,3.0,Business,Sak,Sar,2434313,9,55.5556
+2.2,4.1,Marketing,Deborah,Thompson,1137403,9,66.6667
+2.0,4.5,Communication,Evan,Barba,2440230,2,100.0
+2.1,2.3,Continuing Education,Oscar,Zimerman,2538110,15,33.3333
+5.0,2.0,Accounting,Gilles,Hilary,2826676,1,0.0
+1.6,5.0,Spanish,Maja,Nikolic,2698650,5,100.0
+3.3,3.5,Finance,Alberto,Musalem,2777012,4,50.0
+2.7,3.2,Theology,Terrence,Johnson,2056284,20,52.9412
+3.7,4.1,English,Alice,Sandosharaj,2595776,18,77.7778
+2.0,4.0,Mathematics,Sam,Ferguson,2873672,1,100.0
+1.0,3.0,Government,Ed,Goeas,2846147,1,0.0
+2.1,5.0,Spanish,Sarah,Lucena,2548377,12,100.0
+4.5,2.0,Continuing & Prof. Studies,Ahmet,Yayla,2887173,2,0.0
+2.7,4.4,Management,Jeremy,Yip,2368228,26,88.4615
+2.7,4.2,Fine Arts,Thomas,Xenakis,314034,18,80.0
+3.5,2.3,Studio Art,Bruce,McKaig,1573466,10,12.5
+3.0,5.0,Spanish,Lilian,Bringas,2743579,2,100.0
+2.8,3.4,Mathematics,Kimberly,Sellers,937202,36,66.6667
+2.6,4.2,Political Science,Amira,Sonbol,399742,9,66.6667
+2.9,4.1,Russian,Svetlana,Grenier,402850,19,60.0
+2.0,5.0,Education,Alisha,Butler,2700850,2,100.0
+3.5,4.7,Government,Elizabeth,Arsenault,1513845,41,89.4737
+2.1,4.9,Theology,Brahmachari,Sharan,2365055,7,100.0
+3.4,4.3,French,Andrew,Sobanet,849124,26,90.9091
+2.5,4.6,Chemistry,Bahram,Moasser,1101457,17,100.0
+2.8,4.8,Theater,Natsu,Onoda,788715,15,100.0
+2.1,5.0,Classics,Lester,Stephens,2843757,11,100.0
+2.8,4.1,Spanish,Maria Cristobalina,Moreno,748519,23,83.3333
+4.0,3.0,Economics,Gianluca,Orefice,2911539,1,0.0
+3.0,4.0,Chinese,Jie,Li,2911609,1,100.0
+2.7,4.5,Economics,Alexis,Antoniades,1648476,9,80.0
+3.0,5.0,Biology,Elena,Silva,2892876,1,100.0
+2.0,5.0,Nursing,Christina,Marea,2910808,1,100.0
+2.0,4.0,Classics,David,Pickel,2904809,1,100.0
+3.0,3.8,International Studies,Elizabeth,Ferris,2368152,6,83.3333
+3.3,3.6,History,James,Millward,315739,35,33.3333
+3.3,4.7,Chinese,Yu-Sheng,Yang,1432999,25,91.6667
+2.5,4.1,Theology,Brendan,Sammon,1688035,8,0.0
+2.8,4.7,Anthropology,Andrew,Bickford,2364333,16,93.75
+3.0,4.0,Business,Ho Yin,Mak,2897921,1,100.0
+3.0,2.0,Political Science,Chantal,Berman,2907330,2,0.0
+3.7,3.5,Chemistry,Jennifer,Swift,622226,50,66.6667
+2.6,4.8,Fine Arts,Scott,Hutchison,1462391,8,100.0
+3.3,4.7,Arabic,Omar,Khalifah,1856507,3,66.6667
+3.2,3.9,Psychology,Jennifer,Woolard,734886,37,68.75
+1.0,5.0,Foreign Service,Katherine,Sixt,2486798,2,100.0
+2.7,5.0,Judaic Studies,Farah,Pandith,2773903,3,100.0
+4.0,3.0,Technology,Giovanni,Carnaroli,2905093,1,100.0
+3.0,5.0,Journalism,Paul,Albergo,2854547,2,100.0
+1.8,5.0,History,Marcia,Chatelain,1716186,19,100.0
+3.0,3.7,Spanish,Hortensia,Gutierrez,2454909,3,66.6667
+2.0,5.0,Psychology,Michael,Slipenkyj,2903684,1,100.0
+4.0,5.0,Philosophy,Sabrina,Leeds,2902507,1,100.0
+2.3,4.9,Health Science,Joan,Riley,94263,19,100.0
+3.9,4.1,Health Science,Alexander,Theos,1065927,9,66.6667
+1.8,5.0,Justice Studies,Josh,Ruebner,2630814,4,100.0
+1.7,4.8,Physics,Mak,Paranjape,940881,3,100.0
+3.0,1.0,Public Policy,Jennifer,Tobin,2014496,1,0.0
+2.0,5.0,Languages,Christine,Grand Favre,2868812,1,100.0
+2.0,5.0,Government,David,Blair,2901834,1,100.0
+2.7,5.0,Theology,John,Carr,2557436,3,100.0
+2.0,5.0,Nursing,Susan,Marden,2492072,1,100.0
+3.0,2.4,Business,Kelly,Baker,1247901,41,25.0
+1.0,2.0,Government,John,Gledhill,747337,1,100.0
+4.0,4.3,Mathematics,Nicole,Fernandez,1958953,4,100.0
+2.0,5.0,Theology,Mehmet,Saliygan,2460980,1,100.0
+2.7,4.0,English,Renee,Bailey,2867499,3,66.6667
+3.0,5.0,Religion,Theodore,Dedon,2513600,1,100.0
+3.3,5.0,Nursing,Susan,White,2396172,3,100.0
+2.9,4.5,Theology,Terrence,Reynolds,314628,48,62.5
+3.0,5.0,Management,Saya,Sone,2772083,1,100.0
+3.5,2.8,Economics,Nada,Eissa,1304223,12,66.6667
+1.7,5.0,Government,Nikolas,Gvosdev,747351,6,100.0
+3.3,3.3,Government,Andrew,Bennett,903433,114,48.7179
+2.6,4.1,Sociology,Dennis,"McNamara, S.J.",548236,18,33.3333
+1.5,5.0,English,Margot,Hughes,2870466,4,100.0
+3.5,1.8,Mathematics,William,Waldron,2715884,4,25.0
+3.9,3.4,Computer Science,Lisa,Singh,906985,19,33.3333
+5.0,2.0,Nursing,Tracy,Estes,2881476,1,0.0
+3.8,4.3,Japanese,Yoshiko,Mori,2311435,6,83.3333
+2.0,3.0,Management,Ellen,Eisenberg,2877687,1,0.0
+4.0,2.0,Law,Jonathan,Pitt,1413717,1,0.0
+3.6,3.2,Accounting,Rama,Ramamurthy,1762033,39,72.0
+3.4,2.9,Economics,Martin,Ravallion,1894950,16,46.1538
+3.3,4.6,International Studies,Albert,Pierce,2191386,12,91.6667
+3.1,3.6,Theology,Michael,Kessler,644684,8,50.0
+3.7,3.5,Philosophy,Francis,Ambrosio,315410,82,69.2308
+3.4,3.7,Arabic,Huda,Al-Mufti,1028326,25,88.8889
+2.3,3.8,Computer Science,Ami,Gates,2208977,14,78.5714
+2.4,4.2,English,Lori,Merish,824613,14,83.3333
+3.6,2.3,History,Howard,Spendelow,489931,60,17.6471
+1.9,4.8,Business,William,English,2328480,9,100.0
+3.3,4.3,Finance,Xiaofei,Zhao,2590809,4,75.0
+3.0,4.1,Linguistics,Paul,Portner,2317951,7,85.7143
+4.4,2.9,Economics,Roger,Lagunoff,44339,13,16.6667
+3.4,4.0,History,Zachary,Gardner,1799221,5,100.0
+3.3,3.6,Linguistics,Elizabeth,Zsiga,940877,11,33.3333
+2.5,5.0,Linguistics,Austin,Blodgett,2826281,2,100.0
+3.8,2.0,Philosophy,Omar,Talhouk,2579967,4,25.0
+2.9,4.6,Physics,Jeffrey,Urbach,940579,11,77.7778
+4.0,3.0,Biology,Mark,Rose,2841802,4,50.0
+2.0,4.0,German,Mary,Dupree,2808889,2,50.0
+3.6,4.4,Political Science,Kate,Chandler,1944829,15,90.9091
+3.3,4.8,Fine Arts,Mark,Anderson,1940878,9,100.0
+2.5,5.0,Asian Studies,Diana,Kim,2336553,4,100.0
+2.0,5.0,Government,Daniel,Grant,2844299,1,100.0
+3.7,2.6,English,Joy,Young,958232,44,42.8571
+3.0,4.0,Science,Jane,Ingram,2870068,1,100.0
+4.3,3.3,Government,Jeff,Lord,2842325,3,66.6667
+4.0,3.0,Foreign Service,Paul,Miller,2869497,1,0.0
+3.0,4.0,Business,David,Wallis,2869490,1,100.0
+1.8,4.2,English,John,Hirsh,1217172,20,83.3333
+3.3,3.7,Mathematics,Peter,Bonventre,2752324,6,66.6667
+3.0,3.0,Linguistics,Bradford,Salen,2868224,1,0.0
+1.5,4.5,Spanish,Abbie,Finnegan,2837219,2,100.0
+2.5,4.0,Linguistics,Kristin,Rock,2798491,2,50.0
+2.9,4.0,Business,Rahul,Gupta,2648716,10,80.0
+4.0,5.0,English,Amy,Bangerter,2866788,1,100.0
+2.4,3.9,Theology,Tarmo,Toom,2055556,45,70.0
+2.3,4.9,English,Jee Yoon,Lee,2312455,9,100.0
+3.6,4.3,Economics,William,Jack,940543,18,60.0
+3.5,2.6,German,Friederike,Eigler,629478,8,50.0
+2.3,3.1,Business,Jasmina,Chauvin,2587784,7,57.1429
+3.3,5.0,Spanish,Ivan,Espinosa Orozco,2358596,6,100.0
+2.5,5.0,Health,Syed,Wahid,2740302,2,100.0
+3.3,4.4,International Politics,Daniel,Byman,598219,14,75.0
+2.3,5.0,Theater,Alexandra,Templer,2739741,11,100.0
+2.0,4.8,African-American Studies,Zandria,Robinson,2782262,4,100.0
+2.0,5.0,International Politics,John,Cohen,2855808,1,100.0
+3.4,2.5,Biology,Edward,Barrows,940558,18,26.6667
+3.5,2.0,German,Ekaterina,Soloveva,2702684,2,50.0
+3.0,5.0,Security Studies,John,Cohen,2850658,1,100.0
+4.5,5.0,Security Studies,Sebastian,Bae,2839003,2,100.0
+2.5,2.8,International Studies,Joseph,Kennedy,1080186,4,0.0
+3.0,5.0,German,Maria,Speggiorin,2845953,1,100.0
+5.0,2.0,Government,Alysson,Oakley,2844289,1,0.0
+2.8,3.6,Economics,Lidia,Ceriani,2288307,12,41.6667
+2.3,4.8,Philosophy,Jake,Earl,1817905,4,100.0
+1.8,5.0,English,Nathanael,Brown,2417343,6,100.0
+3.8,3.1,Nursing,Ladan,Eshkevari,999852,12,100.0
+3.3,3.3,Economics,Carol,Rogers,365940,242,58.6207
+3.2,4.6,Government,David,Edelstein,373574,67,83.3333
+3.2,3.6,International Politics,Sonia,Sáenz De Oger,2262188,5,60.0
+1.6,4.8,Sociology,Gaurav,Pathania,2575151,5,100.0
+3.0,5.0,Spanish,Leopoldo,Gonzalez,2795210,1,100.0
+3.0,2.5,Linguistics,David,Lightfoot,473864,5,0.0
+2.0,5.0,Nursing,Justin,Smith,2062031,3,100.0
+3.1,5.0,History,Hillar,Schwertner,2436670,8,100.0
+4.4,4.9,Linguistics,John,Beavers,960695,7,100.0
+1.0,5.0,Foreign Service,Khaled,Elgindy,2803244,1,100.0
+2.7,4.0,Women's Studies,Sina,Lee,2646931,17,75.0
+2.8,4.0,Linguistics,Natalie,Schilling-Estes,527585,10,60.0
+3.0,4.8,Psychology,Deborah,Phillips,490471,18,100.0
+3.0,5.0,Finance,Michael,Cichello,2735331,2,100.0
+3.2,3.4,Management,Bharat,Kaku,829884,34,80.0
+3.1,3.0,Spanish,Abelardo,Hernando,176663,18,100.0
+2.7,3.3,Business,Elaine,Romanelli,24206,6,100.0
+2.4,4.3,Health Care Studies,Robin,Goldenberg,610632,35,100.0
+4.5,5.0,Nursing,Jacki,Meinhardt,2809620,4,100.0
+3.0,5.0,Studio Art,Negar,Nahidian,2692840,1,100.0
+1.6,3.5,Psychology,Paul,Merritt,2055563,11,75.0
+2.9,3.8,Theology,Adam,Rasmussen,2052015,37,66.6667
+3.8,3.0,Computer Science,Grace,Hui Yang,1837668,20,52.6316
+2.0,5.0,Theology,Annie,Selak,2803696,1,100.0
+2.6,4.6,Spanish,Rocio,Chueco Montilla,2693419,5,100.0
+4.5,2.0,Economics,John,Rust,1868629,4,100.0
+4.0,4.5,Management,Allison,Tucker,2398225,2,100.0
+2.4,3.1,Management,Natalia,Lorinkova,2259705,15,60.0
+4.5,2.5,Chemistry,Richard,Weiss,941466,53,28.5714
+3.0,2.5,Management,Monica,Gamez-Djokic,2792895,2,50.0
+4.3,2.3,Chemistry,Paul,Roepe,388253,12,33.3333
+3.7,3.9,History,James,Collins,494790,46,76.9231
+3.0,3.3,Sociology,Katharine,Donato,2703657,3,100.0
+2.3,4.5,Classics,Dennis,McManus,396553,33,71.4286
+2.7,4.4,English,Margaret,Debelius,498508,21,100.0
+3.0,3.6,Accounting,James,Hemelt,970624,4,50.0
+4.1,2.9,Art History,Areli,Marina,741760,9,50.0
+2.4,4.5,Arabic,Fatima,Kharbouch,1677424,5,100.0
+3.1,3.8,Business,Stanley,Nollen,940697,8,0.0
+4.5,1.5,Economics,Lawrence,Costa,2509363,2,0.0
+2.0,3.0,Government,Maya,Kornberg,2793715,1,0.0
+3.6,2.1,Spanish,Karen,Breiner-Sanders,328652,20,0.0
+3.4,4.2,International Studies,Mariam,Banahi,2688088,5,80.0
+2.5,5.0,Chinese,Philip,Ivanhoe,2715882,4,100.0
+3.0,5.0,International Studies,Milan,Vaishnav,2451137,2,100.0
+3.5,5.0,Spanish,Dana,Hill,2760639,2,100.0
+3.0,5.0,Government,Elton,Skendaj,2793696,1,100.0
+3.7,2.8,Art History,Diane,Apostolos-Cappadona,880703,10,0.0
+2.0,4.7,English,Karen,Shaup,1782295,28,100.0
+3.1,4.3,Humanities,Victoria,Pedrick,134562,32,88.8889
+2.0,2.7,Public Policy,Anne,Cammisa,2276318,3,33.3333
+2.3,3.0,Management,Michael,McDermott,1922316,6,40.0
+4.3,2.0,English,Joe,Napolitano,868554,3,33.3333
+3.3,3.3,Philosophy,Marcello,Antosh,2765361,4,50.0
+3.0,2.0,Science,Debbie,Barrington,2787279,2,0.0
+3.0,4.3,French,Patricia,Balestra,2448231,6,100.0
+3.0,5.0,Foreign Service,Seamus,Hughes,2507063,1,100.0
+3.5,2.9,Nursing,Margaret,Nolan,1306652,8,50.0
+2.7,5.0,Anthropology,Daniela,Brancaforte,2649946,3,100.0
+4.0,1.0,Theology,Dale,Irvin,2782343,1,0.0
+3.0,3.9,International Studies,Charles,Kupchan,486424,14,0.0
+2.1,5.0,Women's Studies,Sara,Collina,2335193,11,100.0
+2.0,3.7,Theology,Matthew,Anderson,2402196,21,61.9048
+3.0,3.0,Philosophy,Thomas,Mulherin,2582574,1,0.0
+2.0,4.9,International Studies,Alexander,Thurston,2198354,7,100.0
+2.8,4.3,Marketing,Sean,Blair,2055092,25,80.9524
+2.8,5.0,Nursing,Chandra,Burnside,2245182,4,100.0
+3.0,5.0,Spanish,Matt,Dearstyne,2774144,1,100.0
+3.0,2.0,Business,Sudipta,Dasmohapatra,2773024,1,0.0
+2.0,5.0,Arabic,Yehai,Mohamed,1908396,1,100.0
+3.0,4.5,Linguistics,Grace,Sullivan Buker,2314735,4,75.0
+3.0,4.1,Chinese,Wen-Hui,Li,522426,35,78.5714
+3.0,5.0,Spanish,Leonardo,Carvajal,2768025,1,100.0
+2.5,5.0,Finance,Ian,Appel,2761008,2,100.0
+2.0,1.0,Latin American Studies,Camille,Gaskin Reyes,2765741,1,0.0
+1.0,5.0,Religion,Jordan,Duffner,2763479,1,100.0
+3.5,4.4,International Studies,Scott,Taylor,308890,26,87.5
+4.0,4.3,Spanish,Maisha,Mitchell,1583985,9,85.7143
+3.5,3.8,Philosophy,Tony,Manela,1401674,8,50.0
+3.0,4.8,International Studies,Moran,Stern,2408851,5,100.0
+5.0,4.0,Public Policy,Raphael,Calel,2330553,1,100.0
+2.0,5.0,Music,Fred,Hosken,2763117,1,100.0
+2.6,2.5,Chemistry,Jong-In,Hahm,1634604,14,33.3333
+2.6,4.0,Spanish,Guadalupe,Cuestas,2436069,11,81.8182
+2.8,2.9,Chemistry,Toshiko,Ichiye,940546,5,100.0
+2.5,4.5,Spanish,Emma,Tierney,2698655,2,100.0
+3.9,3.1,Mathematics,Matthias,Eller,371214,47,71.4286
+3.2,3.6,Biology,Paul,Cote,793127,13,50.0
+3.5,4.5,French,Geraldine,Simonnet,2711929,2,100.0
+5.0,4.0,Journalism,Haley,Muse,2745755,1,0.0
+2.5,4.8,African-American Studies,Marcus,Board Jr.,2315152,10,90.0
+3.8,2.3,Mathematics,Alexander,Shumakovitch,2736434,4,25.0
+1.5,4.8,English,Nancy,Overman,1360867,8,100.0
+2.9,4.2,Theater,Arthur,Murphy,1357923,10,80.0
+1.8,4.1,Marketing,Jimmy,Lynn,2146215,4,50.0
+3.0,5.0,Continuing & Prof. Studies,Elad,Meshulam,2759530,1,100.0
+2.2,5.0,Biology,Kaitlyn,Choi,2328002,9,100.0
+2.0,5.0,Arabic,Zein,El-Amine,2744806,1,100.0
+3.0,3.7,Public Policy,William,Gormley,1696483,3,100.0
+4.0,3.4,Science,Joseph,Neale,91801,69,50.0
+3.3,4.8,Mathematics,Kodie,McNamara,2441025,4,100.0
+2.6,4.7,Spanish,Christine,Bistline-Bonilla,2091546,12,87.5
+3.0,5.0,Linguistics,Bertille,Obi,2686338,1,100.0
+2.1,4.7,Theology,Theresa,Sanders,278782,100,88.8889
+3.0,5.0,Justice Studies,Charles,Villa-Vicencio,2750463,1,100.0
+3.8,3.6,Theology,Airen,Hall,1842127,9,50.0
+3.3,2.7,Economics,Christopher,Chambers,2555531,3,33.3333
+2.3,4.6,English,Laura,Hartmann,2315184,16,93.75
+1.8,5.0,Theater,Michael,Williams,2592006,4,100.0
+2.0,5.0,Nursing,Kari,Leland,2745611,1,100.0
+4.0,1.0,Nursing,Erika,Hefke,2543412,3,0.0
+3.8,4.0,Nursing,Margaret,Granitto,1573796,4,100.0
+3.0,3.0,Government,Bassam,Haddad,641311,4,0.0
+1.9,4.8,International Politics,Elizabeth,Stephen,520525,26,100.0
+2.9,4.5,History,John,Esposito,430389,12,100.0
+2.8,3.8,International Business,Stephen,Weymouth,1720401,5,66.6667
+3.0,5.0,Government,Andrew,Szarejko,2601622,2,100.0
+2.2,3.3,Religion,Michael,Dyson,1152203,20,55.5556
+4.0,3.2,History,Edward,Kolla,1564013,9,50.0
+3.0,5.0,Continuing & Prof. Studies,Simon,Cleveland,2679514,1,100.0
+2.0,5.0,Law,Christopher,Metzler,1254933,2,100.0
+3.0,5.0,Security Studies,Paula,Doyle,2716261,1,100.0
+4.5,1.0,International Politics,Brenda,Shaffer,2441144,2,0.0
+3.0,5.0,Journalism,Emilia,Ferrara,2554302,1,100.0
+3.1,3.1,English,Hunter,Hoskins,2444200,8,62.5
+2.5,4.3,Theology,Alphonso,Saville,2399748,10,80.0
+2.4,4.1,Philosophy,Sandy,Koullas,2416977,8,87.5
+3.0,5.0,Finance,Eric,Schwartz,2504319,3,100.0
+3.8,2.8,Economics,Alejandro,Badel,2282949,12,50.0
+4.0,4.1,Accounting,Patricia,Fairfield,788870,21,71.4286
+2.7,3.7,Philosophy,Keyvan,Shafiei,2554788,6,66.6667
+2.2,4.7,Spanish,Amanda,Ulldemolins Subirats,2435497,11,100.0
+1.5,3.5,Philosophy,Madeline,Eller,2536494,4,75.0
+5.0,1.0,Security Studies,Markus,Garlauskas,2703634,1,0.0
+4.0,3.6,Spanish,Veronica,Salles-Reese,522412,11,75.0
+2.0,5.0,International Studies,Shaun,Casey,2365975,4,100.0
+2.6,4.5,Marketing,Simon,Blanchard,1551610,14,100.0
+2.7,5.0,History,Jamie,Martin,2563743,7,100.0
+2.9,4.1,Art History,Elizabeth,Prelinger,522866,29,100.0
+3.0,5.0,History,Thomas,Loyd,2611833,1,100.0
+2.2,4.0,Sociology,Bill,Daddio,291621,45,100.0
+3.4,2.9,English,Ed,Ingebretsen,208311,23,100.0
+1.7,5.0,Theology,Chauncey,Handy,2646984,3,100.0
+2.4,4.0,English,Kathryn,Goodman,2561769,5,80.0
+2.0,4.3,Art History,Susan,Nalezyty,2237943,3,66.6667
+3.3,4.9,Public Policy,Zeynal,Karaca,2564571,7,100.0
+2.1,4.1,Philosophy,John,Saladino,2455844,7,71.4286
+2.0,5.0,Sociology,Rahsaan,Mahadeo,2695320,1,100.0
+4.0,3.0,Linguistics,Elizabeth,Merkhofer,2461578,1,0.0
+3.0,5.0,Government,Ester,Sigillo,2696481,2,100.0
+3.5,4.5,Philosophy,Frank,Ambrosio,2693206,2,100.0
+2.0,5.0,Linguistics,Seyma,Toker,2691776,1,100.0
+3.3,4.4,Spanish,Valeria,Meiller,2282434,7,71.4286
+4.2,3.3,Economics,Daniel,Westbrook,310534,29,33.3333
+3.0,2.0,Judaic Studies,Benjamin,Haddad,2697167,1,0.0
+2.5,3.7,Government,Dennis,Ross,936529,11,33.3333
+2.0,5.0,Science,Wesley,Della Volla,2696665,1,100.0
+3.0,4.9,International Politics,Robert,Gallucci,2145009,4,100.0
+3.0,5.0,Linguistics,Maya,Barzilai,2692827,1,100.0
+4.0,1.7,Design,Ann,Pendleton-Jullian,1934736,3,0.0
+2.9,3.6,Anthropology,Mubbashir,Rizvi,1958890,27,94.1176
+2.5,4.5,German,Marianna,Pankova,1262489,6,100.0
+2.8,5.0,Psychology,Steven,Holochwost,1968746,4,100.0
+1.0,4.5,Health Administration,Laura,Anderko,2549410,2,100.0
+2.4,4.0,Theology,Peter,Phan,597149,21,87.5
+2.3,4.1,English,Matthew,Pavesich,2131487,6,60.0
+4.7,2.6,Health Science,Allan,Angerio,138691,87,0.0
+2.4,3.1,Anthropology,Elzbieta,Gozdziak,825839,10,50.0
+2.8,5.0,Philosophy,Eric,Sampson,2660969,5,100.0
+4.0,1.0,Political Science,Tod,Linberg,2687403,1,0.0
+2.0,4.0,Sociology,Diego,De Los Rios,2686917,1,100.0
+5.0,3.0,Continuing Education,Scott,Davis,2635403,1,0.0
+3.7,3.6,Education,Randall,Bass,1305706,6,100.0
+3.1,3.2,Finance,Richard,Sweeney,811010,19,0.0
+2.6,4.9,Nursing,Carrie,Sabatelli-Kirkpatrick,579225,5,100.0
+4.0,4.9,Public Policy,Adriana,Kugler,2473503,11,100.0
+4.0,2.0,Nursing,Eva,Fried,2274451,1,0.0
+3.0,3.0,Nursing,Maureen,Cavanagh,2672753,1,0.0
+4.1,2.8,Theology,Diane,Yeager,313276,85,40.0
+2.3,3.3,Science Technology & Society,Colin,Carlson,2636354,6,50.0
+2.4,3.1,Economics,Brian,Madigan,1673318,31,50.0
+2.6,4.6,Political Science,Jennifer,Long,523526,11,100.0
+2.0,4.0,Film,Bernard,Cook,1655053,1,100.0
+3.3,1.9,Turkish,David,Cuthell,1083817,4,0.0
+2.5,3.2,French,Amadou,Kone,510895,17,100.0
+3.5,3.2,Chemistry,Karah,Knope,2056502,15,33.3333
+2.5,4.5,Linguistics,Aysenur,Sagdic,2588570,4,100.0
+1.8,3.6,Portuguese,Michael,Ferreira,992769,15,75.0
+3.4,5.0,Government,Sam,Potolicchio,1224851,97,100.0
+3.9,4.0,Accounting,Alan,Mayer-Sommer,373573,76,75.0
+5.0,1.0,International Studies,Joseph,Smaldone,1512762,1,0.0
+1.5,4.0,Science Technology amp Society,Brian,Toohey,2318747,2,50.0
+2.7,3.1,Business,Betsy,Sigman,553023,36,25.0
+3.0,5.0,Women's Studies,April Sizemore,Barber,2298578,1,100.0
+3.8,3.4,Linguistics,Hannah,Sande,2430924,5,60.0
+3.5,4.3,History,Catherine,McKenna,1887692,14,100.0
+2.7,3.1,Spanish,Elena,Herburger,804305,13,75.0
+2.4,3.3,International Politics,James,Reardon-Anderson,1706151,8,50.0
+2.5,4.0,French,Caroline,Futamura,2389832,2,100.0
+3.0,5.0,Spanish,Xabier,Fole Varela,2659285,1,100.0
+3.0,4.0,History,Kathryn,Olesko,357084,45,69.2308
+3.0,3.4,African-American Studies,Soyica,Colbert ,1969858,4,33.3333
+2.0,4.8,Physics,Rhonda,Dzakpasu,2009989,4,50.0
+1.9,4.0,Marketing,Craig,O'Connor,308731,54,100.0
+2.2,4.9,Government,Samuel,Visner,1973268,5,100.0
+4.0,1.0,Psychology,Alumit,Ishai,2648653,2,0.0
+2.0,5.0,Economics,Ami,Ko,2584611,1,100.0
+4.1,3.9,Arabic,Hanaa,Kilany,906683,31,75.0
+3.0,5.0,Justice Studies,Kimberly,Huisman Lubreski,2655447,1,100.0
+2.3,3.8,Classics,Polyvia,Parara,850332,9,100.0
+3.2,3.7,Geology,Tom,Cronin,620986,5,0.0
+3.4,3.6,Economics,Rodney,Ludema,530278,18,44.4444
+3.5,2.4,Philosophy,Luke,Semrau,2471991,12,25.0
+2.0,4.7,Spanish,Anne,Calderon,1441574,9,100.0
+3.7,5.0,Nursing,Khalid,Garman,2342696,6,100.0
+2.0,5.0,Spanish,Brisa,Garcia,2631189,2,100.0
+2.0,5.0,Health,Neeraj,Mistry,2603819,1,100.0
+3.1,3.9,Women's Studies,Elizabeth,Velez,456368,21,100.0
+3.0,5.0,Government,Alexander,Podkul,2649156,1,100.0
+5.0,1.0,Economics,Zhaoyang,Hou,2597600,1,0.0
+4.0,3.3,Marketing,Tatiana,Dyachenko,2259701,3,66.6667
+3.5,4.5,German,Michelle,Hardy,2622807,2,100.0
+2.0,3.5,Sociology,Kim,Huisman Lubreski,2323712,2,50.0
+3.0,5.0,Public Policy,Lutz,Sager,2645223,1,100.0
+3.0,5.0,French,Deborah,Lesko Baker,2645157,1,100.0
+2.2,5.0,Music,Anna,Celenza,974981,20,100.0
+2.8,4.6,Linguistics,Nicholas,Subtirelu,2260106,5,100.0
+3.0,4.5,Linguistics,Alison,Biggs,2550601,4,100.0
+3.3,5.0,Political Science,Peter Paul Anatol,Lieven,2478804,3,100.0
+4.4,2.0,Economics,Rajeev,Bhattacharya,2106583,21,60.0
+2.0,3.9,German,Joe,Cunningham,1969458,4,100.0
+2.3,4.4,Russian,Lioudmila,Fedorova,940879,19,80.0
+3.0,3.0,Theater,Robert,Jansen,2630816,1,0.0
+1.0,5.0,Journalism,Elizabeth,Shogren,2630813,1,100.0
+1.6,4.6,English,Michael,Collins,405662,57,100.0
+3.4,4.7,Management,Brooks,Holtom,319626,25,100.0
+2.8,4.3,History,Judith,Tucker,521969,9,100.0
+3.1,4.1,Sociology,Timothy,Wickham-Crowley,377347,41,66.6667
+2.9,4.4,English,Daniel,Shore,1658479,13,60.0
+2.8,4.3,Mathematics,Hans,Engler,487922,35,100.0
+3.0,5.0,Nursing,Fern,Aspen,2616163,1,100.0
+3.3,4.5,Pharmacology,Jonathan,Puhl,2056849,3,100.0
+2.7,4.0,Theology,Joseph,Murphy,278778,64,75.0
+2.3,4.3,English,Norma,Tilden,540238,23,100.0
+2.5,4.0,Mathematics,Mary,Erb,433139,81,100.0
+2.0,5.0,Science Technology & Society,Pascal,Girard,2528672,2,100.0
+3.0,3.0,Arabic,Youssef,Haddad,2567020,2,50.0
+2.1,4.3,Spanish,Tyler,Bergin,2224817,8,75.0
+4.0,4.5,Spanish,Marta,Gonzalez,2585045,2,100.0
+4.0,4.5,Classics,Evan,Jewell,2592992,2,100.0
+3.0,5.0,Political Science,Diana,Owen,1398948,1,100.0
+2.7,2.7,Philosophy,Cassie,Herbert,2057031,3,0.0
+3.0,3.3,Philosophy,Joseph,Jebari,2450466,3,66.6667
+3.4,3.2,Biology,Linda,Green,2447951,9,44.4444
+3.3,4.3,History,Tamara,Sonn,2078108,13,80.0
+3.6,4.6,Finance,Katherine,Waldock,2368224,12,100.0
+3.4,4.0,Spanish,Francisco,Larubia-Prado,625038,17,100.0
+2.0,1.0,Business,Matthew,Hoover,2468626,2,0.0
+3.0,2.0,Management,Christopher,Parker,2289572,1,0.0
+4.0,3.0,Economics,Bob,Cumby,610864,26,42.8571
+2.9,3.9,English,Kathryn,Temple,605039,7,100.0
+2.5,3.7,Psychology,Chandan,Vaidya,134556,13,50.0
+3.0,2.2,Philosophy,Paul,Cudney,1869971,8,14.2857
+2.4,1.8,Theology,Larry,Perry,2365733,5,20.0
+2.8,3.8,Spanish,Colleen,Moorman,1675874,10,66.6667
+3.6,4.4,Accounting,David,Erkens,2432808,7,85.7143
+2.2,3.8,International Studies,Alona,Bachi,2497038,5,60.0
+3.0,3.0,International Politics,Ben,Miller,2313973,2,50.0
+1.5,5.0,Economics,J J,Naddeo,2393315,2,100.0
+3.0,5.0,Marketing,Christie,Nordhielm,2592743,1,100.0
+1.4,4.1,Spanish,Gwen,Kirkpatrick,654488,5,50.0
+2.7,3.2,Philosophy,Judith,Lichtenberg,1115511,29,60.0
+3.5,4.5,Government,Elizabeth,Saunders,2582486,2,100.0
+2.1,4.3,Government,Thomas,Kerch,1716778,18,85.7143
+3.3,4.4,Asian Studies,Juei-Chen,Hsiao,919981,34,100.0
+2.3,4.4,Theology,Angela,Rasmussen,2295001,11,81.8182
+3.0,1.0,Security Studies,Abe,Denmark,2589562,1,0.0
+2.4,4.2,English,John,Pfordresher,415636,32,100.0
+4.5,2.5,International Business,Ross,Harrison,2366895,4,25.0
+3.0,5.0,Spanish,Teresa,Carbayo,2588058,1,100.0
+3.8,2.3,Sociology,Robert,Groves,2401280,6,33.3333
+1.0,3.0,Business,Mike,Malloy,2587574,1,0.0
+3.0,4.5,International Politics,Ira,Forman,2575249,2,100.0
+1.5,5.0,Sociology,Michael,Burke,2435999,2,100.0
+3.5,4.0,Government,Greg,Miller,2270730,2,100.0
+2.2,3.8,French,Shelley,Temchin,308741,26,75.0
+3.2,2.1,Sociology,William,McDonald,497269,25,0.0
+2.5,5.0,Spanish,Cristian,Crusat Schretzmeyer,2356045,4,100.0
+3.6,4.0,Philosophy,R. Bruce,Douglass,388223,82,75.0
+1.8,3.5,Spanish,Abel,Flores,2216401,4,50.0
+1.0,5.0,Languages,Meghan,Birch,2465579,2,100.0
+3.4,1.7,Art History,Heather,Turnbow,1886322,5,0.0
+3.0,3.2,History,Jordan,Sand,375383,20,42.8571
+2.8,4.0,International Politics,Thomas,Dodd,495988,17,60.0
+1.4,3.8,Theology,Joseph,Wimmer,1865194,23,92.8571
+4.0,2.0,Business,Shane,Courtland,2562501,2,0.0
+1.6,4.7,Health Science,Bernard,Horak,743416,7,100.0
+3.5,3.7,Spanish,Maria,Wear,373910,49,100.0
+2.5,2.0,Economics,Carolina,Arriagada,2503923,2,50.0
+2.6,3.4,Government,Robert,Lieber,301995,34,75.0
+3.0,4.0,Finance,George,Comer,757868,16,66.6667
+1.8,4.8,English,Michael,Harwick,2424247,5,100.0
+2.5,4.5,Chemistry,Jenner,Gutierrez,1999233,2,100.0
+4.0,3.0,Nursing,Kaye,Bultemeier,2562596,1,0.0
+4.0,5.0,History,Max,Oidtmann,1862113,5,100.0
+3.7,4.2,English,Kelley,Wickham-Crowley,14036,16,60.0
+2.2,4.6,Management,Marcia,Miceli,1384085,5,100.0
+2.9,3.8,Biology,Michael,Hickey,1125923,10,75.0
+1.6,5.0,Sociology,Peter,Cookson,2046419,7,85.7143
+3.0,2.4,International Studies,Michael,Czinkota,376325,53,0.0
+3.0,3.2,Finance,David,Walker,1431154,9,80.0
+3.5,4.1,Theology,Kevin,O'Brien,1333119,6,0.0
+2.4,5.0,Classics,Zachary,Herz,2436000,5,100.0
+3.5,4.0,Classics,Rachel,Philbrick,2367161,2,50.0
+3.0,3.3,History,Alexander,Macartney,2358588,4,50.0
+3.2,4.8,Linguistics,Margaret,Malone,2017587,5,100.0
+3.3,2.0,Mathematics,Chrystine,Tadler,2059797,3,33.3333
+3.0,4.3,History,Carol,Benedict,312402,27,85.7143
+2.3,5.0,Health Science,Maria,Cambraia,2480923,3,100.0
+3.0,1.0,Accounting,Daniel,Cautis,2031089,1,0.0
+2.4,3.5,Philosophy,Kimberly,Leighton,2310517,7,57.1429
+3.4,3.1,Health Administration,Farrokh,Alemi,1275457,20,100.0
+4.0,3.0,Public Policy,Simone,Bunse,1932034,3,0.0
+2.6,4.7,English,Caetlin,Benson-Allott,1519848,13,66.6667
+4.3,3.8,History,Zackary,Gardner,1935810,6,100.0
+3.0,4.0,Philosophy,Michael,Barnes,2133944,2,100.0
+2.6,4.3,Economics,Mustafa,Karakaplan,2173949,40,92.5
+2.6,4.7,Russian,Marcia,Morris,143045,42,87.5
+2.4,5.0,Theology,Michael,Higgins,2435492,5,100.0
+1.0,2.0,History,Patricia,Tillman,2500397,1,100.0
+2.9,4.2,Business,Allyson,Adrian,928950,11,75.0
+2.3,4.7,Portuguese,Willyam,Thums,2330935,3,100.0
+3.2,4.6,Continuing Education,Francesco,Grigoli,2465795,5,100.0
+5.0,1.0,Law,Hope,Babcock,2496187,2,0.0
+3.0,5.0,Humanities,Jessica,Ciani-Dausch,2496198,1,100.0
+3.0,2.4,Theology,Daniel,Madigan,1205002,11,50.0
+3.1,2.7,Philosophy,Madison,Powers,202820,24,100.0
+2.9,4.0,Economics,Andrea,Wilson,2225163,8,75.0
+1.8,3.3,Theology,Brian,McDermott,284577,12,0.0
+2.5,3.1,Management,Douglas,McCabe,519917,68,88.8889
+2.7,2.9,Philosophy,Kristin,Primus,2056470,6,100.0
+4.0,1.7,Business,Murat,Koksalan,2304238,3,0.0
+2.3,5.0,Science Technology & Society,Monica,Medina,2365386,3,100.0
+3.1,3.5,Psychology,Sandra,Calvert,490580,30,75.0
+2.0,4.0,Government,Madeleine,Albright,2490032,1,100.0
+3.3,2.3,Economics,Henry,Hyatt,2421859,3,33.3333
+2.5,4.0,Catholic Studies,Drew,Christiansen,2216630,2,100.0
+3.5,4.0,History,Brian,Taylor,2141860,8,66.6667
+2.0,1.0,Public Policy,Rachel,Jablonowski,2480786,1,0.0
+3.0,3.7,Philosophy,Jeremy,Sheehan,2426811,3,66.6667
+3.2,2.8,Business,So Yeon,Chun,1812360,19,22.2222
+1.0,5.0,English,Athelia,Knight,1260228,3,100.0
+2.0,4.0,German,Noelle,Rettig,2484316,1,100.0
+3.0,5.0,Economics,Amer,Al Adhadh,1692055,10,100.0
+2.0,5.0,Women's Studies,C Nicole,Mason,2450567,2,100.0
+3.9,2.3,Health Science,Myrtle,McCulloch,516656,43,25.0
+3.3,3.3,History,Geoffrey,Traugh,2436573,3,66.6667
+2.8,5.0,German,Douglas,McKnight,2436005,4,100.0
+4.0,3.0,Science Technology & Society,Christopher,Wilson,2376410,4,50.0
+3.7,3.2,Communication,Matthew,Tinkcom,269541,18,0.0
+4.0,5.0,Political Science,Andrew,Novo,1599065,1,100.0
+3.0,3.0,Computer Science,Gideon,Frieder,1683689,3,100.0
+2.7,4.3,Mathematics,James,Sandefur,313444,39,100.0
+2.2,3.5,Theology,Gerard,Mannion,1860638,5,0.0
+2.2,4.5,Health Care Studies,Ridgeway,Addison,1441552,8,100.0
+4.4,3.0,Economics,Franco,Peracchi,2014970,8,83.3333
+2.5,5.0,Arabic,Abdullah,Soufan,2370259,2,100.0
+1.8,5.0,Spanish,Gabriela,DeRobles,2057733,6,100.0
+2.0,5.0,Spanish,Jafte,Robles Lomeli,2312198,2,100.0
+2.8,4.1,Sociology,Leslie,Hinkson,1449174,10,100.0
+2.3,1.8,Economics,Alexandra,Solovyeva,2402772,6,16.6667
+2.3,4.8,Mathematics,Daniel,Fein,2324392,4,100.0
+1.8,4.8,Catholic Studies,Mark,Gray,1731921,7,100.0
+3.0,1.0,Mathematics,Jeng-Eng,Lin,2378791,1,0.0
+3.6,4.0,History,David,Painter,271121,30,63.6364
+4.0,4.0,Philosophy,Nanette,Ryan,2452179,1,100.0
+4.0,2.5,International Business,Gerald,West,2062195,2,0.0
+3.3,2.5,Theology,Carmelo,Santos,1643687,8,40.0
+2.7,3.0,English,Rachel,Grabowski,2372695,3,33.3333
+2.3,4.1,Spanish,Lucia,Donatelli,2123882,7,80.0
+2.7,5.0,Philosophy,Hailey,Huget,2159875,3,100.0
+3.0,4.0,Government,Nolan,Bennett,2205891,5,80.0
+3.6,4.8,Accounting,Allison,Koester,1715731,7,100.0
+3.0,4.0,German,Willi,Barthold,2445400,1,100.0
+2.4,4.5,Biology,Maria,Donoghue,937999,39,100.0
+3.5,3.5,English,Gretchen,Henderson,2317966,2,100.0
+2.3,5.0,Spanish,Alfredo,Poggi,2214456,8,100.0
+3.0,5.0,French,Fabienne,Spier,2426978,1,100.0
+3.3,3.2,Economics,Anil,Nathan,2096269,20,40.0
+1.9,3.6,History,Dennis,Deletant,2043148,10,33.3333
+4.0,3.3,Biology,Michael,Cole,1663614,2,0.0
+3.1,4.0,Communication,Jeanine,Turner,1073315,8,83.3333
+3.2,3.5,Sociology,Jose,Casanova,1507454,5,100.0
+4.0,3.3,Communication,Irene,WU,1650052,2,100.0
+2.0,5.0,Theology,Roshan,Abraham,2435075,1,100.0
+3.4,4.2,International Studies,Samir,Shehata,492142,8,100.0
+3.0,4.0,Accounting,Matt,Brockwell,2433984,1,100.0
+3.0,5.0,Pharmacology,Brandon,Dyson,2390751,2,100.0
+2.7,2.8,Economics,Pedro,Gete,1441488,27,50.0
+2.7,4.4,History,Siobhan,Doucette,1859858,6,100.0
+3.5,4.5,International Politics,Robert,McKenzie,2226347,8,87.5
+4.0,5.0,Government,Martin,Tankleff,2344143,1,100.0
+2.8,4.7,Spanish,Will,Travers,2081281,7,83.3333
+4.0,1.9,Physics,Joe,York,804517,3,0.0
+2.0,5.0,Biology,Jeffrey,Huang,2418287,1,100.0
+3.8,3.7,Music,Flawn,Williams,2076630,4,33.3333
+3.0,3.5,International Business,Alan,Beard,824787,2,100.0
+3.0,1.0,Science Technology amp Society,Elias,Hinckley,2331069,1,0.0
+4.0,4.3,Anthropology,Marjorie,Balzer,983429,9,100.0
+4.4,4.0,Business,Bardia,Kamrad,1082777,9,100.0
+3.0,1.0,Health Administration,Daniel,O'Donnell,2403942,1,0.0
+2.4,4.2,Theater,Sue,Roeglin,586296,7,33.3333
+5.0,3.0,Theology,Sallie,King,2136510,2,0.0
+2.0,5.0,Government,Molly,Inman,2400300,1,100.0
+3.2,4.2,Religion,Matthew,Taylor,2226999,5,80.0
+3.0,5.0,Neuroscience,Sean,Carey,2328580,1,100.0
+3.0,5.0,Economics,Deepak,Bhattasali,1779178,3,100.0
+3.5,3.1,Physics,Paola,Barbara,520610,11,100.0
+3.6,3.1,History,Curtis,Murphy,1657548,11,50.0
+2.7,5.0,Arabic,Muhammad,Habib,2314317,3,100.0
+4.5,3.8,Design,Arjun,Dhillon,1965338,8,100.0
+3.9,4.2,Spanish,Barbara,Mujica,524933,9,100.0
+2.3,5.0,Women's Studies,Katherine,Costello,2326851,3,100.0
+1.0,5.0,History,Adrienne,Kates,2387253,1,100.0
+2.5,5.0,Art History,Keren,Hammerschlag,2260104,4,100.0
+3.8,3.4,Health Administration,Purva,Rawal,1963106,6,100.0
+3.0,5.0,Foreign Service,Nahid,Kabir,2381018,1,100.0
+2.4,4.6,Accounting,Ed,Machir,882906,8,50.0
+2.7,5.0,Spanish,Yoel,Castillo Botello,2184305,6,100.0
+2.6,4.4,History,Richard,Kuisel,1646217,5,100.0
+4.5,3.5,Computer Science,Wenchao,Zhou,2251604,4,50.0
+3.0,4.7,Philosophy,Daniel,Threet,2125326,3,100.0
+3.0,3.0,Science Technology & Society,Sydnie,Lieb,2377753,1,0.0
+1.9,4.3,Spanish,Allison,Caras,1972750,8,66.6667
+3.7,3.9,Computer Science,Jeremy,Bolton,2099201,10,75.0
+2.7,5.0,German,Aleksandra,Starcevic,2187515,3,100.0
+2.9,2.3,History,David,Goldfrank,143048,62,25.0
+2.3,4.5,Catholic Studies,Ilia,Delio,2013018,3,100.0
+2.0,4.2,Theology,Raymond,Kemp,456498,11,100.0
+3.7,5.0,Music,David,Molk,2257001,3,100.0
+3.0,4.0,Theology,Mckay,Holland,2191051,1,100.0
+2.8,4.3,Theology,Tarenah,Wilkinson,2295575,4,75.0
+2.2,3.5,Management,Michael,Naor,2003155,6,50.0
+2.4,5.0,Linguistics,Amelia,Tseng,2209310,5,100.0
+1.6,5.0,Philosophy,Jordan,Liz,2316120,5,100.0
+4.0,3.0,English,Ashley,Cohen,2060895,4,50.0
+3.7,2.0,Philosophy,Elizabeth,Edenberg,2339594,3,33.3333
+2.4,3.1,Anthropology,Gwendolyn,Mikell,480835,25,25.0
+2.6,2.6,Foreign Service,Honey,Al Sayed,2118140,5,25.0
+4.0,3.4,Government,Jennifer,Raymond,1508080,4,50.0
+3.2,4.0,Psychology,Kevin,Carriere,2337738,4,75.0
+2.7,4.0,Justice Studies,Philip,Gamaghelyan,2313875,3,66.6667
+4.0,5.0,Justice Studies,Jennifer,Rosales,2365667,1,100.0
+3.0,4.7,Spanish,Amy,Sheeran,2317661,3,100.0
+2.6,4.7,Communication,Rebecca,Heino,784572,5,100.0
+3.4,4.2,Chinese,Chuan,Lin,2225978,5,80.0
+2.6,4.0,Cell Biology & Neuroanatomy,Martin,Dym,824949,12,100.0
+1.4,4.2,Theology,Charles,Gonzalez,974852,17,100.0
+2.8,4.0,Accounting,Prem,Jain,930147,29,100.0
+3.3,2.7,Nursing,Tom,Cook,2056845,3,50.0
+3.5,2.0,Security & Crime Prevention,Natalie,Goldring,844802,2,0.0
+2.7,4.7,Philosophy,Lisa,Ievers,2208106,8,100.0
+3.3,2.3,Nursing,Mary,Walker,2243910,3,33.3333
+5.0,4.5,Nursing,Thomas,VanDruff,2305511,2,50.0
+2.0,4.5,Theology,Rahel,Fischbach,1933864,6,100.0
+1.7,4.6,Spanish,Alba,Girons Masot,1523881,9,0.0
+3.5,5.0,History,Jeffrey,Reger,2335145,2,100.0
+3.5,3.1,Arabic,Emma P.,Gannage,1674988,6,50.0
+2.2,4.2,Italian,Serafina,Hager,527603,8,100.0
+2.6,4.7,Spanish,Mercedes,Ontoria Pena,1995341,14,100.0
+3.2,4.5,Economics,Somasree,Dasgupta,1985616,10,100.0
+3.2,5.0,Spanish,Nohora,Fernandez,2218693,5,100.0
+3.0,4.0,History,Michael,Polczynski,2306908,5,80.0
+2.0,4.3,Linguistics,Anna,Trester,590827,7,0.0
+2.0,5.0,Theology,Brad,Braxton,2311940,2,100.0
+4.0,1.5,Mathematics,Robert,Smith,2194019,2,0.0
+4.0,1.0,Biochem. amp Molecular Biology,Robert,Donahue,2334783,1,0.0
+5.0,1.0,Biochem.  Molecular Biology,Ken,Wassermen,2072212,1,0.0
+2.8,2.2,Art History,Arnold,Bradford,880704,8,0.0
+3.0,3.0,Philosophy,Karen,Rice,2132105,4,50.0
+1.7,4.7,Spanish,Ivan Gabriel,Villarroel,1848372,3,100.0
+5.0,5.0,Technology,Charles,Watson,2333067,1,100.0
+2.0,4.0,English,Margarida,de Gato,2332624,1,100.0
+2.5,3.0,Philosophy,Linda,Wetzel,352221,30,60.0
+2.5,4.2,German,Deva,Kemmis-Hicks,1658301,8,100.0
+4.0,3.7,Science Technology  Society,Varun,Sivaram,2208933,3,66.6667
+2.0,5.0,Philosophy,Colin,Hickey,2330070,1,100.0
+3.0,2.6,Computer Science,Barrett,Koster,2189540,19,31.5789
+3.5,5.0,Biology,Ewa,Krzyszczyk,2309824,2,100.0
+3.5,4.8,Finance,Sandeep,Dahiya,588766,13,100.0
+2.5,3.8,Health,John,May,1237450,2,100.0
+4.0,3.0,Real Estate,Kinley,Bray,2253514,2,50.0
+2.8,3.9,Health Care Administration,Robert,Friedland,893874,9,66.6667
+2.7,3.2,Government,Stephen,Wayne,331553,38,75.0
+3.4,4.5,Philosophy,David,Bronstein,1870369,9,66.6667
+3.2,4.4,Management,Cathy,Tinsley,756950,13,100.0
+2.0,3.3,Spanish,XI,Liu,1766499,5,100.0
+3.8,3.0,Public Policy,Robert,Weaver,1052808,6,100.0
+3.0,4.0,Public Policy,John,Buttarazzi,2324587,1,100.0
+3.0,4.0,Not Specified,Philip,Hagan,1557071,2,100.0
+2.4,4.8,Philosophy,Trip,Glazer,2207807,8,100.0
+2.6,4.9,Arabic,Amaya,Martin-Fernandez,1123585,13,100.0
+2.5,4.8,Spanish,Oscar,Amaya Ortega,1896565,6,100.0
+4.0,5.0,Physics,David,Egolf,2265116,2,100.0
+2.8,3.1,English,Henry,Schwarz,206558,20,100.0
+1.0,5.0,Biology,Elizabeth,Bailey,2314015,1,100.0
+2.5,5.0,Theology,David,Marshall,2311948,2,100.0
+4.0,5.0,Business,Eric,Koester,2312493,1,100.0
+1.9,3.4,Government,Jeffry,Burnam,700404,15,100.0
+2.8,4.8,International Studies,Gregory,Havrilak,1326040,9,100.0
+2.7,5.0,Political Science,Navid,Hassanzadeh,1860496,3,100.0
+3.3,3.7,Classics,Sandro,La Barbera,1812438,7,100.0
+3.5,4.3,Arabic,Terrence,Potter,523287,27,100.0
+4.0,5.0,International Studies,Marwa,Daoudy,1927875,1,100.0
+4.0,5.0,Sociology,Dameon,Alexander,2204009,1,100.0
+3.2,3.0,Mathematics,Geoffrey,Birky,1072299,26,66.6667
+2.3,3.4,Italian,Cosetta,Seno Reed,384011,11,0.0
+3.0,5.0,Consortium,Christopher,Ahn,2223595,2,100.0
+2.3,4.7,Marketing,Chris,Hydock,2252472,3,100.0
+2.5,3.7,Health Science,Maryanne,Lachat,541512,15,50.0
+3.0,4.1,Security Studies,Ariane,Tabatabai,2127518,4,50.0
+1.9,4.2,Spanish,Pablo,Camus-Oyarzun,1752143,13,100.0
+1.0,4.3,Catholic Studies,James,Wickman,1965754,2,100.0
+3.0,4.0,German,Sandra,Digruber,2269801,1,100.0
+1.8,3.6,Anthropology,Ernesto,Vasquez del Aguila,2222896,5,60.0
+2.5,5.0,Biology,Cynthia,Anderson,2158498,2,100.0
+4.0,3.1,Political Science,Birol,Baskan,1564024,8,100.0
+3.2,4.3,Theology,George,Archer,2032114,16,75.0
+3.5,3.9,International Studies,John,Kline,523689,16,100.0
+2.5,1.5,Biology,Ed,Meyertholen,2254067,2,0.0
+2.4,4.0,Linguistics,Jeff,Connor-Linton,268810,12,0.0
+5.0,1.0,Economics,Polly,Robey,2262760,1,0.0
+3.9,1.4,Finance,Jun Kyung,Auh,1931408,13,0.0
+3.5,5.0,Government,Arta,Moeini,2171453,2,100.0
+3.2,3.8,Chinese,Jingyuan,Zhang,804876,8,0.0
+1.9,4.3,Women's Studies,Bonnie,Morris,919780,8,50.0
+2.4,4.7,Spanish,Timothy,McCormick,1967153,7,100.0
+2.3,3.3,History,Louisa,Rubinfien,952961,3,0.0
+1.8,4.3,Korean,Hye Sook,Yoo,1827502,19,100.0
+1.3,5.0,East Asian Studies,Hei,Yoo,1997062,4,100.0
+2.3,3.1,Sociology,Kathleen,Maas Weigert,1083093,3,0.0
+3.0,3.0,Theology,Edwin,Hostetter,2255205,1,0.0
+2.0,4.8,Philosophy,Oren,Magid,2063957,5,100.0
+2.7,3.1,Mathematics,George,Benke,435227,35,0.0
+3.7,5.0,Spanish,Jorge,Mendez Seijas,2135392,3,100.0
+3.1,4.7,Philosophy,Anthony,Manela,1401677,12,83.3333
+3.9,2.5,Linguistics,Donna,Lardiere,629498,11,0.0
+3.6,3.0,Health Science,JP,Hyatt,1275459,16,25.0
+4.2,2.8,Nursing,Barbara,Clark,2229353,5,20.0
+2.4,4.9,Theater,Susan,Lynskey,824038,17,100.0
+2.8,4.8,Management,Christopher,Long,1438546,4,100.0
+2.0,4.0,Spanish,Vivaldo,Santos,2244434,1,0.0
+2.5,5.0,Philosophy,Travis,Rieder,1827415,2,100.0
+2.3,5.0,Spanish,Alexandra,Martin,2081543,16,100.0
+2.3,5.0,Spanish,Laura,Vilardell,2216149,3,100.0
+3.5,3.5,Nursing,Abbye,Solis,1915015,2,100.0
+5.0,1.0,Mathematics,Leona,Harris,1992238,1,0.0
+3.2,3.7,History,Joshua,Kueh,2171248,4,75.0
+2.0,2.3,Marketing,Prashant,Malaviya,1236898,3,0.0
+3.0,1.0,International Politics,Andrew,Abell,1845970,1,0.0
+4.0,5.0,International Business,Andrea,Hugill,2205302,1,100.0
+3.8,3.8,Communication,Alyson,Curtis,1771413,12,100.0
+2.4,4.3,Government,Lynn,Ross,784076,19,100.0
+3.5,4.0,Spanish,Antonio,Oliva,2095256,2,100.0
+2.7,4.2,Portuguese,Sandra,Pires,2133986,3,100.0
+3.3,2.4,Philosophy,John,Hasnas,940576,6,100.0
+4.7,2.7,Philosophy,Thomas,Mulligan,2215938,3,0.0
+3.5,4.3,Government,Benny,Morris,2147454,2,100.0
+3.5,3.5,Health Science,Ronit,Yarden,1474876,2,0.0
+3.0,4.8,Biology,Erica,Gerace,1970178,8,100.0
+2.9,3.2,Theology,William,McFadden,504335,21,100.0
+4.0,2.0,German,Joshua,Seale,2221777,1,0.0
+2.0,1.0,Sociology,Michael,Dyson,2156930,1,0.0
+4.0,4.0,Mathematics,Karlene,Meyer,2221061,1,100.0
+3.0,2.8,Sociology,Laurie,DeRose,2060775,5,33.3333
+2.2,4.6,Spanish,Jose,Cornelio,1540188,16,100.0
+2.0,4.3,International Studies,Howard,Schaffer,942663,12,0.0
+4.0,3.8,International Studies,Thomas,Farr,1114177,7,0.0
+3.3,4.0,Nursing,Robin,Lawrence,2197233,3,100.0
+4.7,1.8,Literature,Richard,Lederman,1399848,7,0.0
+1.0,3.0,Health Care Studies,David,Goldsmith,2219091,1,0.0
+3.0,1.0,Health,Alayne,Adams,2218279,1,0.0
+3.0,4.7,Spanish,Felipe,Toro Franco,2129540,3,100.0
+4.0,5.0,History,Christopher,DeLorenzo,2215576,1,100.0
+2.8,3.1,Philosophy,Steven,Kuhn,313451,27,100.0
+2.5,4.3,Spanish,Jonathan,Mercer,1662691,6,100.0
+2.0,3.9,Spanish,Daniel,Riggs,1870774,3,0.0
+3.0,5.0,Mathematics,Maria,Dorokhina,2048746,1,100.0
+2.0,4.0,Nursing,Tilda,Jarocki,2211183,1,100.0
+2.3,4.7,Spanish,Celia,Zamora,1974199,6,100.0
+2.9,2.6,Philosophy,John,Langan,844719,12,0.0
+3.9,3.0,Anthropology,Joanne,Rappaport,190745,9,100.0
+3.5,3.0,Management,Christine,Porath,1575716,8,100.0
+2.5,4.3,Theology,Michael,Hundley,1860347,11,100.0
+4.0,5.0,Nursing,Joshua,Earnest,1913870,3,100.0
+4.7,3.5,International Business,Theodore,Moran,1263635,9,50.0
+3.0,3.5,Spanish,Ariel,Zach,1662431,4,0.0
+2.6,2.6,Theology,Terry,Boyle,964459,5,100.0
+3.0,2.5,Accounting,James,Sinclair,2084303,2,0.0
+3.2,4.8,English,Noel,Sugimura,1693138,12,0.0
+3.0,5.0,Philosophy,Lisa,Levers,2187800,1,100.0
+2.5,5.0,Government,Bruce,Douglass,1420989,2,100.0
+2.2,4.8,Spanish,Ines,Corujo Martín,1940870,6,100.0
+3.6,4.1,International Politics,Charles,Pirtle,38933,27,100.0
+3.5,4.1,Government,James,Lengle,248613,34,100.0
+2.0,4.0,Literature,Rebecca,Linford,2173768,1,0.0
+2.0,1.0,Nursing,Carol,Tylor,2173141,1,0.0
+2.5,4.8,Management,Nicholas,Clements,1890971,2,100.0
+2.0,3.0,International Studies,Paul,Sullivan,1526446,2,100.0
+2.2,3.1,Economics,Isabella,Ruble,2096642,4,100.0
+2.5,4.5,International Studies,James,Koehler,2003209,2,100.0
+4.0,5.0,English,Catherine,Hansen,2167479,1,100.0
+3.4,4.3,Government,Brad,Holst,606638,13,100.0
+3.0,4.2,Philosophy,Josh,Luczak,2123930,4,100.0
+3.2,4.7,Philosophy,Joseph,Rees,1749748,5,100.0
+3.6,3.9,Nursing,Steve,Belmonte,1836899,7,100.0
+2.3,3.9,Business,Kurt,Carlson,1359947,4,100.0
+3.2,2.0,Government,Yossi,Shain,786622,6,0.0
+4.4,2.6,Linguistics,Jennifer,Nycz,1896274,5,50.0
+3.0,5.0,Public Policy,Matthew,Fleming,1455002,1,100.0
+3.4,3.9,International Studies,Madeleine,Albright,218050,13,100.0
+3.2,4.3,Women's Studies,Ashwini,Tambe,615967,9,100.0
+3.7,4.2,Psychology,Cristina,Novoa,1675669,3,100.0
+3.0,4.0,Health Science,William,Douglas,2151306,1,100.0
+2.5,3.6,Accounting,James,Mallek,1359962,8,100.0
+2.1,4.9,Philosophy,Luke,Maring,1342618,9,-1.0
+3.7,4.7,Arabic,Barbara,Stowasser,839752,3,-1.0
+2.5,3.8,English,Ward,Tietz,314635,31,-1.0
+4.0,2.5,International Studies,Claude,Rakisits,2146208,1,-1.0
+3.0,4.5,American Studies,Rebecca,Prime,2143270,1,-1.0
+2.6,4.9,Justice Peace & Conflict,Michael,Loadenthal,1552347,29,-1.0
+3.0,4.8,Art History,Alison,Hilton,940552,4,-1.0
+3.3,3.3,Asian Studies,Sheila,Smith,1964001,4,-1.0
+3.0,2.5,Arabic,Heba,Arafa Abdelfatiah,1924691,3,-1.0
+4.0,2.5,Finance,Jess,Cornaggia,2003094,2,-1.0
+2.2,3.5,History,Catherine,Evtuhov,402857,25,-1.0
+2.2,2.8,Anthropology,Melissa,Fisher,736504,23,-1.0
+2.0,4.8,Linguistics,Anastasia,Nylund,2096678,2,-1.0
+4.0,5.0,Linguistics,Yuka,Akiyama,2138333,1,-1.0
+2.3,3.2,Linguistics,Jennifer,Sclafani,1806227,3,-1.0
+2.3,4.2,Theology,Anthony,Tambasco,443049,13,-1.0
+1.0,4.7,Linguistics,Alison,MacKey,1321039,3,-1.0
+2.9,4.3,Philosophy,David,Bachyrycz,1038322,15,-1.0
+4.0,3.0,Portuguese,Daniel,Riggs,2081256,1,-1.0
+1.5,3.5,Religion,Joshua,Evans,1951956,2,-1.0
+1.0,4.0,Business,John,Gill,2133557,1,-1.0
+4.0,4.0,Nursing,Sandra,Nadelson,2132754,1,-1.0
+2.0,3.5,Nursing,Karen,Gregoy,2132757,1,-1.0
+2.9,4.0,International Studies,Michael,Green,1033811,10,-1.0
+2.3,3.9,Linguistics,Shaligram,Shukla,942667,8,-1.0
+1.8,4.3,Government,Lise,Morje-Howard,776916,5,-1.0
+3.0,4.5,Business,Norean,Sharpe,2091846,2,-1.0
+3.0,5.0,Nursing,Krista,White,2122960,1,-1.0
+4.0,4.0,Government,Craig,Zelizer,942294,1,-1.0
+4.0,4.5,International Politics,Turki,Alfaisal,1317783,1,-1.0
+2.4,4.3,Spanish,Doreen,Metzner,1659331,13,-1.0
+3.0,5.0,Business,Franco,Gandolfi,2111640,1,-1.0
+4.0,2.2,Government,Boris,Shor,2088801,3,-1.0
+2.5,5.0,History,Kelly,Hammond,1909904,2,-1.0
+2.2,4.7,Spanish,Ellen,Serafini,1810904,5,-1.0
+3.0,4.0,Government,Jeffrey,Mankoff,2105098,1,-1.0
+1.8,4.1,Sociology,Christine,Schiwietz,974232,30,-1.0
+3.8,5.0,Government,Furman,Daniel,1269327,4,-1.0
+5.0,2.0,Government,Ella,Foster-Molina,2063312,1,-1.0
+3.3,3.9,Government,Loubna,El-Amine,1963114,6,-1.0
+2.7,3.3,Government,Eusebio,Mujal-Leon,753848,19,-1.0
+2.9,4.3,Arabic,Kassem,Wahba,511903,14,-1.0
+2.3,2.9,Mathematics,Tao,Luo,482436,39,-1.0
+2.1,4.3,Economics,Arthur,Alexander,1205558,11,-1.0
+1.8,4.0,American Studies,Steven,Lane,1285091,5,-1.0
+2.6,2.7,Portuguese,Luciane,Maimone,1897254,5,-1.0
+4.0,4.0,Government,Caitlin,Brown,2082652,1,-1.0
+2.5,4.8,English,Barbara,Feinman Todd,1520725,4,-1.0
+3.2,3.8,Italian,Bettye,Chambers,789871,29,-1.0
+1.5,5.0,Government,Timothy,Shah,1902855,2,-1.0
+2.0,4.2,German,G. Ronald,Murphy,134579,33,-1.0
+3.0,5.0,Theology,Andrew,Tobolowsky,2083558,1,-1.0
+5.0,5.0,Political Science,Bradley,Blakeman,1939789,1,-1.0
+1.5,4.0,Business,Eric,Olesen,2085012,2,-1.0
+2.0,3.0,Business,Gia,Stancell,2085006,1,-1.0
+3.0,4.5,Business,Joshua,Meredith,2085007,1,-1.0
+2.0,4.0,Security Studies,Nick ,Palarino,2083657,1,-1.0
+3.5,3.0,History,Yvonne,Haddad,395065,19,-1.0
+2.0,5.0,Economics,José,Asturias,2082495,1,-1.0
+3.0,4.8,Accounting,Katie,McDermott,1936232,3,-1.0
+3.5,4.4,English,Lyndon,Dominique,556054,23,-1.0
+2.0,3.0,Pharmacology,Martin,Morad,1111959,2,-1.0
+1.1,4.6,Japanese,Michael,McCaskey,534204,14,-1.0
+2.3,4.8,Spanish,Denise,Kripper,1780415,3,-1.0
+3.2,4.0,Theology,Benjamin,Bogin,1056128,28,-1.0
+2.4,4.6,International Studies,Sepehr,Zanganeh,1172953,16,-1.0
+2.9,4.4,International Politics,H Allen,Holmes,625379,15,-1.0
+2.0,4.9,Arabic,Katrien,Vanpee,1865697,4,-1.0
+2.3,3.9,Biology,Tagide,deCarvalho,1971067,4,-1.0
+2.0,1.5,International Studies,Paul,Fisher,2060900,1,-1.0
+1.9,2.6,Sociology,Margaret,Hall,565686,25,-1.0
+3.0,4.5,Spanish,Enrique,Cortez,1324122,3,-1.0
+1.0,5.0,Justice Studies,Nicky,Dubois,2012775,2,-1.0
+3.3,4.1,History,Shobana,Shankar,1484613,11,-1.0
+3.2,3.9,Government,Matthew,Rudolph,1449469,5,-1.0
+2.0,4.5,Sociology,Thomas,Bisika,2045358,1,-1.0
+1.0,5.0,Military Science,Michael,Rowe,2043626,1,-1.0
+3.0,5.0,Continuing Education,Clifford,Mendelson,2043099,1,-1.0
+1.0,5.0,English,Ajanta,Sircar,1965759,2,-1.0
+1.0,2.0,Linguistics,Shoko,Sasayama,2039124,1,-1.0
+3.6,3.2,Philosophy,Wayne,Davis,403200,12,-1.0
+3.6,4.2,History,Alissa,Walter,2003229,8,-1.0
+3.9,2.6,Accounting,Korok,Ray,1265015,34,-1.0
+3.6,3.8,Theology,Maysam,Alfaruqi,489082,12,-1.0
+3.0,4.2,Women's Studies,Julia,Ernst,774764,7,-1.0
+3.3,4.8,Arabic,Dima,Ayoub,1849532,4,-1.0
+2.2,4.0,Management,William,Finnerty,1335425,9,-1.0
+2.4,3.9,Spanish,Ana,Ferreira,1381292,7,-1.0
+3.5,2.2,Theology,James,Walsh,134581,54,-1.0
+2.7,4.6,History,Theresa,Keeley,1866799,11,-1.0
+3.7,4.7,Government,Farah,Godrej,454612,10,-1.0
+4.1,3.7,English,Lalitha,Gopalan,473051,13,-1.0
+4.3,2.8,Continuing Education,Jan,Goldman,1327845,4,-1.0
+2.5,3.7,Management,Patricia,Hewlin,608708,20,-1.0
+2.7,3.1,Philosophy,John,Reuscher,373667,47,-1.0
+3.9,3.4,Finance,Jie,Yang,1531719,10,-1.0
+2.5,2.8,Linguistics,Ralph,Fasold,1530659,4,-1.0
+2.3,4.8,Security Studies,Carrie,Wolinetz,1283001,4,-1.0
+3.0,3.5,Music,Joel,Friedman,1961855,2,-1.0
+1.8,5.0,Business,David,Safavian,1961551,4,-1.0
+2.5,3.3,Computer Science,Arnie,Miles,413511,41,-1.0
+1.7,3.3,Mathematics,Joseph,Mourad,911736,22,-1.0
+4.0,2.9,Psychology,Darlene,Howard,479510,21,-1.0
+3.6,4.9,Philosophy,Tom,Beauchamp,841447,5,-1.0
+3.1,3.7,Chemistry,Tim,Warren,82444,44,-1.0
+3.9,2.0,History,Sandra,Horvath-Peterson,543925,60,-1.0
+3.0,3.8,Psychology,David,Crystal,479507,28,-1.0
+1.7,4.2,Theology,Andrew,Kim,1704421,3,-1.0
+2.7,4.3,Theology,Elizabeth,McKeown,489086,46,-1.0
+2.8,3.8,Business,Amy,Fine,553025,18,-1.0
+4.4,4.6,Chinese,Catherine,Yu,352698,14,-1.0
+3.4,3.8,English,Samantha,Pinto,1031940,9,-1.0
+3.7,4.1,Spanish,Marla,Zarate,308788,40,-1.0
+3.3,4.8,Languages,Cal,Woodruff,1609412,4,-1.0
+1.6,3.5,Theater,George,Brashears,331549,11,-1.0
+2.7,4.3,International Studies,Steven,Radelet,1870619,3,-1.0
+2.7,3.8,Anthropology,Mythri,Jegathesan,1758068,3,-1.0
+1.4,4.1,English,Scott,Heath,846457,8,-1.0
+3.5,3.8,History,Kate,Sampsell-Willmann,1154307,4,-1.0
+3.3,4.8,Philosophy,Francisco,Gallegos,1661793,4,-1.0
+3.0,4.0,Communication,David,Almacy,1896113,1,-1.0
+2.4,4.1,History,Micah,Muscolino,1197056,10,-1.0
+2.4,2.8,Spanish,Raul,Burneo,476357,16,-1.0
+2.7,3.9,Mathematics,Matthew,Konicki,60013,29,-1.0
+4.3,3.6,German,Wendy,Wilson,742623,4,-1.0
+1.9,4.0,English,Dennis,Todd,603998,15,-1.0
+2.5,4.5,Spanish,Elizabeth,O'Neill,1865871,2,-1.0
+2.5,3.3,Marketing,Marlene,Morris,737892,8,-1.0
+3.2,2.7,History,Andrzej,Kaminski,260148,29,-1.0
+1.9,3.9,Spanish,Maria-Jose,Navia,1635117,10,-1.0
+2.0,4.0,Biology,Amy,Walsh,1629422,2,-1.0
+1.6,3.9,Computer Science,Matt,Devost,542313,7,-1.0
+1.1,4.8,Korean,In Ku,Marshall,585095,14,-1.0
+2.4,4.3,Government,Daniel,Hopkins,1535108,5,-1.0
+5.0,2.0,Not Specified,Nadine,Burnside,1685113,3,-1.0
+4.0,1.5,Biology,Guarav,Arora,1967478,1,-1.0
+3.1,3.8,Economics,Shawn,Ulrick,1192220,9,-1.0
+1.0,3.5,Government,Josep,Colomer,1723546,2,-1.0
+3.0,5.0,Linguistics,Michael,Diercks,992759,4,-1.0
+3.3,4.1,French,Susan,Terrio,532467,13,-1.0
+2.0,4.3,Sociology,Howard,Caro-Lopez,1645944,5,-1.0
+3.6,3.4,French,Aurelia,Roman,378253,24,-1.0
+1.7,4.3,Arabic,Enass,Khansa,1912937,3,-1.0
+3.3,4.2,Spanish,Katie,Vadella,1898862,3,-1.0
+2.3,5.0,Spanish,Natalia,Curto Garcia-Nieto,1933941,3,-1.0
+3.0,4.3,International Politics,James,O'Donnell,285990,2,-1.0
+1.9,4.5,Biochem. & Molecular Biology,Cynthia,Rosenthal,1665642,8,-1.0
+2.7,3.6,Marketing,Nikola,Ostapenko,1128993,12,-1.0
+4.3,1.6,Physics,Wesley,Mathews,134585,18,-1.0
+3.8,3.3,Philosophy,Donald,Ross,591620,10,-1.0
+2.5,5.0,Spanish,Daniel,Castelblanco,1893335,2,-1.0
+3.5,2.0,Health,Hazel,Denton,1237449,2,-1.0
+2.4,4.6,History,Brendan,Hill,380654,15,-1.0
+3.0,4.5,Foreign Service,Daniel,Neep,1883314,2,-1.0
+2.3,4.5,International Politics,Carlo,Prato,1843479,3,-1.0
+1.8,4.8,Spanish,Jovana,Zujevic,1527945,8,-1.0
+2.8,2.2,Humanities,Carol,Dover,848342,10,-1.0
+3.9,4.6,Psychology,Steven,Sabat,104540,65,-1.0
+2.5,4.8,Finance,Mary,Van De Weghe,1359943,10,-1.0
+1.8,4.0,Business,Sayeh,Azari,1662437,6,-1.0
+2.5,4.8,Economics,Bledi,Celiku,1733536,2,-1.0
+2.7,4.3,Spanish,Laura,Gurzynski,958230,6,-1.0
+3.0,3.8,International Politics,Maria Luise,Wagner,494597,24,-1.0
+4.3,3.4,International Studies,Robert,Rogowsky,1687671,4,-1.0
+2.5,4.8,Theology,Robert,Van Der Waag,1127208,11,-1.0
+4.0,3.5,Nursing,Nancy,Crego,1299708,3,-1.0
+2.1,3.5,Mathematics,Kevin,Duke,1759583,13,-1.0
+1.7,3.1,Mathematics,Rida,Moustafa,1887944,6,-1.0
+2.0,5.0,Government,Robert,Wirsing,1599734,2,-1.0
+1.7,5.0,Mathematics,Robin,Wilson,1847828,7,-1.0
+1.0,5.0,Theology,Richard,Curry,1518606,2,-1.0
+2.1,4.3,International Studies,James,Reardon,506118,15,-1.0
+4.0,4.0,Not Specified,Sunita,Sah,1762980,2,-1.0
+3.6,4.1,Biology,Maureen,Basha,1481599,14,-1.0
+3.0,4.5,Business,Glen,Schmidt,1902792,1,-1.0
+4.0,3.7,Linguistics,Ann,Kennedy,1011379,3,-1.0
+1.3,5.0,Government,Megan,Stewart,1811291,3,-1.0
+2.9,3.7,Spanish,Sabina,Dym,278786,25,-1.0
+3.0,3.5,Journalism,Alison,Schafer,1897225,1,-1.0
+3.0,2.8,Health Education,Bernhard,Liese,933003,2,-1.0
+2.8,4.6,Philosophy,Kyle,Fruh,1385962,4,-1.0
+3.5,3.0,Theology,Jerusha,Lamptey,1430642,15,-1.0
+5.0,1.3,Physics,Michael,Hull,1877399,6,-1.0
+1.8,4.0,Spanish,Diana,Gumbar,1511478,6,-1.0
+3.0,5.0,Government,Susan,Lagon,1889375,2,-1.0
+3.9,4.1,International Studies,Charles,Weiss,727822,22,-1.0
+2.5,3.5,Foreign Service,Metin,Toprak,1852680,2,-1.0
+2.3,1.3,Biology,Christine,Elsik,1104824,3,-1.0
+2.4,1.6,Physics,Andre,De Vincenz,383692,17,-1.0
+1.8,4.0,French,Ann-Marie,Munzberg,597044,16,-1.0
+2.5,5.0,Philosophy,Gordon,Shannon,1721049,2,-1.0
+4.4,2.8,German,Heidi,Byrnes,395248,20,-1.0
+2.3,4.0,Philosophy,Richard,Fry,1559335,4,-1.0
+3.7,5.0,Business,Benjamin,Litalien,1006135,3,-1.0
+2.1,3.6,Sociology,Joesph,Palacios,748049,13,-1.0
+3.2,4.4,Geography,Timothy,Beach,371879,17,-1.0
+2.1,4.2,Arabic,Amin,Bonnah,489089,15,-1.0
+2.8,3.7,Economics,Jinhui,Bai,937992,14,-1.0
+2.0,4.5,Spanish,Aztizbar,Monreal,1876054,1,-1.0
+1.3,4.9,Foreign Service,Anthony,Pirrotti,1393473,4,-1.0
+2.7,4.0,Business,George,Daly,1787717,3,-1.0
+2.0,5.0,History,Michael,Hill,1867168,3,-1.0
+1.4,4.9,Fine Arts,Ben,Ferry,910529,17,-1.0
+4.3,2.7,International Politics,Donald,McHenry,829674,8,-1.0
+3.8,3.0,Biology,Janet,Russell,1194471,17,-1.0
+3.1,2.6,International Politics,Shireen,Hunter,1074012,8,-1.0
+3.0,2.5,English,IP.,Chanda,1824124,1,-1.0
+2.7,4.3,Psychology,James,Lamiell,489665,30,-1.0
+3.4,3.5,Philosophy,Matt,Burstein,206556,9,-1.0
+1.5,5.0,Spanish,Marisa,Filgueras-Gomez,1807755,2,-1.0
+4.0,4.0,Performing Arts,Catherine,Payling,1870415,1,-1.0
+1.5,4.8,Theology,Greg,Finch,1834757,4,-1.0
+1.6,3.5,Hebrew,Yoel,Wachtel,521071,24,-1.0
+3.0,4.1,German,Anna,Zimmer,1091315,5,-1.0
+1.8,4.3,Health Science,Irene,Jillson,514926,6,-1.0
+2.6,4.1,History,Onur,Isci,1774122,5,-1.0
+2.0,4.8,Linguistics,Markus,Dickinson,934561,2,-1.0
+2.5,2.5,Economics,Horacio,Sapriza,1810843,4,-1.0
+4.0,4.8,Chinese,Jie,Cai,1859899,2,-1.0
+2.0,5.0,Turkish,Zeynep,Gür,1866186,1,-1.0
+1.8,2.8,Finance,William,Droms,940590,6,-1.0
+3.5,4.3,Classics,Ari,Bryen,1379618,4,-1.0
+1.7,4.7,English,Steph,Ceraso,1858223,7,-1.0
+2.6,3.7,English,Edward,Tietz,1203989,5,-1.0
+2.0,3.1,Fine Arts,Collier,Hyams,758514,6,-1.0
+2.9,3.6,English,Eddie,Maloney,521068,13,-1.0
+2.5,2.1,Marketing,Alan,Andreasen,536396,14,-1.0
+1.8,5.0,English,Andrew,Scahill,1763746,5,-1.0
+3.5,4.5,Theater,Nadia,Mahdi,1490644,4,-1.0
+3.0,2.0,Studio Art,Melanie,Kehoss,1859667,1,-1.0
+2.0,4.3,Spanish,Silvia,Marijuan,1661807,4,-1.0
+2.4,4.3,Government,James,Schall,134569,64,-1.0
+3.1,4.7,Ethnic Studies,Elizabeth,Andretta,487528,17,-1.0
+1.0,3.8,International Politics,Ralph,Nurnberger,1264999,3,-1.0
+2.0,3.2,International Studies,Chi,Wang,1122223,3,-1.0
+2.6,2.8,Theology,Gerard,Sloyan,312804,29,-1.0
+2.3,4.2,English,Joseph,Sitterson,786219,6,-1.0
+2.2,4.8,Spanish,Tom,Walsh,261441,19,-1.0
+3.3,4.4,Philosophy,Kelly,Heuer,1065121,6,-1.0
+1.0,5.0,Art History,Heather,Bowling,1796744,2,-1.0
+1.7,3.2,International Business,D. Bruce,Merrifield,913513,6,-1.0
+5.0,1.0,History,Zoe,Schneider,1844905,1,-1.0
+2.8,3.2,Economics,Adhip,Chaudhuri,202818,59,-1.0
+3.1,3.3,Economics,Susan,Collins,582402,13,-1.0
+1.9,4.6,French,Bernadette,Brodsky,432666,9,-1.0
+3.0,3.6,History,Mark,Stoneman,1013644,4,-1.0
+2.0,4.5,Economics,Zeynep,Topaloglu,1806322,1,-1.0
+3.0,4.8,Continuing Education,Rory,Quirk,1012262,2,-1.0
+2.0,5.0,Psychology,Alexis,Lauricella,1323291,1,-1.0
+3.2,3.1,Theater,Peter,Frecknall,559751,9,-1.0
+5.0,1.0,Nursing,Isabelle,Nguyen,1839170,1,-1.0
+4.0,3.0,Biology,Tim,Jorgensen,1815590,1,-1.0
+2.0,5.0,Nursing,Colleen,Norton,1553211,1,-1.0
+2.7,3.8,Humanities,Anmarie,Widener,1495459,3,-1.0
+2.7,2.8,Philosophy,Chong,Choe,1784598,3,-1.0
+2.4,4.0,Spanish,Ashley,Caja,1583241,5,-1.0
+3.7,3.9,History,Aparna,Vaidik,1054383,26,-1.0
+3.0,5.0,Psychology,Jessica,Simon,1391436,1,-1.0
+2.4,4.8,French,Anna,Bachman Barter,1539565,8,-1.0
+1.5,4.5,Business,Paul,Centenari,1771641,2,-1.0
+3.0,5.0,English,Srinivas,Singavarapu,1824121,1,-1.0
+1.0,4.6,Mathematics,Ken,Shaw,798433,4,-1.0
+4.0,1.5,Nursing,Colleen,Sanders,1515692,3,-1.0
+3.8,5.0,International Politics,Steven,Ward,1471761,5,-1.0
+3.3,4.3,Nursing,Dina,Rosenthal,1306659,4,-1.0
+2.5,3.8,Economics,John,Hambor,1072653,2,-1.0
+3.6,2.7,Mathematics,Andrew,Vogt,410433,31,-1.0
+2.7,4.5,International Politics,Charles,Dahlman,798210,7,-1.0
+3.2,3.0,Government,Clyde,Wilcox,150861,15,-1.0
+2.0,3.6,Mathematics,Daniel,Mintz,1724325,9,-1.0
+3.3,2.0,Business,Almula,Camderelli,1102355,3,-1.0
+3.8,4.6,Spanish,Maureen,Russo,1045343,4,-1.0
+2.0,4.9,Linguistics,Rebecca,Sachs,1636594,5,-1.0
+1.5,4.8,English,Kenneth,Johnston,1787914,2,-1.0
+3.3,3.8,Latin American Studies,Soren,Gigler,1221721,3,-1.0
+3.9,2.8,Economics,Randal,Verbrugge,399796,29,-1.0
+1.6,5.0,Theology,Maureen,Walsh,1448094,7,-1.0
+3.3,2.6,History,Peter,Dunkley,104539,18,-1.0
+2.0,5.0,Spanish,Anthony,Perry,1718816,2,-1.0
+2.0,1.0,Languages,Ola,Moshref,1798628,1,-1.0
+4.0,3.0,Finance,Brian,Gill,1516081,1,-1.0
+3.5,4.8,Classics,Douglas,Boin,1483246,8,-1.0
+2.2,4.1,English,Wayne,Knoll,493060,21,-1.0
+2.6,4.3,English,Mimi,Yiu,930139,11,-1.0
+2.9,3.8,Philosophy,Mark,Henninger,876167,9,-1.0
+5.0,2.0,Government,Dan,Schueftan,1789488,1,-1.0
+2.0,3.6,French,Mary,Guibert,1436695,4,-1.0
+4.6,4.3,Business,David,Tan,1353489,8,-1.0
+2.0,4.8,History,Javier,Puente-Valdivia,1684482,2,-1.0
+3.7,3.2,English,George,O'Brien,315737,16,-1.0
+2.8,4.0,Philosophy,Marc,Hedahl,1322817,6,-1.0
+4.5,2.8,Women's Studies,Juley,Fulcher,1083216,4,-1.0
+1.5,4.3,Spanish,Andrea,Echeverria,931809,4,-1.0
+1.7,4.0,Health,Bill,McGreevey,1237451,3,-1.0
+2.0,4.8,Spanish,Sergio,Rafael,1325925,2,-1.0
+1.8,4.7,Government,Emily,Hoechst,942271,13,-1.0
+3.0,3.6,Philosophy,Yashar,Saghai,1202509,7,-1.0
+1.7,3.8,French,Katherine,Lawrence,559504,17,-1.0
+4.0,3.8,Spanish,Sarah,Grey,1705304,2,-1.0
+2.6,2.5,Accounting,James,Baisey,906959,13,-1.0
+2.0,5.0,History,Antoni,Ucerler,1788255,1,-1.0
+3.4,4.0,Chinese,Hui Mei,Yeh,1086233,11,-1.0
+1.4,3.6,Psychology,Francis,Warman,1651773,7,-1.0
+4.0,2.5,Psychology,Todd,Wyatt,1786218,1,-1.0
+2.0,3.5,Government,Arturo,Valenzuela,941262,1,-1.0
+3.8,2.4,Not Specified,Berkeley,Hall,1493752,4,-1.0
+2.3,3.9,Fine Arts,Peter,Charles,500100,20,-1.0
+3.9,2.2,Economics,Dale,Henderson,1259084,17,-1.0
+1.0,4.5,Public Policy,Michael,Horrigan,1781957,1,-1.0
+2.0,5.0,Public Policy,Carolyn,Hill,1781943,1,-1.0
+3.6,4.0,History,Lawrence,Kaplan,745966,11,-1.0
+2.2,2.6,Finance,Bumjean,Sohn,1384088,5,-1.0
+2.9,3.9,Government,Andrea,Mayer,1521683,11,-1.0
+2.3,4.3,Physiology,Offie,Soldin,1629463,6,-1.0
+4.0,3.3,Theology,Barrett,Turner,1768317,3,-1.0
+2.8,2.6,Science Technology & Society,James,Lewis,1510382,4,-1.0
+2.0,5.0,History,Nathan,Packard,1776669,1,-1.0
+1.4,4.3,International Studies,David,Steinberg,1232650,8,-1.0
+3.0,4.5,Chinese,Karina,Chen,1774651,1,-1.0
+2.0,4.4,Theology,William,Mattison,1453773,4,-1.0
+5.0,1.5,Government,Sarah,Houser,1557075,1,-1.0
+0.0,0.0,Government,Jacob,Lupfer,1429696,0,-1.0
+0.0,0.0,Accounting,AF,De Lastic,1053392,0,-1.0
+0.0,0.0,International Politics,Jose Maria,Aznar,382036,0,-1.0
+0.0,0.0,International Studies,Zahid,Bukhari,942665,0,-1.0
+2.0,4.0,Justice Peace & Conflict,Barbara,Wien,1658346,1,-1.0
+2.8,3.3,Management,Bart,Timm,460186,13,-1.0
+5.0,3.5,History,Christopher,De Lorenzo,1749884,1,-1.0
+2.7,3.8,Spanish,Alicia,Torrijos,271114,25,-1.0
+2.3,4.1,Spanish,Maite,Camblor,452256,20,-1.0
+2.6,4.4,Philosophy,Alfonso,Gomez-Lobo,507142,17,-1.0
+3.8,3.8,Economics,Phil,Cross,755290,8,-1.0
+3.0,3.5,German,Susanne,Rinner,613196,8,-1.0
+2.8,2.5,Humanities,Dennis,Young,246672,8,-1.0
+1.1,5.0,French,Michele,Kremers,620973,7,-1.0
+2.7,1.6,Chemistry,Nebebech,Belai,742182,7,-1.0
+4.5,2.1,Economics,Francis,Vella,788518,6,-1.0
+4.2,4.1,Finance,Gary,Blemaster,865524,6,-1.0
+4.0,3.4,Humanities,Jason,Potts,933427,5,-1.0
+3.2,3.0,Government,Linda Marie,Merola,747334,5,-1.0
+4.0,3.0,History,Daniel,Mauldin,1516789,3,-1.0
+3.7,1.2,Economics,Russell,Lamb,522851,3,-1.0
+3.5,5.0,Spanish,Chris,Hale,913317,2,-1.0
+3.0,1.5,Health Science,Willy,De Geyndt,1435938,2,-1.0
+1.0,4.5,Government,Ji-Young,Lee,1280021,1,-1.0
+5.0,1.5,Finance,Tom,Shaffer,985454,1,-1.0
+3.0,4.5,English,Debbie,Jaramillo,992661,1,-1.0
+3.6,2.0,Business,Robert,Davidson,1643146,5,-1.0
+2.0,2.3,Communication,David,Ribes,1680093,2,-1.0
+3.2,2.9,Theology,Carl,Cranney,1634751,13,-1.0
+3.5,1.4,Biology,Tilli,Shiffert,1555650,6,-1.0
+2.1,4.1,Management,Dawn,Porter,405661,14,-1.0
+1.0,4.5,Economics,Agnieszka,Postepska,1734820,1,-1.0
+2.4,4.5,Theology,Ennio,Mastroianni,378209,10,-1.0
+3.6,3.9,Women's Studies,Nadine,Ehlers,1266074,16,-1.0
+2.8,4.5,French,Delphine,Kanyandekwe,1614816,5,-1.0
+2.9,4.9,French,Alisa,Belanger,1505896,15,-1.0
+2.7,3.8,Government,Asoka,Bandarage,942293,10,-1.0
+4.0,1.2,Continuing Education,Vincent,Kiernan,973635,3,-1.0
+5.0,1.0,Continuing Education,Nan,Dixon,1651931,1,-1.0
+1.8,4.7,Spanish,Nuria,Vilanova,1381159,6,-1.0
+3.7,4.5,Portuguese,Valeria,Buffo,468802,3,-1.0
+3.0,4.0,History,Benjamin,Francis-Fallon,1497357,1,-1.0
+3.0,3.4,English,Erin,Sells,1670278,4,-1.0
+1.7,4.8,International Studies,Jean-Francois,Seznec,942799,3,-1.0
+4.5,4.5,Religion,Jerome,Copulsky,1582717,2,-1.0
+3.7,5.0,Accounting,Rachna,Prakash,1662439,3,-1.0
+3.1,3.5,Business,Jackie,Hoell,267462,65,-1.0
+5.0,1.0,Finance,George,Panayotov,1345661,1,-1.0
+2.0,5.0,Business,Edmund,Pendleton,1721062,1,-1.0
+3.8,4.0,International Politics,Andrew,Natsios,941304,4,-1.0
+2.8,3.2,Mathematics,Donald,Edge,1171558,26,-1.0
+1.2,3.9,Spanish,Miguel,Novella,1485056,5,-1.0
+1.0,3.0,Theater,Karen,Zacarias,1719126,1,-1.0
+4.0,2.5,Nursing,Amy,Hendrickson,1706101,1,-1.0
+3.6,5.0,Arabic,Aja,Ishmael,1223808,9,-1.0
+1.7,4.8,Portuguese,Patricia,Soler,849392,9,-1.0
+2.0,4.9,English,Kavita,Mudan,1575939,4,-1.0
+1.0,5.0,Philosophy,Emily,Evans,1715738,1,-1.0
+2.5,4.3,Spanish,Ana Carolina,Rodriguez,1117274,13,-1.0
+1.5,5.0,Health Science,Jason,Roffenbender,1649583,2,-1.0
+2.5,3.9,Biology,Phil,Sze,796472,12,-1.0
+3.2,4.1,Government,Patrick,Deneen,912903,19,-1.0
+1.8,4.5,Arabic,Said,Hassan,1640914,4,-1.0
+3.3,2.8,Business,Keith,Ord,1534017,3,-1.0
+2.4,4.8,History,Jennifer,Paxton,500106,19,-1.0
+4.2,4.3,English,Leona,Fisher,498505,17,-1.0
+2.0,4.5,Psychology,Karl,Pribram,1579550,2,-1.0
+3.7,4.5,Arabic,Natalie,Khazaal,1444235,6,-1.0
+3.5,4.8,Spanish,Julio,Torres,1267437,4,-1.0
+2.0,4.5,Japanese,Mika,Hama,1692188,2,-1.0
+4.8,4.0,Physics,Marcos,Rigol,1579864,4,-1.0
+2.6,4.0,Not Specified,Edward,Soule,1220866,5,-1.0
+2.5,5.0,International Studies,Eric,Patterson,1662330,2,-1.0
+4.5,4.8,Biology,George,Chapman,1069723,2,-1.0
+2.2,4.3,Philosophy,Catherine,Campbell,1377772,9,-1.0
+3.1,4.5,Finance,Jason,Sturgess,1283236,8,-1.0
+3.0,3.5,German,Jason,Ager,1492390,2,-1.0
+2.0,4.6,English,Lucy,Maddox,528801,4,-1.0
+2.2,2.7,Physics,Earl,Skelton,683519,52,-1.0
+4.4,1.5,Chemistry,Jose,Gutierrez,1457117,7,-1.0
+3.0,3.8,Theology,Justyna,Japola,593058,10,-1.0
+2.8,4.2,Humanities,Joseph,Fruscione,912037,16,-1.0
+1.7,4.3,Greek,Theodora,Taylor-Kamaroudi,1527959,3,-1.0
+2.0,2.0,Business,Richard,America,1582163,2,-1.0
+2.0,4.0,Public Policy,Lesley,Stone,1118131,1,-1.0
+2.0,2.0,Sociology,Orlando,Tizon,1682924,1,-1.0
+1.6,4.9,Theology,Steven,Burr,1227030,7,-1.0
+3.3,4.2,Government,George,Carey,66641,18,-1.0
+2.7,3.6,French,Setareh,Sieg,609235,15,-1.0
+2.0,4.5,English,Saran,Werner,358737,1,-1.0
+3.2,4.5,Justice Peace & Conflict,Andria,Wisler,1326543,11,-1.0
+2.0,1.5,Economics,Bob,Koopman,1675871,1,-1.0
+2.0,5.0,Psychology,Sheila,Walker,1651774,1,-1.0
+1.6,4.3,French,Jean-Max,Guieu,447068,16,-1.0
+3.0,3.0,Mathematics,Tommy,Wright,1620799,1,-1.0
+2.0,5.0,Not Specified,Patricia,McShane,1639394,1,-1.0
+2.0,3.5,Economics,David,Phillips,1669056,1,-1.0
+2.4,3.6,Economics,Luca,Flabbi,992334,7,-1.0
+3.5,4.3,Philosophy,Robert,Veatch,1259962,2,-1.0
+1.0,5.0,Theater,Jennifer,Nelson,1667841,1,-1.0
+2.2,3.5,French,Radmila,Lapov,373580,13,-1.0
+3.4,3.2,Chemistry,Delanson,Crist,1148936,9,-1.0
+2.7,2.2,Economics,Seth,Pruitt,1504960,3,-1.0
+2.8,3.3,Theology,Clare,Wilde,941617,33,-1.0
+4.0,5.0,Public Policy,David,Konisky,1601020,1,-1.0
+2.4,4.7,Government,Christopher,Joyner,732180,10,-1.0
+3.0,3.0,Philosophy,Michael,Wenisch,1656691,1,-1.0
+3.5,4.5,Music,Gerard,Yun,842171,2,-1.0
+2.7,2.5,Sociology,Youlanda,Gibbons,612783,35,-1.0
+2.0,5.0,English,Kevin,Petersen,1265841,3,-1.0
+1.4,3.6,Theology,John,Burnett,481430,35,-1.0
+1.0,5.0,TA,Natalie,Brito,1645795,1,-1.0
+4.2,3.0,Accounting,Preeti,Choudhary,1221567,30,-1.0
+3.0,3.3,International Politics,Michael,Hudson,576852,5,-1.0
+3.0,2.5,Humanities,Molly X,Anmarie Widener,1642517,1,-1.0
+3.5,3.4,Humanities,Martin,Harrison,1485996,4,-1.0
+4.5,4.8,Judaic Studies,Samuel,Blank,1614392,2,-1.0
+4.2,3.6,Theology,Andrew,Staron,1348025,6,-1.0
+3.1,3.6,Spanish,Ana,Sepulcre Gonzalez,1380959,16,-1.0
+2.5,4.5,Physics,Francis,Slakey,1433640,2,-1.0
+3.3,5.0,Marketing,Don,Neal,1260035,3,-1.0
+2.8,2.5,Sociology,Merhdad,Mashayekhi,605595,42,-1.0
+2.0,5.0,German,Ashleigh,Stall,1561193,2,-1.0
+1.5,3.0,Communication,Denise,Bedford,1282032,2,-1.0
+2.5,4.0,German,Kurt,Jankowsky,399727,11,-1.0
+2.9,2.9,Spanish,Pedro,Cruz,1082089,8,-1.0
+3.8,3.3,Anthropology,Rodney,Collins,1562056,4,-1.0
+3.0,3.6,Business,Jose,Guerrero,1193346,4,-1.0
+2.0,3.5,Mathematics,Katy,Koe,1380809,1,-1.0
+3.6,3.7,Medicine,Adam,Myers,246457,5,-1.0
+4.2,1.9,Government,Claes,Ryn,230784,6,-1.0
+4.0,4.5,International Studies,Sarah,Fainberg,1601009,1,-1.0
+2.6,4.5,Spanish,Monica,Klien,381770,29,-1.0
+2.6,3.5,Theology,John,Pilch,313442,63,-1.0
+2.2,4.8,History,Seth,Rotramel,1440225,6,-1.0
+2.4,2.8,English,Nolana,Yip,924957,26,-1.0
+3.4,3.8,Biology,Erika,Johnson,822161,9,-1.0
+2.3,4.7,Russian,Tatiana,O'Blazney,939121,11,-1.0
+3.5,4.6,Spanish,Michelle,Farrell,527481,13,-1.0
+2.9,3.6,English,Patricia,O'Connor,543441,17,-1.0
+2.6,3.5,Marketing,Claudiu,Dimofte,561924,33,-1.0
+1.5,5.0,English,Penn,Szittya,543931,6,-1.0
+2.3,3.7,English,Michael,Ragussis,1057516,3,-1.0
+1.0,1.8,Business,Pedro,Parada,1519896,2,-1.0
+2.9,2.8,Government,Daniel,Sabet,1122737,25,-1.0
+2.3,4.8,Theology,John,Goodreau,1492655,3,-1.0
+3.1,2.8,Philosophy,Daniel,Quattrone,986402,13,-1.0
+2.5,3.1,Linguistics,Patrick,Rebuschat,1273310,6,-1.0
+2.5,2.7,Theology,Nathan,Abramowitz,616396,10,-1.0
+1.0,1.8,Linguistics,Solomon,"Sara, S.J.",950760,2,-1.0
+3.5,2.8,English,Nathanial,Rivers,1322909,8,-1.0
+2.2,2.3,Economics,Chan,Shen,1381277,6,-1.0
+3.5,4.6,Government,Marc,Chernick,1582164,4,-1.0
+2.5,4.0,Portuguese,Patricia,Ferreira,1485995,2,-1.0
+2.2,4.6,Russian,David,Andrews,906504,11,-1.0
+1.8,3.4,History,Max,Gross,1076102,10,-1.0
+2.0,5.0,Economics,Frank,Papalia,1432781,1,-1.0
+1.8,3.9,Psychology,Rom,Harre,180988,6,-1.0
+2.4,2.3,Management,Nabil,Bedewi,616740,9,-1.0
+4.0,3.8,Nursing,Karen,Kesten,1280981,2,-1.0
+3.8,3.4,Theology,Najam,Haider,908344,17,-1.0
+1.0,4.8,Linguistics,Aubrey,Logan Terry,1575786,2,-1.0
+3.6,4.8,Chinese,Shufen,Hwang,1070607,9,-1.0
+2.2,4.1,History,Andrew,Wackerfuss,975281,16,-1.0
+5.0,1.0,African-American Studies,Jared,Coppotelli,1563664,1,-1.0
+3.7,2.0,Psychology,Matt,Novak,1507539,3,-1.0
+4.0,1.0,English,Scott,Anderson,1563057,1,-1.0
+1.4,4.7,Sociology,Anne,Imamura,375378,8,-1.0
+2.4,4.7,Spanish,Jason,Robinson,1427998,5,-1.0
+3.2,3.0,Economics,George,Viksnins,190740,12,-1.0
+2.5,5.0,Linguistics,James,Gruber,992763,2,-1.0
+2.5,4.5,Economics,Nader,Nazmi,1382427,2,-1.0
+4.0,3.0,Philosophy,Karim,Sadek,1553574,1,-1.0
+4.0,3.5,Security Studies,Richard,Fontaine,1550044,1,-1.0
+3.0,4.0,Security Studies,Adam,Grissom,1550181,1,-1.0
+3.3,2.4,Theology,Francis,Winters,226479,32,-1.0
+2.6,4.3,Philosophy,Heather,Voke,501227,11,-1.0
+2.2,3.1,Economics,Robert,Martin,388228,5,-1.0
+3.0,4.3,German,Benjamin,Nickl,1342976,2,-1.0
+1.5,3.9,French,Kathleen,Delgado,616638,13,-1.0
+4.0,2.5,Accounting,Melisa,Galasso,1109509,47,-1.0
+3.1,3.3,Economics,Joseph,Gruber,487921,14,-1.0
+2.8,2.9,Economics,Douglas,Herman,1049816,14,-1.0
+2.4,2.9,Mathematics,Wayne,Eby,1084483,8,-1.0
+3.5,4.3,Government,Gerald,Mara,910940,4,-1.0
+3.0,5.0,Government,Hesham,Sallam,1390642,1,-1.0
+1.7,3.8,Theology,Joan,Cook,908667,22,-1.0
+2.6,3.9,Art History,Elizabeth,Lipsmeyer,1273675,7,-1.0
+3.3,4.1,International Studies,Callisto,Madavo,828581,4,-1.0
+3.0,2.8,Finance,Timothy,McBride,991925,4,-1.0
+3.2,3.9,Marketing,Charles,Jones,1233489,9,-1.0
+2.8,4.6,International Studies,Robert,Sutter,220260,18,-1.0
+2.7,4.0,Philosophy,Lee,Okster,788780,12,-1.0
+2.9,4.4,Government,Emery,Lee,910937,16,-1.0
+3.9,4.2,Classics,Jessica,Nitschke,1011052,7,-1.0
+3.7,4.8,Linguistics,Rob,Podesva,931270,3,-1.0
+2.7,2.3,Government,Tamar,Meisels,1384476,3,-1.0
+3.1,4.0,Economics,John,Yun,399739,44,-1.0
+2.8,4.4,French,Michelle,Ghattas,424111,22,-1.0
+3.3,3.6,Economics,Robert,Feldman,1265603,8,-1.0
+2.8,4.2,History,Matthew,Bowman,1322589,10,-1.0
+3.7,3.7,Government,Gary,Wasserman,520650,3,-1.0
+2.0,2.0,Health,Robin,Kelley,1283266,1,-1.0
+1.0,4.7,Theology,Lawrence,Madden,805018,6,-1.0
+2.4,4.0,Accounting,David,Post,1116991,14,-1.0
+1.4,3.1,Music,Rufus,Jones,940781,5,-1.0
+2.5,2.1,Chemistry,J. Faye,Rubinson,491666,26,-1.0
+3.0,2.5,Mathematics,Duy-Minh,Nhieu,252197,26,-1.0
+3.1,4.4,Spanish,Melissa,Baralt,1187115,7,-1.0
+2.5,2.5,Biology,Jeff,Collmann,1156607,2,-1.0
+1.7,3.5,German,Rebecca,Weidner,990390,3,-1.0
+2.4,4.8,Spanish,Clara,Pascual-Argente,746603,7,-1.0
+3.0,2.0,French,Derayeh,Derakhshesh,991362,1,-1.0
+4.3,1.7,Marketing,David,Glazer,1277290,3,-1.0
+1.9,3.9,Spanish,Lucas,Izquierdo,375044,18,-1.0
+3.1,3.1,Economics,Molly,Dahl,843834,9,-1.0
+4.5,1.5,Economics,James,Whitaker,1196440,2,-1.0
+3.0,4.0,History,Henri,Lauziere,992645,2,-1.0
+4.0,4.5,Theology,John,O'Malley,1458690,1,-1.0
+4.0,5.0,Government,Philipp,Bleek,1038814,1,-1.0
+1.7,3.2,Sociology,Tianshu,Pan,191119,15,-1.0
+3.8,3.1,Theology,David,Delio,1351652,4,-1.0
+3.3,2.7,Government,Jerome,Kahan,782236,3,-1.0
+2.0,4.0,Finance,Mark,Carlson,1384092,1,-1.0
+2.3,2.8,French,Dorothy,Betz,529217,18,-1.0
+2.3,4.3,Economics,David,Amdur,1133463,8,-1.0
+2.0,2.6,Economics,Steven,Bronars,1441579,4,-1.0
+2.5,4.3,Public Policy,David,Hunger,1065363,2,-1.0
+2.0,3.0,Security Studies,Jeffrey,Lewis,1451194,1,-1.0
+4.3,2.2,Economics,Douglas,Brown,310536,44,-1.0
+1.5,2.2,French,Pascal,Kokora,614364,15,-1.0
+2.6,4.3,History,Faruk,Tabak,542639,10,-1.0
+3.0,3.3,Spanish,Cristina,Puigdollers,1324291,4,-1.0
+1.7,4.7,International Politics,Catharin,Dalpino,1225737,3,-1.0
+5.0,5.0,Art History,Amelia,Kahl-Avdic,1448499,1,-1.0
+1.0,5.0,History,Rita Sue,Guenther,1448164,1,-1.0
+2.5,4.3,Health Care Studies,Sharon,Ramey,737663,2,-1.0
+2.5,3.9,Theology,John,Borelli,931253,4,-1.0
+3.6,4.6,Philosophy,John,Brough,372263,7,-1.0
+2.8,4.3,History,Alphonse,Otieno,1226455,5,-1.0
+1.2,4.2,Languages,James,Alatis,930962,5,-1.0
+5.0,1.5,Government,Craig,French,1345233,1,-1.0
+3.7,3.2,Philosophy,David,Pierce,1024815,3,-1.0
+1.3,4.0,Music,Natasha,Zelensky,1377076,3,-1.0
+1.9,4.3,Spanish,Katherine,Kuzner,930545,8,-1.0
+2.1,3.4,Government,William,Butler,601616,19,-1.0
+3.0,5.0,Nursing,John,Rosselli,1423128,1,-1.0
+2.5,4.5,Spanish,Germán,Zárate-Sández,1224144,4,-1.0
+3.2,4.9,English,Aysha,Pollnitz,1345504,6,-1.0
+5.0,2.0,Theater,Irina,Tsikurishvili,1410445,1,-1.0
+1.8,4.1,History,John,Voll,931071,8,-1.0
+2.4,3.1,Chinese,Ai-hua,Chen,616427,9,-1.0
+4.7,2.5,Philosophy,Nate,Olson,1223172,3,-1.0
+2.0,4.8,Design,Sharon,Moody,840842,3,-1.0
+3.4,4.8,History,Roger,Chickering,734896,14,-1.0
+1.7,3.3,Health Science,Katherine,Nash,1281298,3,-1.0
+3.0,4.5,Business,Jacob,Gramlich,1354849,1,-1.0
+3.6,4.9,Spanish,Luis,Cerezo Ceballos,928214,7,-1.0
+2.1,4.3,English,Jeffrey,Shulman,104538,15,-1.0
+2.5,4.8,German,Lone,Petersen,1381140,2,-1.0
+1.5,4.9,Italian,Loredana,Di Martino,1168604,6,-1.0
+3.4,4.1,Security Studies,Robert,Bateman,1104647,14,-1.0
+2.6,3.7,Philosophy,Todd,Hedrick,1054221,5,-1.0
+2.1,4.5,Philosophy,William,Lauinger,913663,10,-1.0
+2.2,4.8,History,Hubert,Cloke,862800,5,-1.0
+2.9,4.7,History,Richard,Stites,356737,18,-1.0
+4.1,4.3,English,Dan,Porterfield,143526,9,-1.0
+2.9,3.9,Management,Sezer,Ulku,541753,7,-1.0
+2.3,4.8,History,Kyle,Roberts,1193164,4,-1.0
+2.8,3.4,English,Michael,MacOvski,308079,8,-1.0
+4.0,3.8,Communication,Martin,Irvine,1030405,4,-1.0
+4.0,4.0,History,Michael,Coventry,1398946,1,-1.0
+2.0,3.2,International Studies,Sally Ann,Baynard,469071,7,-1.0
+3.0,4.5,Philosophy,Mark,Formichelli,1401675,1,-1.0
+3.8,3.4,International Business,James P.,"Moore, Jr.",934891,11,-1.0
+2.0,4.3,Theology,Amira,Rosenberg,1333121,5,-1.0
+3.2,3.3,French,Zoulaikha,Younoszai,460711,33,-1.0
+2.3,4.9,English,Steve,Wurtzler,503325,34,-1.0
+2.0,5.0,Journalism,Claudia,Ricci,1322917,1,-1.0
+1.0,5.0,Philosophy,Catherine,Galko,1381847,1,-1.0
+4.0,1.0,Foreign Service,Gary,Kleiman,1391564,1,-1.0
+3.0,2.6,History,Sharon,Kowalsky,529748,10,-1.0
+3.3,4.7,Marketing,Gary,Bamossy,1221713,3,-1.0
+2.6,4.6,Business,Ilkka,Ronkainen,24209,42,-1.0
+3.6,4.3,History,Tony,Lake,148108,11,-1.0
+2.0,4.9,Spanish,Alvaro,Baquero,839560,11,-1.0
+2.9,4.1,Finance,Pietra,Rivoli,766070,10,-1.0
+5.0,5.0,International Politics,Aleksander,Kwasniewski,924998,1,-1.0
+2.0,3.8,Linguistics,Ingrid,Stockburger,795751,2,-1.0
+2.9,2.8,History,Clive,Foss,278784,25,-1.0
+3.5,3.8,English,Jason,Rosenblatt,587148,6,-1.0
+2.4,4.1,Arabic,Michele,Dunne,525557,5,-1.0
+5.0,1.8,Finance,Willie,Treacy,1347531,3,-1.0
+3.0,4.0,Languages,Gholamali,Bolouri,1295837,2,-1.0
+2.7,4.7,Government,Elizabeth,Stanley,940702,3,-1.0
+2.0,4.1,English,Sharon,Hamilton,1221430,4,-1.0
+5.0,4.5,French,Hélène,Monasse,1118266,1,-1.0
+2.0,4.0,Spanish,Maria,Ramos,1324290,1,-1.0
+3.3,4.0,English,John,Black,520658,3,-1.0
+3.6,2.8,Philosophy,Evan,Riley,237443,17,-1.0
+1.5,4.1,Philosophy,Cornelius,Delaney,885607,10,-1.0
+3.5,3.4,Philosophy,Denis,Bradley,286440,6,-1.0
+4.0,4.0,Political Science,Paul,Pillar,940701,1,-1.0
+2.4,4.6,Nursing,Deborah,Schiavone,1230312,7,-1.0
+3.2,2.4,History,John,Witek,1207174,29,-1.0
+3.0,4.5,Biology,Patricia,Valdez,1344810,1,-1.0
+2.5,5.0,International Studies,Matt,Chesnutt,1292965,2,-1.0
+3.7,3.3,Philosophy,Facundo,Alonso,1278865,3,-1.0
+3.2,4.9,Spanish,Elsa,Ubeda,1045442,9,-1.0
+2.0,4.9,Fine Arts,Vicki,Fruehauf,586554,7,-1.0
+3.2,3.8,International Politics,Peter,Krogh,585044,18,-1.0
+2.2,5.0,Spanish,Michael,Khoury,1186569,6,-1.0
+2.3,2.8,Nursing,R. Suzie,Miltner,1276845,4,-1.0
+5.0,4.0,Economics,Paul,Chen,1310669,1,-1.0
+1.0,3.8,Spanish,Claudia,Guidi,1220841,2,-1.0
+3.3,3.3,Nursing,Kathryn,Leonhardy,429283,15,-1.0
+2.2,4.4,Philosophy,Jeffrey,Engelhardt,1187540,5,-1.0
+2.6,3.6,German,Hiram,Maxim,371881,5,-1.0
+2.7,4.4,Government,Tristan,Mabry,1170594,10,-1.0
+2.5,4.4,Government,Celeste,Wallander,1055394,19,-1.0
+3.8,2.7,English,Katherine,Attie,910031,15,-1.0
+2.9,4.3,Russian,Tatiana,Olbrich,586655,7,-1.0
+2.0,5.0,Health Care Studies,Todd,Olson,1295835,1,-1.0
+2.7,4.5,Spanish,Bea,Lado,737891,3,-1.0
+1.0,3.5,Economics,Yonatan,Moskowitz,1268704,1,-1.0
+2.0,4.3,Classics,Patricia,Slatin,1086005,4,-1.0
+2.0,4.7,Economics,David,Zimmer,915795,5,-1.0
+3.0,3.5,Public Policy,Jean,Mitchell,2014512,1,-1.0
+5.0,5.0,Sociology,C. Margaret,Hall,1204014,1,-1.0
+3.0,2.5,Public Policy,Edward,Shakin,2014517,1,-1.0
+1.0,3.0,Computer Science,Ned,Moran,1676558,1,-1.0
+2.0,5.0,Philosophy,Gideon,Jeffrey,1944111,1,-1.0
+3.0,3.0,Spanish,Cristi ,Killingsworth ,1969856,1,-1.0
+1.0,5.0,Languages,Carol,Romett,856168,1,-1.0
+0.0,0.0,Nursing,Cynthia,Coleman,3159710,0,-1.0
+0.0,0.0,Linguistics,Maša,Bešlin,5107972,0,-1.0
+0.0,0.0,Political Science,Wesley,Joe,3155724,0,-1.0
+0.0,0.0,Government, Christian,Alejandro Gonzalez ,3154623,0,-1.0
+0.0,0.0,Marketing,Rebecca,Hamilton,3113964,0,-1.0
+0.0,0.0,International Studies,Vincent,Spera,5128453,0,-1.0
+0.0,0.0,International Politics,Vincent,Spera,5128456,0,-1.0
+0.0,0.0,Mathematics,Akira,Horiguchi,5150759,0,-1.0
+0.0,0.0,Spanish,Aaron,Schweitzer,5054558,0,-1.0
+0.0,0.0,Health Care Studies,Maria,Alva,3097828,0,-1.0
+0.0,0.0,Music,David ,Murray,3025169,0,-1.0
+0.0,0.0,Government & Economics,Abraham, Newman,3021955,0,-1.0
+0.0,0.0,Government,Zia,Faruqui,3017314,0,-1.0
+0.0,0.0,Business,Hallie,Cho,3165101,0,-1.0
+0.0,0.0,Continuing & Prof. Studies,Monica,Robbins,3162239,0,-1.0
+0.0,0.0,Continuing & Prof. Studies,Edgar,Domenech,3162236,0,-1.0
+0.0,0.0,History,Luke,Fredrick,3097786,0,-1.0
+0.0,0.0,English,Thomas,Ohno-Machado,3065827,0,-1.0
+0.0,0.0,Management,Dana,Kanze,3136212,0,-1.0
+0.0,0.0,Nursing,Jeremy,Sabatino,3082366,0,-1.0
+0.0,0.0,International Politics,Jacqueline,Musiitwa,3016584,0,-1.0
+0.0,0.0,Philosophy,James,Gledhill,3013625,0,-1.0
+0.0,0.0,International Politics,Justin,Casey,2535933,0,-1.0
+0.0,0.0,Marketing,Keith,Scully,2559664,0,-1.0
+0.0,0.0,Economics,Immo,Schott,2564742,0,-1.0
+0.0,0.0,Psychology,Michael,Brachfeld,2760661,0,-1.0
+0.0,0.0,Computer Science,Chris,Larson,2742677,0,-1.0
+0.0,0.0,Communication,Geneva,Greene,2770074,0,-1.0
+0.0,0.0,Continuing & Prof. Studies,Dennis,Westbrooks,2910784,0,-1.0
+0.0,0.0,Finance,Edward,Crawford,2971521,0,-1.0
+0.0,0.0,Biology,Greg,Albery,2949718,0,-1.0
+0.0,0.0,French,Jason,Sanderson,2856439,0,-1.0
+0.0,0.0,Computer Science,Benjamin,Ujcich,2724091,0,-1.0
+0.0,0.0,Business,Becky,Bosco,2717348,0,-1.0
+0.0,0.0,Management,Alec,Brown,2689062,0,-1.0
+0.0,0.0,Chemistry,Esther,Braselmann,2701389,0,-1.0
+0.0,0.0,Science,Wesley,Volla,2696663,0,-1.0
+0.0,0.0,History,Reza,Pirbhai,2826556,0,-1.0
+0.0,0.0,Foreign Service,Samuel,Aronson,2725269,0,-1.0
+0.0,0.0,Nursing,Roxanne,Mirabal-Beltran,2784279,0,-1.0
+0.0,0.0,Business,Marcelline,Babicz,2244958,0,-1.0
+0.0,0.0,International Politics,Jon,Lerner,2647371,0,-1.0
+0.0,0.0,Journalism,Sanford,Ungar,2643921,0,-1.0
+0.0,0.0,Languages,Azin,Behzadi,2518924,0,-1.0
+0.0,0.0,History,Hillary,MacKinlay,2441268,0,-1.0
+0.0,0.0,Mathematics,philip,monin,2479327,0,-1.0
+0.0,0.0,Communication,Michelle,Mermelstein,2469527,0,-1.0
+0.0,0.0,Public Policy,Andrew,Brown,2391051,0,-1.0
+0.0,0.0,Real Estate,Glen,Lambinicio,2253525,0,-1.0
+0.0,0.0,Science Technology amp Society,Robin,Rotman,2330766,0,-1.0
+0.0,0.0,Government,Matthew,Eckel,2358807,0,-1.0
+0.0,0.0,Mathematics,Christopher,Armao,2378803,0,-1.0
+0.0,0.0,Computer Science,Justin,Thaler,2378787,0,-1.0
+0.0,0.0,Health,Kelly,Grady,2386730,0,-1.0
+0.0,0.0,Science Technology  Society,Maria,Trujillo,2258187,0,-1.0
+0.0,0.0,Film,Amanda,Phillips,2256485,0,-1.0
+0.0,0.0,Mathematics,Valeriy,Korostyshevskiy,2096732,0,-1.0
+0.0,0.0,Chinese,Denise,Li,1723742,0,-1.0
+0.0,0.0,International Business,Steve,Miranda,1677965,0,-1.0
+0.0,0.0,Philosophy,William,Blattney,1647609,0,-1.0
+0.0,0.0,International Business,Maureen,Smith,1396616,0,-1.0
+0.0,0.0,Foreign Service,Wa'el,Alzayat,2160339,0,-1.0
+0.0,0.0,International Politics,Casimir,Yost,2168826,0,-1.0
+0.0,0.0,Technology,Linda,Merchlinsky,2055633,0,-1.0
+0.0,0.0,Chinese,Paula ,Harrell ,2033835,0,-1.0
+0.0,0.0,Biochem. & Molecular Biology,Albert,Fornance,1755379,0,-1.0
+0.0,0.0,Mathematics,David,Hervas,1863924,0,-1.0
+0.0,0.0,Economics,Luca,Garlani,1249621,0,-1.0
+0.0,0.0,Psychology,Patricia,Howlin,1206646,0,-1.0
+0.0,0.0,Spanish,Hung,Lin Shun,1125621,0,-1.0
+0.0,0.0,Linguistics,Ashley,Fidler,1124548,0,-1.0
+0.0,0.0,Public Policy,Donna,Morrison,1935954,0,-1.0
+0.0,0.0,International Politics,Mario,Daniels,2120860,0,-1.0
+0.0,0.0,Mathematics,James,Li,2096735,0,-1.0
+0.0,0.0,Economics,Jamie,Boex,1976681,0,-1.0
+0.0,0.0,Government,Sara,Wallace,942295,0,-1.0
+0.0,0.0,Government,James,Duff,823596,0,-1.0
+0.0,0.0,Economics,Joanne,Haddad,5090963,0,-1.0
+0.0,0.0,History,Wenjiao,Cai,5095538,0,-1.0
+0.0,0.0,Spanish,Martha,Luján Díaz,3965750,0,-1.0
+0.0,0.0,International Studies,Zachary,Garvin,3161367,0,-1.0
+0.0,0.0,International Studies,Patrick,Besha,3161281,0,-1.0
+0.0,0.0,Public Policy,Diane,Schazenbach,3161893,0,-1.0
+0.0,0.0,Science Technology & Society,Philip,Wolfe,4613205,0,-1.0
+0.0,0.0,English,Elizabeth,Velez,3030204,0,-1.0
+0.0,0.0,Education,Doireann,Renzi,3028756,0,-1.0
+0.0,0.0,Public Policy,Martin,Staab,3017829,0,-1.0
+0.0,0.0,Languages,Boualem,Yahiaoui,3004265,0,-1.0
+0.0,0.0,Physics,Gabrielle , Dreyfus,3147971,0,-1.0
+0.0,0.0,Public Policy,Franck,Wiebe,3147634,0,-1.0
+0.0,0.0,Theology,Dohee,Kang,3104433,0,-1.0
+0.0,0.0,Government & Economics,Marie,van den Bosch,3099463,0,-1.0
+0.0,0.0,Nursing,Sally,Curtiss,3118137,0,-1.0
+0.0,0.0,Law,Charles,Abernathy ,3113084,0,-1.0
+0.0,0.0,Security Studies,Tammy,Schultz,3115038,0,-1.0
+0.0,0.0,Marketing,Alice,Moon,3066330,0,-1.0
+0.0,0.0,Arabic,Khalil,Derbel,3062830,0,-1.0
+0.0,0.0,Asian Studies,Robert,Bestani,2717291,0,-1.0
+0.0,0.0,Management,George,Moschoglou,2711530,0,-1.0
+0.0,0.0,International Politics,Tamara,Wittes,2678859,0,-1.0
+0.0,0.0,Security Studies,John,Bansemer,2793803,0,-1.0
+0.0,0.0,Judaic Studies,Bruce,Hoffman,2784589,0,-1.0
+0.0,0.0,Biology,Michael,Parker,2762723,0,-1.0
+0.0,0.0,English,Tope,Folarin,2760788,0,-1.0
+0.0,0.0,Business,Jonathan,Stroud,2330063,0,-1.0
+0.0,0.0,Nursing,Bridget,Burke,2733403,0,-1.0
+0.0,0.0,Continuing amp Prof. Studies,Michael,Gamber,2771397,0,-1.0
+0.0,0.0,Science,William,Buckley,2768020,0,-1.0
+0.0,0.0,Foreign Service,Mark,Lagon ,2856121,0,-1.0
+0.0,0.0,Economics,Ferdinando,Monte,2803923,0,-1.0
+0.0,0.0,Real Estate,Ed,Harding,2800688,0,-1.0
+0.0,0.0,Government,Kristen,Himelein,2829029,0,-1.0
+0.0,0.0,Computer Science,Adam,Imran,2814409,0,-1.0
+0.0,0.0,Spanish,Daniel,Stewart,2978012,0,-1.0
+0.0,0.0,Science Technology & Society,Kelvin,Gorospe,2976930,0,-1.0
+0.0,0.0,Nursing,amy,stewart,2956885,0,-1.0
+0.0,0.0,Political Science,John,Rackey,2904117,0,-1.0
+0.0,0.0,Foreign Service,Jamie,Morin,2911615,0,-1.0
+0.0,0.0,Nursing,Emmanuel,Kim,2891980,0,-1.0
+0.0,0.0,Finance,Jordan,Wruble,3037531,0,-1.0
+0.0,0.0,Security Studies,Candice,Frost,3047692,0,-1.0
+0.0,0.0,International Studies,Jennifer,Wistrand,3126344,0,-1.0
+0.0,0.0,Nursing,Adil,Alaoui,2607371,0,-1.0
+0.0,0.0,Physiology,Ryan,Downey,2602447,0,-1.0
+0.0,0.0,International Politics,Tamara,Wittes,2678859,0,-1.0
+0.0,0.0,Business,Margaret,Myers,2565009,0,-1.0
+0.0,0.0,Not Specified,Shelly,Habel,1639402,0,-1.0
+0.0,0.0,Psychology,Jesse,Brand,2246711,0,-1.0
+0.0,0.0,Computer Science,Alexis,Turner,315935,0,-1.0
+0.0,0.0,Journalism,Lauren,Knapp,2284747,0,-1.0
+0.0,0.0,Medicine,Michael,Morse,2404672,0,-1.0
+0.0,0.0,Government,Jennifer,Dresden,2365896,0,-1.0
+0.0,0.0,Nursing,Tiffany,Pellathy,2391610,0,-1.0
+0.0,0.0,Foreign Service,John,Langan,2337207,0,-1.0
+0.0,0.0,History,Laura,Goffman,2440045,0,-1.0
+0.0,0.0,Government,Joshua,Miller,2474581,0,-1.0
+0.0,0.0,Science Technology amp Society,Thomas,Carroll,2358829,0,-1.0
+0.0,0.0,Government,Matthew,Jonas,2231858,0,-1.0
+0.0,0.0,Linguistics,Lindley,Winchester,2191131,0,-1.0
+0.0,0.0,English,Lena,Orlin,2212584,0,-1.0
+0.0,0.0,Philosophy,Lisa,Fevers,2208105,0,-1.0
+0.0,0.0,Economics,Angela,Lisulo,1736407,0,-1.0
+0.0,0.0,Communication,Kimberly,Greer,1720263,0,-1.0
+0.0,0.0,International Politics,Abiodun,Williams,1716995,0,-1.0
+0.0,0.0,Music,Laith,Ulaby,1618815,0,-1.0
+0.0,0.0,History,John,Ruedy,1576398,0,-1.0
+0.0,0.0,Army ROTC,Edward,Donnelly,2157346,0,-1.0
+0.0,0.0,Medicine,Christopher,Harris,2005950,0,-1.0
+0.0,0.0,International Politics,Daniel,Lucy,1940327,0,-1.0
+0.0,0.0,Latin American Studies,Monica ,Arruda,1932899,0,-1.0
+0.0,0.0,History,Jo,Cruz,1934797,0,-1.0
+0.0,0.0,Linguistics,Jennifer,Renn,1978621,0,-1.0
+0.0,0.0,Public Policy,Emily,Sama Martin,1455001,0,-1.0
+0.0,0.0,Chemistry,David,Puthoff,1005622,0,-1.0
+0.0,0.0,Government,Ashley,Thomas,942282,0,-1.0
+0.0,0.0,Law,Roger,Engle,1385827,0,-1.0
+0.0,0.0,History,Shona,Johnston,1508249,0,-1.0
+0.0,0.0,Biochem. & Molecular Biology,Tetyana,Duka,1604679,0,-1.0
+0.0,0.0,Anthropology,Shelton,Davis,796984,0,-1.0
+0.0,0.0,Biology,Eric,Patterson,1860245,0,-1.0
+0.0,0.0,Security Studies,Peter,Belk,1827235,0,-1.0
+0.0,0.0,Theater,Mame,Hunt,1492835,0,-1.0
+0.0,0.0,Government,Robert,Mustgrave,1544938,0,-1.0
+0.0,0.0,French,Anna,Barter,1525978,0,-1.0
+0.0,0.0,International Business,Daniella,Ciccarone,5054505,0,-1.0
+0.0,0.0,Sociology,Liza,Offreda,3165217,0,-1.0
+0.0,0.0,Nursing, Morgan,Redmond,3124091,0,-1.0
+0.0,0.0,Government,Ankushi,Mitra,5065390,0,-1.0
+0.0,0.0,Public Policy,andrea,headley,3161892,0,-1.0
+0.0,0.0,Nursing,Tracy ,Zvenyach,3024065,0,-1.0
+0.0,0.0,Judaic Studies,Ed,Husain,3016054,0,-1.0
+0.0,0.0,Languages,Elizabeth,Robinson,3171338,0,-1.0
+0.0,0.0,Security Studies,Treston,Wheat,3068903,0,-1.0
+0.0,0.0,Public Policy,Jonathan ,Kuhl,5091149,0,-1.0
+0.0,0.0,Education,Allison,Ward-Seidel,5137326,0,-1.0
+0.0,0.0,Health Administration,Debra,Winberg,5157964,0,-1.0
+0.0,0.0,Biology,Taylor,Winkleman,3147636,0,-1.0
+0.0,0.0,Spanish,Meagan,Driver,2441787,0,-1.0
+0.0,0.0,Law,Amy,Fine,2781957,0,-1.0
+0.0,0.0,Philosophy,Beba,Cibralic,2711035,0,-1.0
+0.0,0.0,Health Care Studies,Shabab,Wahid,2862069,0,-1.0
+0.0,0.0,Humanities,Katherine,Hurley,2852740,0,-1.0
+0.0,0.0,Health Science,Erika,Cohen-Derr,2847145,0,-1.0
+0.0,0.0,Health,Guto,Galvao,2801409,0,-1.0
+0.0,0.0,Business,J. Anthony,Licon,2746914,0,-1.0
+0.0,0.0,Management,Monica,Djokic,2793614,0,-1.0
+0.0,0.0,Sociology,Eric,Dyson,2770044,0,-1.0
+0.0,0.0,Languages,Sayeh,Salour,2964446,0,-1.0
+0.0,0.0,Foreign Service,James,Ngundi,2968922,0,-1.0
+0.0,0.0,Spanish,Conor,McKeon,2908885,0,-1.0
+0.0,0.0,Medicine,Michael,Pottash,2638243,0,-1.0
+0.0,0.0,History,Dylan,Proctor,2637365,0,-1.0
+0.0,0.0,Law,Lawrence,Gostin,2634164,0,-1.0
+0.0,0.0,Arabic,Sylvia,Odner,2503743,0,-1.0
+0.0,0.0,Business,Fiona,Macaulay,2509009,0,-1.0
+0.0,0.0,Science Technology & Society,Thomas,Cronin,2546711,0,-1.0
+0.0,0.0,International Politics,Ayse,Orellana,3155341,0,-1.0
+0.0,0.0,Health Science,Jessica,Kritz,3155205,0,-1.0
+0.0,0.0,Science Technology & Society,Clay,Mowry,3133604,0,-1.0
+0.0,0.0,Mathematics,Farshid,Abadizaman,2999468,0,-1.0
+0.0,0.0,Nursing,Stacey,Steves,3082369,0,-1.0
+0.0,0.0,Government,Matthew,Hamilton,3113652,0,-1.0
+0.0,0.0,History,Luk ,Frederick,3104470,0,-1.0
+0.0,0.0,Political Science,Marie,Alienor van den Bosch,3101919,0,-1.0
+0.0,0.0,Law,Gabrielle,Rejouis,3098580,0,-1.0
+0.0,0.0,Biochem. & Molecular Biology,Sinu,John,2824692,0,-1.0
+0.0,0.0,Medicine,Pamela,Diener,2808477,0,-1.0
+0.0,0.0,Physics,Peter,Olmsted,2270678,0,-1.0
+0.0,0.0,Justice Studies,Nina,Papadopolous,2296999,0,-1.0
+0.0,0.0,Law,Giovanna,Gismondi,2293755,0,-1.0
+0.0,0.0,History,Sylvia,Mullins,2156913,0,-1.0
+0.0,0.0,History,Chelsea,Berry,2391025,0,-1.0
+0.0,0.0,Women's Studies,Sara,Haq,2390743,0,-1.0
+0.0,0.0,Mathematics,Nicolas,Valdivia,2378802,0,-1.0
+0.0,0.0,Mathematics,Ronald,Lamberty,2378793,0,-1.0
+0.0,0.0,Business,Susan,Aaronson,1420094,0,-1.0
+0.0,0.0,Government,Mohammad,Al-Yousef,2409109,0,-1.0
+0.0,0.0,History,Daniel,Burghart,2480047,0,-1.0
+0.0,0.0,History,Volodymyr,Ryzhkovskyi,2367174,0,-1.0
+0.0,0.0,Security Studies,Bradford,Wineman,2471093,0,-1.0
+0.0,0.0,Government,WC,Wilcox,2471029,0,-1.0
+0.0,0.0,Technology,Jean,Stanford,2491046,0,-1.0
+0.0,0.0,Continuing Education,Larrie,Ferreiro,2341654,0,-1.0
+0.0,0.0,Sociology,Megan,Reid,2336955,0,-1.0
+0.0,0.0,Economics,Jonathan,Lanning,2343384,0,-1.0
+0.0,0.0,Political Science,Schneider,Mike,1914120,0,-1.0
+0.0,0.0,Humanities,Brown,John,1905826,0,-1.0
+0.0,0.0,Science Technology & Society,Sarah,Joestl,1885122,0,-1.0
+0.0,0.0,Economics,Brian,Epley,1875662,0,-1.0
+0.0,0.0,Public Policy,Alan,Viard,1462258,0,-1.0
+0.0,0.0,Psychology,Alaina,Pearce,2102809,0,-1.0
+0.0,0.0,Not Specified,David,Robarge,1668685,0,-1.0
+0.0,0.0,History,John,Corcoran,1666122,0,-1.0
+0.0,0.0,Campus Ministry,Robert,Van Der Wag,1305017,0,-1.0
+0.0,0.0,History,Marisabel,Villagomez,1354810,0,-1.0
+0.0,0.0,Finance,Adrian,Buckley,1381734,0,-1.0
+0.0,0.0,Economics,Ganesh,Seshan,1586238,0,-1.0
+0.0,0.0,Foreign Service,Tim ,Fairbank,2018070,0,-1.0
+0.0,0.0,International Politics,Longyue,Zhao,968988,0,-1.0
+0.0,0.0,Anthropology,Tulasi,Srinivas,942669,0,-1.0
+0.0,0.0,Government,Antonio,Costa-Pinto,942285,0,-1.0
+0.0,0.0,Government,Sarah,Kreps,942280,0,-1.0
+0.0,0.0,French,Michele,Sarde,940785,0,-1.0
+0.0,0.0,Accounting,Alfred,Abababa,1041881,0,-1.0
+0.0,0.0,Sociology,Kathleen,Weigert,1265634,0,-1.0
+0.0,0.0,Judaic Studies,Elliott,Abrams,2010367,0,-1.0
+0.0,0.0,Continuing Education,Scott,Price,1405304,0,-1.0
+0.0,0.0,Government,Beth,Mercurio,1390644,0,-1.0
+0.0,0.0,Arabic,Fabri,Perez,1179739,0,-1.0
+0.0,0.0,Philosophy,James,Taggart,557129,0,-1.0
+0.0,0.0,Nursing,Jeanne,Matthews,1580373,0,-1.0
+0.0,0.0,Political Science,Tobias,Greiff,1562644,0,-1.0
+0.0,0.0,Biochem. & Molecular Biology,Charbel,Moussa,1556270,0,-1.0
+0.0,0.0,Psychology,Maria,Serrano-Gomez,1552398,0,-1.0
+0.0,0.0,Government,Jessica,Raper,1440309,0,-1.0
+0.0,0.0,Accounting,Sriniv,Sankaraguruswam,770558,0,-1.0
+0.0,0.0,Mathematics,Kamila,Vetechova,696686,0,-1.0
+0.0,0.0,Government,Ilka,Schroeder,823602,0,-1.0
+0.0,0.0,African-American Studies,Christina,Dinapoli,797165,0,-1.0
+0.0,0.0,Accounting,Erber,Htger,854124,0,-1.0
+0.0,0.0,International Politics,Doug,Feith,853170,0,-1.0
+0.0,0.0,Biology,Victoria ,Kuhns,5071861,0,-1.0
+0.0,0.0,Marketing,Kelly,Lee,2999040,0,-1.0
+0.0,0.0,East Asian Studies,Kyle,Shernuk,3002247,0,-1.0
+0.0,0.0,Continuing & Prof. Studies,David,Kang,3017655,0,-1.0
+0.0,0.0,Political Science,Olivia,Hinerfeld,3017312,0,-1.0
+0.0,0.0,Finance,Gerald,Alain P. Chen-Young,3159825,0,-1.0
+0.0,0.0,Women's Studies,Karine,Lepillez,3166815,0,-1.0
+0.0,0.0,Government,Roshanak ,Nateghi,3166453,0,-1.0
+0.0,0.0,Government,Marie,van den Bosch,3088820,0,-1.0
+0.0,0.0,Science,Lucy,Zipf,3083722,0,-1.0
+0.0,0.0,Foreign Service,Ana,Palacio,3082513,0,-1.0
+0.0,0.0,Government,Mariee,Bosch,3111093,0,-1.0
+0.0,0.0,Health Administration,Maria,Alva,3097596,0,-1.0
+0.0,0.0,International Politics,Matthew,Levitt,3076432,0,-1.0
+0.0,0.0,Technology,Danielle,Estrada,3051638,0,-1.0
+0.0,0.0,International Business,Anmol,Vanamali,3155481,0,-1.0
+0.0,0.0,Government,Mark,Abbott,3155131,0,-1.0
+0.0,0.0,Foreign Service,Clay ,Mowry,3131865,0,-1.0
+0.0,0.0,Biology,Julie,Fischer,3147638,0,-1.0
+0.0,0.0,International Studies,Campbell,Marshall,3161580,0,-1.0
+0.0,0.0,Spanish,Paula,de Lucas Barquero,5082498,0,-1.0
+0.0,0.0,Philosophy,Laura,Martin,5076030,0,-1.0
+0.0,0.0,Foreign Service,Steve,Tyson,3200591,0,-1.0
+0.0,0.0,Government,Beth,Cooper,4347015,0,-1.0
+0.0,0.0,Business,Jeffrey,Macher,2825300,0,-1.0
+0.0,0.0,Journalism,Luis,Velarde,2816584,0,-1.0
+0.0,0.0,Real Estate,Felipe,Ernst,2804188,0,-1.0
+0.0,0.0,Linguistics,Nadja,Tadic,2801163,0,-1.0
+0.0,0.0,Accounting,James,Brenner,2526037,0,-1.0
+0.0,0.0,Business,Anthony,Balestrieri,2523662,0,-1.0
+0.0,0.0,Nursing,Emma,Kurnat-Thoma,2784274,0,-1.0
+0.0,0.0,Biology,Zeeba,Manavi,2779848,0,-1.0
+0.0,0.0,Foreign Service,Nikola,Ilic,2983171,0,-1.0
+0.0,0.0,Nursing,David,Kimble,2815862,0,-1.0
+0.0,0.0,Theology,Catherine,Moon,2866755,0,-1.0
+0.0,0.0,Health,Cristina,Schneider,2856462,0,-1.0
+0.0,0.0,Health,Deise,Galan,2856469,0,-1.0
+0.0,0.0,Science Technology & Society,Christopher,Lawrence,2843725,0,-1.0
+0.0,0.0,German,Kessi,Kuhn,2561942,0,-1.0
+0.0,0.0,Arabic,Muntasir,Al-Hamad,2557179,0,-1.0
+0.0,0.0,History,Abhishek,Nanavati,2747990,0,-1.0
+0.0,0.0,Law,Aderson,Francois,2725076,0,-1.0
+0.0,0.0,Geopolitics,Nina,Witkofsky,2707038,0,-1.0
+0.0,0.0,Public Policy,Andres,Lara,2627914,0,-1.0
+0.0,0.0,Management,Jason,Poppe,2580014,0,-1.0
+0.0,0.0,Public Policy,Paul ,Treacy,2880702,0,-1.0
+0.0,0.0,Public Policy,Aaron ,Williams ,2868361,0,-1.0
+0.0,0.0,Public Policy,Alena,Stern,2868360,0,-1.0
+0.0,0.0,Health Administration,Sumegha,Asthana,2868713,0,-1.0
+0.0,0.0,Finance,Allen,Ammerman,2590112,0,-1.0
+0.0,0.0,Latin American Studies,Kevin,Healy,2688634,0,-1.0
+0.0,0.0,Nursing,Dev,Chatterji,2678105,0,-1.0
+0.0,0.0,Sociology,Kristin,Perkins,2676553,0,-1.0
+0.0,0.0,Security Studies,Charles,Carithers,2670080,0,-1.0
+0.0,0.0,Sociology,Rajesh,Veeraraghavan,2322183,0,-1.0
+0.0,0.0,Chemistry,Danielle,Beaupre,2206910,0,-1.0
+0.0,0.0,Mathematics,Graham,Mueller,2218698,0,-1.0
+0.0,0.0,Real Estate,James,King,2253507,0,-1.0
+0.0,0.0,Education,Emily,Gassoi,2190350,0,-1.0
+0.0,0.0,Campus Ministry,Haddi,Mathews,2185713,0,-1.0
+0.0,0.0,Spanish,Veronica,Zacipa,2183937,0,-1.0
+0.0,0.0,Finance,Charles,Goohs,1118015,0,-1.0
+0.0,0.0,History,Kevin,Martin,2399931,0,-1.0
+0.0,0.0,Theology,Jin,Kim,2316018,0,-1.0
+0.0,0.0,Health Administration,Michael,Stoto,2365731,0,-1.0
+0.0,0.0,Biochem. amp Molecular Biology,Hongbin,Fang,2337920,0,-1.0
+0.0,0.0,Justice Peace & Conflict,David,Lee,1453939,0,-1.0
+0.0,0.0,Government,Anjali,Dayal,1396026,0,-1.0
+0.0,0.0,Women's Studies,Fatemeh,Hosseini,2390889,0,-1.0
+0.0,0.0,International Studies,Michael,Stopford,2913030,0,-1.0
+0.0,0.0,Communication,Luke,Revell,2952275,0,-1.0
+0.0,0.0,Economics,John,McGrath,2912051,0,-1.0
+0.0,0.0,Foreign Service,Rebecca,Katz,2935206,0,-1.0
+0.0,0.0,Continuing & Prof. Studies,Felipe ,Ernst ,2973942,0,-1.0
+0.0,0.0,Management,Renee, Kathawalla,2904700,0,-1.0
+0.0,0.0,Nursing,Jill,Ogg-Gress,2471538,0,-1.0
+0.0,0.0,Biochem. amp Molecular Biology,Michael,Gove,2457694,0,-1.0
+0.0,0.0,Finance,Sunil,Madan,2140046,0,-1.0
+0.0,0.0,Public Policy,Scott,Fleming,1987118,0,-1.0
+0.0,0.0,European Studies,Asiye,Kaya,1973837,0,-1.0
+0.0,0.0,Public Policy,Paul,Begala,581014,0,-1.0
+0.0,0.0,Security Studies,Don,Daniel,1459759,0,-1.0
+0.0,0.0,Technology,Cindy,Bonfini-Hotlosz,1842365,0,-1.0
+0.0,0.0,German,Asiye,Kaya,1928591,0,-1.0
+0.0,0.0,Marketing,Richard,Newman,1463972,0,-1.0
+0.0,0.0,Economics,Aaron,Albert,2078809,0,-1.0
+0.0,0.0,Business,John,Wills,958348,0,-1.0
+0.0,0.0,Government,Sandra,Leavitt,942281,0,-1.0
+0.0,0.0,Accounting,Sundaresh,Ramnath,940691,0,-1.0
+0.0,0.0,Technology,Brian,Schmanske,2055634,0,-1.0
+0.0,0.0,Journalism,Alex,Horton,2013441,0,-1.0
+0.0,0.0,Economics,Zaki,Zahran,1113516,0,-1.0
+0.0,0.0,European Studies,Sean,Roberts,1087344,0,-1.0
+0.0,0.0,Graphic Arts,Stefan,Prosky,1677285,0,-1.0
+0.0,0.0,Linguistics,Jeong-Eun,Kim,1674906,0,-1.0
+0.0,0.0,Philosophy,Wilfried,Eecke,1645051,0,-1.0
+0.0,0.0,Nursing,Abigail,Burke,1736848,0,-1.0
+0.0,0.0,Chemistry,Henry,Tracy,1386651,0,-1.0
+0.0,0.0,Philosophy,Caleb,White,1538354,0,-1.0
+0.0,0.0,Biochem. & Molecular Biology,Leonard,Rosenthal,1726637,0,-1.0
+0.0,0.0,East Asian Studies,Wen,Hui,1321284,0,-1.0
+0.0,0.0,Chinese,Hsu-Sen,Hwang,1304231,0,-1.0
+0.0,0.0,Languages,Elana,Shohamy,1395496,0,-1.0
+0.0,0.0,International Politics,Hillary,Thomas-Lake,1388913,0,-1.0
+0.0,0.0,Linguistics,Matt,Wolf,1273313,0,-1.0
+0.0,0.0,Economics,Kevin,Jaques,1164580,0,-1.0
+0.0,0.0,Accounting,Timmy,Lee,1153412,0,-1.0
+0.0,0.0,Languages,Esther,Rider,139235,0,-1.0
+0.0,0.0,Anthropology,Amr,Al-Azm,3043810,0,-1.0
+0.0,0.0,Finance,John ,Wilkinson,3066381,0,-1.0
+0.0,0.0,Business,Quiping,Yu,3094665,0,-1.0
+0.0,0.0,Foreign Service,Ryan,Fedasiuk,3090629,0,-1.0
+0.0,0.0,Business,Qiuping,Yu,3081120,0,-1.0
+0.0,0.0,Science Technology & Society,Christina,Ray,3087959,0,-1.0
+0.0,0.0,History,Luke,Frederick,3085457,0,-1.0
+0.0,0.0,History,Anita,Kondoyanidi,3084914,0,-1.0
+0.0,0.0,Continuing & Prof. Studies,Daniel,Pasternack,3109269,0,-1.0
+0.0,0.0,Women's Studies,Chiara,Cooper,3101691,0,-1.0
+0.0,0.0,German,Katharina,Vogel,3152877,0,-1.0
+0.0,0.0,Economics,Rowan,Ellis,5050461,0,-1.0
+0.0,0.0,Finance,Herrick,Savage,3161757,0,-1.0
+0.0,0.0,English,Mecca,Sullivan,3156688,0,-1.0
+0.0,0.0,International Studies,Ian,Lloyd,3142913,0,-1.0
+0.0,0.0,Political Science,Roger,Kangas,3140729,0,-1.0
+0.0,0.0,Marketing,Dan,Shanoff,3136330,0,-1.0
+0.0,0.0,Theology,Allyson,Huval,3134022,0,-1.0
+0.0,0.0,Anthropology,Lydia,Gibson,3132211,0,-1.0
+0.0,0.0,Arabic,Rodrigo,Adem,3147795,0,-1.0
+0.0,0.0,History,Andrew,Ross,5131267,0,-1.0
+0.0,0.0,Business,Patricia,Grant,5128303,0,-1.0
+0.0,0.0,Spanish,Joanna,Ruiz Mendez,5137816,0,-1.0
+0.0,0.0,Economics,William,Neslon,3015775,0,-1.0
+0.0,0.0,Law,Barry,Barbash,3013443,0,-1.0
+0.0,0.0,Business,William ,Spinard ,2995585,0,-1.0
+0.0,0.0,Political Science,Pauliina,Patana,3005229,0,-1.0
+0.0,0.0,Spanish,Drue,Edney,3004052,0,-1.0
+0.0,0.0,Sociology,Knox,bennett,3121900,0,-1.0
+0.0,0.0,Science,Tim,Bartley,3110881,0,-1.0
+0.0,0.0,Religion,Yahya,Hendi,3151453,0,-1.0
+0.0,0.0,Data Analytics,Nakul,Padalkar,2822787,0,-1.0
+0.0,0.0,Political Science,John,Gossart,2141715,0,-1.0
+0.0,0.0,Management,Ifedapo,Adeleye,2817709,0,-1.0
+0.0,0.0,Continuing & Prof. Studies,Ed,Walsh,2870066,0,-1.0
+0.0,0.0,History,Douglas,McRae,2774236,0,-1.0
+0.0,0.0,Art History,Ian,Borland,2786901,0,-1.0
+0.0,0.0,Biology,Edward,Danial,2785258,0,-1.0
+0.0,0.0,Nursing,Gabrielle,Cave,2784277,0,-1.0
+0.0,0.0,Communication,Diane,Johnson,1893042,0,-1.0
+0.0,0.0,History,Celia,Goedde,2772673,0,-1.0
+0.0,0.0,Finance,Vladimir,Ivanov,2772063,0,-1.0
+0.0,0.0,Government,Robert,Soofer,2701419,0,-1.0
+0.0,0.0,Theology,Chester,Gillis,2688570,0,-1.0
+0.0,0.0,Sociology,Christopher,Carroll,2660041,0,-1.0
+0.0,0.0,Government,Jeffrey,Lord,2971017,0,-1.0
+0.0,0.0,Science Technology & Society,Cara,LaPointe,2904629,0,-1.0
+0.0,0.0,Continuing & Prof. Studies,Uwe,Brandeis,2968730,0,-1.0
+0.0,0.0,Education,Bryan,Alexander,2921060,0,-1.0
+0.0,0.0,International Politics,Erin,Hurley,2846625,0,-1.0
+0.0,0.0,Judaic Studies,Suzanne,Brown-Fleming,2845749,0,-1.0
+0.0,0.0,Health,Rebecca,Gribble,2798040,0,-1.0
+0.0,0.0,English,Emily,Hainze,2796562,0,-1.0
+0.0,0.0,Business,Gerry,George,2796456,0,-1.0
+0.0,0.0,Psychology,Joscelin,Rocha-Hidalgo,2621145,0,-1.0
+0.0,0.0,Computer Science,Sumara,Baker,2646795,0,-1.0
+0.0,0.0,Philosophy,Quentin,Fisher,2399734,0,-1.0
+0.0,0.0,Spanish,javier,jimenez,2422245,0,-1.0
+0.0,0.0,History,Stefan,Hock,2454872,0,-1.0
+0.0,0.0,Geography,Brett,Rose,2276314,0,-1.0
+0.0,0.0,Computer Science,Eric,Burger,2378784,0,-1.0
+0.0,0.0,Theology,Taraneh,Wilkinson,2361255,0,-1.0
+0.0,0.0,Journalism,Matthew,Apuzzo,2284751,0,-1.0
+0.0,0.0,Spanish,Xabier,Varela,2585007,0,-1.0
+0.0,0.0,Portuguese,Ross,Karlan,2538246,0,-1.0
+0.0,0.0,Biochem. & Molecular Biology,Michael,Johnson,2605875,0,-1.0
+0.0,0.0,Women's Studies,Sivagowri,Koneswaran,2325752,0,-1.0
+0.0,0.0,Women's Studies,Gowri,Koneswaran,2321875,0,-1.0
+0.0,0.0,Business,John,Borbacs,2388840,0,-1.0
+0.0,0.0,Accounting,Eric,Kassoff,2187188,0,-1.0
+0.0,0.0,Government,James,Shall,1458069,0,-1.0
+0.0,0.0,Continuing Education,Shrestha,Prabhash,1532378,0,-1.0
+0.0,0.0,Foreign Service,Van,Jackson,1989561,0,-1.0
+0.0,0.0,Foreign Service,Chris,Taylor,1984773,0,-1.0
+0.0,0.0,Business,Lester,Myers,1506369,0,-1.0
+0.0,0.0,Biochem. & Molecular Biology,Dean,Rosenthal,1665650,0,-1.0
+0.0,0.0,Business,Cheryl,Haas,1692563,0,-1.0
+0.0,0.0,Business,Jaye,Gamble,1753774,0,-1.0
+0.0,0.0,Business,Jacob,Wade,1354843,0,-1.0
+0.0,0.0,Education,Peggy,O''Brien,1788004,0,-1.0
+0.0,0.0,Japanese,Kevi,Doke,1824611,0,-1.0
+0.0,0.0,Economics,Anthony,Carnevale,1802519,0,-1.0
+0.0,0.0,Political Science,Emad,Shahin,1915202,0,-1.0
+0.0,0.0,Music,Lars,Helgert,1910885,0,-1.0
+0.0,0.0,Medicine,Michael,Trahos,1883434,0,-1.0
+0.0,0.0,History,Karen,Carter,827577,0,-1.0
+0.0,0.0,Neuroscience,Michael,Ullman,2072133,0,-1.0
+0.0,0.0,Physiology,Robert,Lombardi,975585,0,-1.0
+0.0,0.0,Biology,Ellen,Henderson,940564,0,-1.0
+0.0,0.0,Government,Joseph,Nevo,912684,0,-1.0
+0.0,0.0,Nursing,Miya,Purvis,1423125,0,-1.0
