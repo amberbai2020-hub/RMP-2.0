@@ -1,0 +1,139 @@
+:root {
+    --navy: #041E42;
+    --navy-dark: #02142D;
+    --gold: #C8A24A;
+    --gold-soft: #FBF6E8;
+    --paper: #F7F8FA;
+    --ink: #1C2430;
+    --border-subtle: #DCE2EC;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--paper);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.site-navbar {
+    background-color: var(--navy);
+    border-bottom: 3px solid var(--gold);
+}
+
+.site-navbar .navbar-brand {
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    color: #FFFFFF;
+}
+
+.brand-icon {
+    color: var(--gold);
+    font-size: 1.35rem;
+}
+
+.site-navbar .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.site-navbar .nav-link:hover,
+.site-navbar .nav-link.active {
+    color: #FFFFFF;
+}
+
+.site-navbar .nav-link.active {
+    text-decoration: underline;
+    text-decoration-color: var(--gold);
+    text-underline-offset: 0.4em;
+    text-decoration-thickness: 2px;
+}
+
+h1, h2, h3 {
+    color: var(--navy);
+    letter-spacing: -0.02em;
+}
+
+.surface {
+    background-color: #FFFFFF;
+    border: 1px solid var(--border-subtle);
+    border-radius: 0.85rem;
+    padding: clamp(1.25rem, 3vw, 2rem);
+}
+
+.hero-navy {
+    background-color: var(--navy);
+    color: #FFFFFF;
+    border-radius: 0.85rem;
+    border-bottom: 4px solid var(--gold);
+    padding: clamp(1.5rem, 4vw, 2.5rem);
+}
+
+.hero-navy h1 {
+    color: #FFFFFF;
+}
+
+.narrow {
+    max-width: 42rem;
+}
+
+.feature-icon {
+    display: inline-grid;
+    place-items: center;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 0.75rem;
+    background-color: var(--gold-soft);
+    color: var(--navy);
+    font-size: 1.4rem;
+    border: 1px solid rgba(200, 162, 74, 0.35);
+}
+
+.btn-navy {
+    --bs-btn-color: #FFFFFF;
+    --bs-btn-bg: var(--navy);
+    --bs-btn-border-color: var(--navy);
+    --bs-btn-hover-color: #FFFFFF;
+    --bs-btn-hover-bg: var(--navy-dark);
+    --bs-btn-hover-border-color: var(--navy-dark);
+    --bs-btn-active-color: #FFFFFF;
+    --bs-btn-active-bg: var(--navy-dark);
+    --bs-btn-active-border-color: var(--navy-dark);
+}
+
+.btn-gold {
+    --bs-btn-color: var(--navy);
+    --bs-btn-bg: var(--gold);
+    --bs-btn-border-color: var(--gold);
+    --bs-btn-hover-color: var(--navy);
+    --bs-btn-hover-bg: #D4B25F;
+    --bs-btn-hover-border-color: #D4B25F;
+    font-weight: 600;
+}
+
+.badge-gold {
+    background-color: var(--gold-soft);
+    color: var(--navy);
+    border: 1px solid rgba(200, 162, 74, 0.45);
+}
+
+.rating-box {
+    background-color: var(--navy);
+    color: #FFFFFF;
+    border-radius: 0.75rem;
+    border-bottom: 3px solid var(--gold);
+    padding: 0.9rem 1.1rem;
+    text-align: center;
+    min-width: 6.5rem;
+}
+
+.rating-box .rating-value {
+    font-size: 1.75rem;
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--gold);
+}
+
+footer a {
+    color: var(--navy);
+}
