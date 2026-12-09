@@ -1,0 +1,16 @@
+#Program Testing
+pytest
+
+#App Functionality
+
+pandas
+plotly
+python-dotenv
+requests
+
+
+#Web Development
+flask
+
+#Production Server:
+gunicorn
