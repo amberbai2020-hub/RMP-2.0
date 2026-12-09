@@ -1,9 +1,16 @@
-# web_app dependencies
-flask
-python-dotenv
-
-# testing
+#Program Testing
 pytest
 
-# production server
+#App Functionality
+
+pandas
+plotly
+python-dotenv
+requests
+
+
+#Web Development
+flask
+
+#Production Server:
 gunicorn
