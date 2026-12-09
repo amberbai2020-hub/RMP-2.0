@@ -1,0 +1,46 @@
+{% extends "layout.html" %}
+{% set active_page = "school_home" %}
+{% block title %}{{ school.name }}{% endblock %}
+{% block content %}
+<section class="hero-navy mb-4">
+    <div class="d-flex flex-wrap justify-content-between align-items-center gap-3">
+        <div>
+            <span class="badge badge-gold mb-2">{{ school.location }}</span>
+            <h1 class="display-5 mb-1">{{ school.name }}</h1>
+            <p class="mb-0 opacity-75">Browse verified campus ratings for professors and courses.</p>
+        </div>
+        <a class="btn btn-outline-light btn-sm" href="{{ url_for('school_routes.index') }}">
+            Change school
+        </a>
+    </div>
+</section>
+
+<div class="row g-4">
+    <div class="col-md-6">
+        <section class="card surface h-100 border">
+            <div class="card-body p-0 d-flex flex-column">
+                <i class="bi bi-person-badge feature-icon mb-3" aria-hidden="true"></i>
+                <h2 class="h3">Find a Professor</h2>
+                <p class="text-muted flex-grow-1">Search instructors by name or department to view ratings, difficulty scores, and courses taught.</p>
+                <a class="btn btn-navy align-self-start"
+                   href="{{ url_for('professor_routes.professor_search', school_id=school.school_id) }}">
+                    Search Professors <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+                </a>
+            </div>
+        </section>
+    </div>
+    <div class="col-md-6">
+        <section class="card surface h-100 border">
+            <div class="card-body p-0 d-flex flex-column">
+                <i class="bi bi-journal-bookmark feature-icon mb-3" aria-hidden="true"></i>
+                <h2 class="h3">Find a Course</h2>
+                <p class="text-muted flex-grow-1">Look up courses by code or title to check overall ratings, workload, and linked instructors.</p>
+                <a class="btn btn-navy align-self-start"
+                   href="{{ url_for('course_routes.course_search', school_id=school.school_id) }}">
+                    Search Courses <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+                </a>
+            </div>
+        </section>
+    </div>
+</div>
+{% endblock %}

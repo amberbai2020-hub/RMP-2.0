@@ -1,0 +1,51 @@
+{% extends "layout.html" %}
+{% set active_page = "professors" if target.review_type == "professor" else "courses" %}
+{% block title %}Write a Review | {{ target.title }}{% endblock %}
+{% block content %}
+<div class="mb-3">
+    <a class="text-decoration-none small fw-semibold" href="{{ url_for(target.back_endpoint, **target.back_kwargs) }}">
+        <i class="bi bi-arrow-left me-1" aria-hidden="true"></i>Back to {{ target.title }}
+    </a>
+</div>
+
+<section class="surface narrow mx-auto">
+    <span class="badge badge-gold mb-2">Write a {{ target.review_type|capitalize }} Review</span>
+    <h1 class="h2 mb-1">{{ target.title }}</h1>
+    <p class="text-muted mb-4">{{ target.subtitle }}</p>
+
+    <form action="{{ url_for('review_routes.write_review', review_type=target.review_type, item_id=target.item_id, school_id=school.school_id) }}" method="post">
+        <input type="hidden" name="school_id" value="{{ school.school_id }}">
+
+        <div class="row g-3 mb-3">
+            <div class="col-sm-6">
+                <label class="form-label fw-semibold" for="rating">Overall Rating (1–5)</label>
+                <select class="form-select" id="rating" name="rating" required>
+                    <option value="">Select rating</option>
+                    {% for score in [5, 4, 3, 2, 1] %}
+                    <option value="{{ score }}" {% if form_data.rating == score|string %}selected{% endif %}>{{ score }} / 5</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="col-sm-6">
+                <label class="form-label fw-semibold" for="effort">
+                    {% if target.review_type == 'professor' %}Difficulty (1–5){% else %}Workload (1–5){% endif %}
+                </label>
+                <select class="form-select" id="effort" name="effort" required>
+                    <option value="">Select level</option>
+                    {% for score in [1, 2, 3, 4, 5] %}
+                    <option value="{{ score }}" {% if form_data.effort == score|string %}selected{% endif %}>{{ score }} / 5</option>
+                    {% endfor %}
+                </select>
+            </div>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label fw-semibold" for="comment">Your Review</label>
+            <textarea class="form-control" id="comment" name="comment" rows="4"
+                      placeholder="Share helpful details for future students..." required>{{ form_data.comment }}</textarea>
+        </div>
+
+        <button class="btn btn-navy w-100" type="submit">Submit Review</button>
+    </form>
+</section>
+{% endblock %}
