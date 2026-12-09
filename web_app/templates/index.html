@@ -1,0 +1,30 @@
+{% extends "layout.html" %}
+{% set active_page = "home" %}
+{% block title %}Choose Your School{% endblock %}
+{% block content %}
+<section class="hero-navy mb-4">
+    <span class="badge badge-gold mb-2">Campus Ratings</span>
+    <h1 class="display-5 mb-2">Find the right professors and courses.</h1>
+    <p class="lead mb-0 opacity-75">Select your university to explore faculty ratings, course workloads, and student reviews.</p>
+</section>
+
+<section class="surface narrow mx-auto">
+    <i class="bi bi-building feature-icon mb-3" aria-hidden="true"></i>
+    <h2 class="h4 mb-2">Choose your school</h2>
+    <p class="text-muted mb-4">Select an institution below to get started.</p>
+    <form action="{{ url_for('school_routes.index') }}" method="post">
+        <div class="mb-3">
+            <label class="form-label fw-semibold" for="school_id">School</label>
+            <select class="form-select form-select-lg" id="school_id" name="school_id">
+                <option value="" selected>-- Select a school --</option>
+                {% for school in schools %}
+                <option value="{{ school.school_id }}">{{ school.name }}</option>
+                {% endfor %}
+            </select>
+        </div>
+        <button class="btn btn-navy btn-lg w-100" type="submit">
+            Continue <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+        </button>
+    </form>
+</section>
+{% endblock %}
