@@ -5,6 +5,7 @@ import os
 from pandas import read_csv
 from dotenv import load_dotenv
 import plotly.express as plt
+from app.course_eva_filter import calculate_average
 
 load_dotenv()
 
