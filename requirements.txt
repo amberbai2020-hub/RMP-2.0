@@ -1,0 +1,9 @@
+# web_app dependencies
+flask
+python-dotenv
+
+# testing
+pytest
+
+# production server
+gunicorn

@@ -1,0 +1,86 @@
+{% extends "layout.html" %}
+{% set active_page = "courses" %}
+{% block title %}{{ course.code }} | {{ school.name }}{% endblock %}
+{% block content %}
+<div class="mb-3">
+    <a class="text-decoration-none small fw-semibold" href="{{ url_for('course_routes.course_search', school_id=school.school_id) }}">
+        <i class="bi bi-arrow-left me-1" aria-hidden="true"></i>Back to Course Search
+    </a>
+</div>
+
+<section class="hero-navy mb-4">
+    <div class="d-flex flex-wrap justify-content-between align-items-start gap-3">
+        <div>
+            <span class="badge badge-gold mb-2">{{ course.code }} · {{ course.department }}</span>
+            <h1 class="display-6 mb-1">{{ course.title }}</h1>
+            <p class="mb-0 opacity-75">Based on {{ course.num_ratings }} student ratings (sample placeholder)</p>
+        </div>
+        <a class="btn btn-gold"
+           href="{{ url_for('review_routes.write_review', review_type='course', item_id=course.course_id, school_id=school.school_id) }}">
+            <i class="bi bi-pencil-square me-1" aria-hidden="true"></i>Write a Review
+        </a>
+    </div>
+</section>
+
+<div class="row g-3 mb-4">
+    <div class="col-md-6">
+        <div class="surface text-center h-100">
+            <div class="text-muted small text-uppercase fw-semibold">Overall Rating</div>
+            <div class="display-5 fw-bold mt-1">{{ '%.1f'|format(course.avg_rating) }} <span class="fs-6 text-muted">/ 5.0</span></div>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="surface text-center h-100">
+            <div class="text-muted small text-uppercase fw-semibold">Workload</div>
+            <div class="display-5 fw-bold mt-1">{{ '%.1f'|format(course.workload) }} <span class="fs-6 text-muted">/ 5.0</span></div>
+        </div>
+    </div>
+</div>
+
+<section class="surface mb-4">
+    <h2 class="h4 mb-3">Instructors</h2>
+    {% if course.instructors %}
+    <div class="d-flex flex-wrap gap-2">
+        {% for prof in course.instructors %}
+        <a class="btn btn-outline-primary"
+           href="{{ url_for('professor_routes.professor_detail', school_id=school.school_id, professor_id=prof.legacyId) }}">
+            {{ prof.full_name }} ({{ prof.department }})
+        </a>
+        {% endfor %}
+    </div>
+    {% else %}
+    <p class="text-muted mb-0">No instructors linked yet.</p>
+    {% endif %}
+</section>
+
+<section class="surface">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 class="h4 mb-0">Student Reviews</h2>
+        <span class="badge badge-gold">Placeholder reviews</span>
+    </div>
+    {% if course.reviews %}
+    <div class="vstack gap-3">
+        {% for review in course.reviews %}
+        <article class="card border">
+            <div class="card-body">
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                    <div>
+                        <span class="badge bg-secondary me-1">{{ review.instructor_name }}</span>
+                        <strong class="small">{{ review.author }}</strong>
+                        <span class="text-muted small">· {{ review.date }}</span>
+                    </div>
+                    <div class="d-flex gap-2 small">
+                        <span class="badge badge-gold">Rating: {{ '%.1f'|format(review.rating) }}</span>
+                        <span class="badge text-bg-light border">Workload: {{ '%.1f'|format(review.workload) }}</span>
+                    </div>
+                </div>
+                <p class="mb-0">{{ review.comment }}</p>
+            </div>
+        </article>
+        {% endfor %}
+    </div>
+    {% else %}
+    <p class="text-muted mb-0">No student reviews yet.</p>
+    {% endif %}
+</section>
+{% endblock %}

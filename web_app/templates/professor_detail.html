@@ -1,0 +1,92 @@
+{% extends "layout.html" %}
+{% set active_page = "professors" %}
+{% block title %}{{ professor.full_name }} | {{ school.name }}{% endblock %}
+{% block content %}
+<div class="mb-3">
+    <a class="text-decoration-none small fw-semibold" href="{{ url_for('professor_routes.professor_search', school_id=school.school_id) }}">
+        <i class="bi bi-arrow-left me-1" aria-hidden="true"></i>Back to Professor Search
+    </a>
+</div>
+
+<section class="hero-navy mb-4">
+    <div class="d-flex flex-wrap justify-content-between align-items-start gap-3">
+        <div>
+            <span class="badge badge-gold mb-2">{{ professor.department }} · {{ school.short_name }}</span>
+            <h1 class="display-6 mb-1">{{ professor.full_name }}</h1>
+            <p class="mb-0 opacity-75">Based on {{ professor.numRatings }} student ratings (sample placeholder)</p>
+        </div>
+        <a class="btn btn-gold"
+           href="{{ url_for('review_routes.write_review', review_type='professor', item_id=professor.legacyId, school_id=school.school_id) }}">
+            <i class="bi bi-pencil-square me-1" aria-hidden="true"></i>Write a Review
+        </a>
+    </div>
+</section>
+
+<div class="row g-3 mb-4">
+    <div class="col-md-4">
+        <div class="surface text-center h-100">
+            <div class="text-muted small text-uppercase fw-semibold">Overall Rating</div>
+            <div class="display-5 fw-bold mt-1">{{ '%.1f'|format(professor.avgRating) }} <span class="fs-6 text-muted">/ 5.0</span></div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="surface text-center h-100">
+            <div class="text-muted small text-uppercase fw-semibold">Difficulty</div>
+            <div class="display-5 fw-bold mt-1">{{ '%.1f'|format(professor.avgDifficulty) }} <span class="fs-6 text-muted">/ 5.0</span></div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="surface text-center h-100">
+            <div class="text-muted small text-uppercase fw-semibold">Would Take Again</div>
+            <div class="display-5 fw-bold mt-1">{{ '%.0f'|format(professor.wouldTakeAgainPercent) }}%</div>
+        </div>
+    </div>
+</div>
+
+<section class="surface mb-4">
+    <h2 class="h4 mb-3">Courses Taught</h2>
+    {% if professor.courses_taught %}
+    <div class="d-flex flex-wrap gap-2">
+        {% for course in professor.courses_taught %}
+        <a class="btn btn-outline-primary"
+           href="{{ url_for('course_routes.course_detail', school_id=school.school_id, course_id=course.course_id) }}">
+            {{ course.code }} — {{ course.title }}
+        </a>
+        {% endfor %}
+    </div>
+    {% else %}
+    <p class="text-muted mb-0">No courses linked yet.</p>
+    {% endif %}
+</section>
+
+<section class="surface">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 class="h4 mb-0">Student Reviews</h2>
+        <span class="badge badge-gold">Placeholder reviews</span>
+    </div>
+    {% if professor.reviews %}
+    <div class="vstack gap-3">
+        {% for review in professor.reviews %}
+        <article class="card border">
+            <div class="card-body">
+                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+                    <div>
+                        <span class="badge bg-secondary me-1">{{ review.course_code }}</span>
+                        <strong class="small">{{ review.author }}</strong>
+                        <span class="text-muted small">· {{ review.date }}</span>
+                    </div>
+                    <div class="d-flex gap-2 small">
+                        <span class="badge badge-gold">Rating: {{ '%.1f'|format(review.rating) }}</span>
+                        <span class="badge text-bg-light border">Difficulty: {{ '%.1f'|format(review.difficulty) }}</span>
+                    </div>
+                </div>
+                <p class="mb-0">{{ review.comment }}</p>
+            </div>
+        </article>
+        {% endfor %}
+    </div>
+    {% else %}
+    <p class="text-muted mb-0">No student reviews yet.</p>
+    {% endif %}
+</section>
+{% endblock %}
