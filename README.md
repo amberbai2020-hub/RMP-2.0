@@ -7,10 +7,11 @@ The `app` branch provides the web application infrastructure (Flask setup, routi
 ## Setup
 
 1. Clone the repository and check out the `app` branch:
+#Specific Navigation depends on the location of your file
 
 ```sh
 git clone https://github.com/amberbai2020-hub/RMP-2.0.git
-cd RMP-2.0
+cd ~/Downloads/RMP-2.0/ 
 git checkout app
 ```
 
