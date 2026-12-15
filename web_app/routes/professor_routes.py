@@ -1,15 +1,16 @@
 # web_app/routes/professor_routes.py
 
 from flask import Blueprint, flash, redirect, render_template, request, session, url_for
+from app.professor_filter import rating_format, calculate_average, clean_professor_data, per_sem_average, plot_rating, data_table
 
 from web_app.services import (
-    SAMPLE_PROFESSORS,
     get_professor,
-    get_school,
-    search_professors,
+    get_school
 )
 
 professor_routes = Blueprint("professor_routes", __name__)
+
+df, sem_time = clean_professor_data()
 
 
 @professor_routes.route("/school/<school_id>/professors", methods=["GET", "POST"])
