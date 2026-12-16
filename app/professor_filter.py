@@ -6,8 +6,6 @@ from pandas import read_csv, DataFrame, notna
 from dotenv import load_dotenv
 from plotly.express import line
 
-from app.db import service
-
 load_dotenv()
 
 #Score format to only two decimal places
@@ -37,9 +35,15 @@ def calculate_average(df, name):
 
 #Read in and clean up professor data from Georgetown course evaluation
 def clean_professor_data():
-    sheet = service.get_sheet("course_evaluations")
-    records = sheet.get_all_records()
-    df = DataFrame(records)
+    test_file = os.getenv("COURSE_EVALUATION_TEST_FILE")
+    if test_file:
+        df = read_csv(test_file)
+    else:
+        from app.db import service
+
+        sheet = service.get_sheet("course_evaluations")
+        records = sheet.get_all_records()
+        df = DataFrame(records)
     df["instOverall"] = df["instOverall"].replace("", None)
     df["courseOverall"] = df["courseOverall"].replace("", None)
     df["instructor"] = df["instructor"].str.strip()
