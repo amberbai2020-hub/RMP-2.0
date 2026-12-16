@@ -2,7 +2,7 @@
 
 import os
 
-from pandas import read_csv, DataFrame
+from pandas import read_csv, DataFrame, notna
 from dotenv import load_dotenv
 from plotly.express import line
 
@@ -13,13 +13,15 @@ load_dotenv()
 def rating_format(score):
     return f"{score:.2f}"
 
+#Calculate average professor data
+
 def calculate_average(df, name):
     total = 0
     position = 0
     count = 0
 
     for instructor in df["instructor"]:
-        if instructor == name:
+        if instructor == name and notna(df["rating"].iloc[position]):
             total += df["rating"].iloc[position]
             count += 1
 
@@ -31,15 +33,32 @@ def calculate_average(df, name):
         error = "NA"
         return error
 
+#Read in and clean up professor data from Georgetown course evaluation
 def clean_professor_data():
-    df = read_csv("data/course_eva_data.csv")
+    df = read_csv("data/course_eva_data.csv", encoding="cp1252")
     df["instructor"] = df["instructor"].str.strip()
+    df["rating"] = df["instOverall"]
     df["Year, Semester"] = df["year"].astype(str) + " " + df["semester"]
     sem_time = df["Year, Semester"].unique().to_list()
     sem_time.reverse()
     return df, sem_time
 
-#Function to create a list of averages of a particular professor distinguished by year and semester
+#Read in and clean up RMP professor data
+def clean_rmp_data():
+    df = read_csv("data/rmp_eva_data.csv")
+
+    df["firstName"] = df["firstName"].str.strip()
+    df["lastName"] = df["lastName"].str.strip()
+
+    df["instructor"] = df["firstName"] + " " + df["lastName"]
+    df["rating"] = df["avgRating"]
+
+    # Exclude profiles with no ratings:
+    df = df[df["numRatings"] > 0]
+
+    return df
+
+#Function to create a list of averages of a particular professor distinguished by year and semester - Georgetown data from course evaluation
 
 def per_sem_average(df, name, time):
 
@@ -53,8 +72,9 @@ def per_sem_average(df, name, time):
 
         for instructor in df["instructor"]:
             if instructor == name and df["Year, Semester"].iloc[position] == t:
-                total += df["rating"].iloc[position]
-                count += 1
+                if notna(df["rating"].iloc[position]):
+                    total += df["rating"].iloc[position]
+                    count += 1
 
             position += 1
         if count > 0:
@@ -64,13 +84,13 @@ def per_sem_average(df, name, time):
 
     return average_by_sem
 
-def plot_rating(sem_time, sem_average):
-    fig = line(x = sem_time, y = sem_average,
-        title = "Professor Rating Over Semesters",
-        labels = {"x": "Year, Semester", "y": "Overall Instructor Rating"})
+def plot_rating(sem_time, sem_average, title, y_label):
+    fig = line(x=sem_time, y=sem_average, title=title, labels={"x": "Year, Semester", "y": y_label})
     return fig
 
+#Run data cleaning functions and calculate average
 df, sem_time = clean_professor_data()
+rmp_df = clean_rmp_data()
 
 def data_table(sem_time,sem_average):
     per_sem_table = DataFrame({
@@ -85,11 +105,12 @@ if __name__ == "__main__":
 
     # User name get
 
-    name = input("Please enter your professor's full name in the following format: First Name, Last Name")
+    name = input("Please enter your professor's full name in the following format: First Name, Last Name").strip()
 
-    #Data Cleaning Finished, Read File Average
+    #Calculate File Average from Both Files
 
-    average = calculate_average(df, name)
+    gt_average = calculate_average(df, name)
+    rmp_average = calculate_average(rmp_df, name)
     sem_average = per_sem_average(df, name, sem_time)
 
     #Show data as table
@@ -98,4 +119,4 @@ if __name__ == "__main__":
 
     #Plot data
 
-    chart = plot_rating(sem_time, sem_average)
+    chart = plot_rating(sem_time, sem_average, "Professor Rating Over Semesters", "Overall Instructor Rating")
