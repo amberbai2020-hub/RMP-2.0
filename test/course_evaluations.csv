@@ -1,0 +1,5 @@
+year,semester,course,course_name,instructor,instOverall,courseOverall
+2026,Spring,TEST1001-01,Example Course,Alex Example,4,3
+2026,Spring,TEST1001-02,Example Course,Alex Example,5,5
+2025,Fall,TEST1001-01,Example Course,Alex Example,3,4
+2025,Fall,TEST1001-02,Example Course,Jamie Example,,2
