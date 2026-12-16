@@ -3,7 +3,7 @@
 from flask import Blueprint, flash, redirect, render_template, request, session, url_for
 
 from app.course_filter import (df, sem_time, calculate_course_average, course_professors, per_sem_course_average, data_table, plot_rating)
-from web_app.services import (COURSES, get_course, get_school, search_courses)
+from web_app.services import (COURSES, get_course, get_school, search_courses, is_valid_school_email)
 
 course_routes = Blueprint("course_routes", __name__)
 
@@ -17,6 +17,12 @@ def course_search(school_id):
         return redirect(url_for("school_routes.index"))
 
     session["school_id"] = school["school_id"]
+    email = session.get("user_email")
+
+    if not email or not is_valid_school_email(email, school_id=school_id):
+        session["next_url"] = request.full_path
+        flash("Please log in with your school account to view ratings.", "warning")
+        return redirect(url_for("auth_routes.login"))
 
     if request.method == "POST":
         query = request.form.get("q", "").strip()
@@ -68,6 +74,12 @@ def course_detail(school_id, course_id):
         return redirect(url_for("school_routes.index"))
 
     session["school_id"] = school["school_id"]
+    email = session.get("user_email")
+
+    if not email or not is_valid_school_email(email, school_id=school_id):
+        session["next_url"] = request.full_path
+        flash("Please log in with your school account to view ratings.", "warning")
+        return redirect(url_for("auth_routes.login"))
 
     course = get_course(school["school_id"], course_id)
     if not course:

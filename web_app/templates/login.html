@@ -15,27 +15,9 @@
     </div>
     {% endif %}
 
-    <form action="{{ url_for('auth_routes.login') }}" method="post">
-        {% if next_url %}
-        <input type="hidden" name="next" value="{{ next_url }}">
-        {% endif %}
-
-        <div class="mb-3">
-            <label class="form-label fw-semibold" for="email">School Email</label>
-            <input class="form-control" id="email" name="email" type="email"
-                   value="{{ email }}"
-                   placeholder="netid@{{ school.email_domain if school else 'georgetown.edu' }}" required>
-        </div>
-
-        <div class="mb-3">
-            <label class="form-label fw-semibold" for="verification_code">Verification Code (optional until backend connected)</label>
-            <input class="form-control" id="verification_code" name="verification_code"
-                   value="{{ verification_code }}" placeholder="Enter 6-digit code">
-        </div>
-
-        <button class="btn btn-navy w-100" type="submit">
-            Verify &amp; Continue
-        </button>
-    </form>
+    <a class="btn btn-navy w-100"
+    href="{{ url_for('auth_routes.google_login') }}">
+        Sign in with Google
+    </a>
 </section>
 {% endblock %}

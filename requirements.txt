@@ -8,9 +8,15 @@ plotly
 python-dotenv
 requests
 
-
 #Web Development
 flask
 
 #Production Server:
 gunicorn
+
+#Google Authentication
+Authlib
+
+#Google Sheet Reading
+gspread==6.0.2
+gspread_models==1.0.2

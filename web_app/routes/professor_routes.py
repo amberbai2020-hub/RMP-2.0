@@ -2,7 +2,7 @@
 
 from flask import Blueprint, flash, redirect, render_template, request, session, url_for
 from app.professor_filter import (df, rmp_df, sem_time, calculate_average, per_sem_average, data_table, plot_rating)
-from web_app.services import (PROFESSORS, get_professor, get_school, search_professors)
+from web_app.services import (PROFESSORS, get_professor, get_school, search_professors, is_valid_school_email)
 
 professor_routes = Blueprint("professor_routes", __name__)
 
@@ -15,6 +15,12 @@ def professor_search(school_id):
         return redirect(url_for("school_routes.index"))
 
     session["school_id"] = school["school_id"]
+    email = session.get("user_email")
+
+    if not email or not is_valid_school_email(email, school_id=school_id):
+        session["next_url"] = request.full_path
+        flash("Please log in with your school account to view ratings.", "warning")
+        return redirect(url_for("auth_routes.login"))
 
     if request.method == "POST":
         query = request.form.get("q", "").strip()
@@ -66,6 +72,12 @@ def professor_detail(school_id, professor_id):
         return redirect(url_for("school_routes.index"))
 
     session["school_id"] = school["school_id"]
+    email = session.get("user_email")
+
+    if not email or not is_valid_school_email(email, school_id=school_id):
+        session["next_url"] = request.full_path
+        flash("Please log in with your school account to view ratings.", "warning")
+        return redirect(url_for("auth_routes.login"))
 
     professor = get_professor(school["school_id"], professor_id)
     if not professor:
