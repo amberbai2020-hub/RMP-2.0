@@ -1,17 +1,10 @@
 # web_app/routes/professor_routes.py
 
 from flask import Blueprint, flash, redirect, render_template, request, session, url_for
-from app.professor_filter import rating_format, calculate_average, clean_professor_data, per_sem_average, plot_rating, data_table
-
-from web_app.services import (
-    get_professor,
-    get_school
-)
+from app.professor_filter import (df, rmp_df, sem_time, calculate_average, per_sem_average, data_table, plot_rating)
+from web_app.services import (PROFESSORS, get_professor, get_school, search_professors)
 
 professor_routes = Blueprint("professor_routes", __name__)
-
-df, sem_time = clean_professor_data()
-
 
 @professor_routes.route("/school/<school_id>/professors", methods=["GET", "POST"])
 def professor_search(school_id):
@@ -49,11 +42,11 @@ def professor_search(school_id):
         query = ""
         searched = False
         # Display temporary sample records so users can explore professor pages right away.
-        results = [
-            {**prof, "full_name": f"{prof['firstName']} {prof['lastName']}"}
-            for prof in SAMPLE_PROFESSORS
-            if prof["school_id"] == school["school_id"]
-        ]
+        results = []
+
+        for prof in PROFESSORS:
+            if prof["school_id"] == school["school_id"]:
+                results.append(prof)
 
     return render_template(
         "professors.html",
@@ -74,14 +67,24 @@ def professor_detail(school_id, professor_id):
 
     session["school_id"] = school["school_id"]
 
-    # TODO: Integrate professor rating lookup and reviews from app-body branch
     professor = get_professor(school["school_id"], professor_id)
     if not professor:
         flash("No matching results found.", "info")
-        return redirect(url_for("professor_routes.professor_search", school_id=school["school_id"]))
+        return redirect(url_for(
+            "professor_routes.professor_search",
+            school_id=school["school_id"]
+        ))
 
-    return render_template(
-        "professor_detail.html",
-        school=school,
-        professor=professor,
-    )
+    name = professor["full_name"]
+
+    gt_average = calculate_average(df, name)
+    rmp_average = calculate_average(rmp_df, name)
+
+    sem_average = per_sem_average(df, name, sem_time)
+    semester_table = data_table(sem_time, sem_average)
+
+    chart = plot_rating(sem_time, sem_average, "Professor Rating Over Semesters", "Overall Instructor Rating")
+
+    return render_template("professor_detail.html", school=school, professor=professor, gt_average=gt_average, 
+       rmp_average=rmp_average, semester_rows=semester_table.to_dict("records"), 
+       chart_html=chart.to_html(full_html=False))

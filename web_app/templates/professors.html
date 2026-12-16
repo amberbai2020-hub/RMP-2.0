@@ -28,9 +28,8 @@
 <section class="surface">
     <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
         <h2 class="h4 mb-0">
-            {% if searched %}Search Results{% else %}Sample Professors{% endif %}
+            {% if searched %}Search Results{% else %}Professors{% endif %}
         </h2>
-        <span class="badge badge-gold">Temporary sample data</span>
     </div>
 
     {% if results %}
@@ -47,7 +46,7 @@
                     </div>
                     <div class="rating-box">
                         <div class="rating-value">{{ '%.1f'|format(prof.avgRating) }}</div>
-                        <div class="small opacity-75">Overall</div>
+                        <div class="small opacity-75">RMP Rating</div>
                     </div>
                 </div>
             </a>

@@ -39,7 +39,7 @@ def clean_professor_data():
     df["instructor"] = df["instructor"].str.strip()
     df["rating"] = df["instOverall"]
     df["Year, Semester"] = df["year"].astype(str) + " " + df["semester"]
-    sem_time = df["Year, Semester"].unique().to_list()
+    sem_time = df["Year, Semester"].unique().tolist()
     sem_time.reverse()
     return df, sem_time
 
@@ -85,7 +85,7 @@ def per_sem_average(df, name, time):
     return average_by_sem
 
 def plot_rating(sem_time, sem_average, title, y_label):
-    fig = line(x=sem_time, y=sem_average, title=title, labels={"x": "Year, Semester", "y": y_label})
+    fig = line(x=sem_time, y=sem_average, title=title, labels={"x": "Year, Semester", "y": y_label}, markers=True)
     return fig
 
 #Run data cleaning functions and calculate average

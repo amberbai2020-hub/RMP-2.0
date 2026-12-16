@@ -15,7 +15,7 @@
         <div class="col-sm-9 col-md-10">
             <label class="visually-hidden" for="course-query">Course code or title</label>
             <input class="form-control form-control-lg" id="course-query" name="q"
-                   value="{{ query }}" placeholder="e.g., OPAN 3244 or Computer Science">
+                   value="{{ query }}" placeholder="e.g., ACCT1101 or Accounting">
         </div>
         <div class="col-sm-3 col-md-2 d-grid">
             <button class="btn btn-navy btn-lg" type="submit">
@@ -28,9 +28,8 @@
 <section class="surface">
     <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
         <h2 class="h4 mb-0">
-            {% if searched %}Search Results{% else %}Sample Courses{% endif %}
+            {% if searched %}Search Results{% else %}Courses{% endif %}
         </h2>
-        <span class="badge badge-gold">Temporary sample data</span>
     </div>
 
     {% if results %}
@@ -39,16 +38,9 @@
         <div class="col-md-6">
             <a class="card h-100 text-decoration-none text-reset border shadow-sm"
                href="{{ url_for('course_routes.course_detail', school_id=school.school_id, course_id=course.course_id) }}">
-                <div class="card-body d-flex justify-content-between align-items-center gap-3">
-                    <div>
-                        <span class="badge badge-gold mb-1">{{ course.code }}</span>
-                        <h3 class="h5 mb-1">{{ course.title }}</h3>
-                        <p class="text-muted small mb-0">{{ course.department }} · {{ course.num_ratings }} ratings</p>
-                    </div>
-                    <div class="rating-box">
-                        <div class="rating-value">{{ '%.1f'|format(course.avg_rating) }}</div>
-                        <div class="small opacity-75">Overall</div>
-                    </div>
+                <div class="card-body">
+                    <span class="badge badge-gold mb-1">{{ course.code }}</span>
+                    <h3 class="h5 mb-1">{{ course.title }}</h3>
                 </div>
             </a>
         </div>
