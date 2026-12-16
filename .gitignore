@@ -224,3 +224,9 @@ __marimo__/
 
 #Environment variable
 .env
+
+#Google credentials
+google-credentials.json
+
+#Georgetown confidential data
+data/course_eva_data.csv

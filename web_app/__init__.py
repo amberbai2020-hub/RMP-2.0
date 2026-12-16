@@ -3,6 +3,7 @@
 import os
 from dotenv import load_dotenv
 from flask import Flask, session
+from authlib.integrations.flask_client import OAuth
 
 from web_app.routes.auth_routes import auth_routes
 from web_app.routes.course_routes import course_routes
@@ -14,11 +15,22 @@ from web_app.services import get_school, get_schools
 load_dotenv()
 
 SECRET_KEY = os.getenv("SECRET_KEY", default="super secret")
+GOOGLE_CLIENT_ID = os.getenv("GOOGLE_CLIENT_ID")
+GOOGLE_CLIENT_SECRET = os.getenv("GOOGLE_CLIENT_SECRET")
 
 
 def create_app():
     app = Flask(__name__)
     app.config["SECRET_KEY"] = SECRET_KEY
+    oauth = OAuth(app)
+    oauth.register(
+        name="google",
+        server_metadata_url="https://accounts.google.com/.well-known/openid-configuration",
+        client_kwargs={"scope": "openid email profile"},
+        client_id=GOOGLE_CLIENT_ID,
+        client_secret=GOOGLE_CLIENT_SECRET,
+    )
+    app.config["OAUTH"] = oauth
 
     @app.context_processor
     def inject_navigation_context():
