@@ -47,8 +47,12 @@ def create_app():
     app.register_blueprint(auth_routes)
     app.register_blueprint(review_routes)
 
-    return app
+    @app.after_request
+    def prevent_caching(response):
+        response.headers["Cache-Control"] = "no-store"
+        return response
 
+    return app
 
 if __name__ == "__main__":
     my_app = create_app()
