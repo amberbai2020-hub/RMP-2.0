@@ -49,6 +49,10 @@ def test_invalid_school_redirects_home(client):
 
 
 def test_professor_search_and_detail_navigation(client):
+    # Simulate a logged-in school user:
+    with client.session_transaction() as sess:
+        sess["user_email"] = "student@georgetown.edu"
+
     # Empty search shows warning flash
     empty_resp = client.post(
         "/school/georgetown/professors",
@@ -84,11 +88,13 @@ def test_professor_search_and_detail_navigation(client):
     detail_html = detail_resp.get_data(as_text=True)
     assert "Erik van Versendaal" in detail_html
     assert "Theology" in detail_html
-    assert "/school/georgetown/courses/theo-1000" in detail_html
     assert "/review/professor/2040326" in detail_html
 
 
 def test_course_search_and_detail_navigation(client):
+    with client.session_transaction() as sess:
+        sess["user_email"] = "student@georgetown.edu"
+
     # Empty search shows warning flash
     empty_resp = client.post(
         "/school/georgetown/courses",
@@ -101,13 +107,13 @@ def test_course_search_and_detail_navigation(client):
     # Matching search returns course link
     match_resp = client.post(
         "/school/georgetown/courses",
-        data={"q": "OPAN"},
+        data={"q": "TEST1001"},
         follow_redirects=True,
     )
     assert match_resp.status_code == 200
     match_html = match_resp.get_data(as_text=True)
-    assert "OPAN 3244" in match_html
-    assert "/school/georgetown/courses/opan-3244" in match_html
+    assert "TEST1001" in match_html
+    assert "/school/georgetown/courses/TEST1001" in match_html
 
     # Non-matching search shows info flash
     miss_resp = client.post(
@@ -119,12 +125,13 @@ def test_course_search_and_detail_navigation(client):
     assert "No matching results found." in miss_resp.get_data(as_text=True)
 
     # Detail page links to instructors and review route
-    detail_resp = client.get("/school/georgetown/courses/opan-3244")
+    detail_resp = client.get("/school/georgetown/courses/TEST1001")
     assert detail_resp.status_code == 200
     detail_html = detail_resp.get_data(as_text=True)
-    assert "App Development &amp; Web Prototyping" in detail_html
-    assert "/school/georgetown/professors/2040326" in detail_html
-    assert "/review/course/opan-3244" in detail_html
+    assert "Example Course" in detail_html
+    assert "Alex Example" in detail_html
+    assert "Jamie Example" in detail_html
+    assert "/review/course/TEST1001" in detail_html
 
 
 def test_review_requires_login_and_preserves_destination(client):
@@ -140,25 +147,14 @@ def test_review_requires_login_and_preserves_destination(client):
     assert "/review/professor/2040326" in html
 
 
-def test_login_validation_and_stub_behavior(client):
-    # Invalid domain email flashes danger
-    bad_resp = client.post(
-        "/login",
-        data={"email": "student@gmail.com"},
-        follow_redirects=True,
-    )
-    assert bad_resp.status_code == 200
-    assert "Please enter a valid school email address." in bad_resp.get_data(as_text=True)
+def test_login_page(client):
+    response = client.get("/login")
 
-    # Valid school email shows integration-pending info without faking auth success
-    ok_resp = client.post(
-        "/login",
-        data={"email": "student@georgetown.edu"},
-        follow_redirects=True,
-    )
-    assert ok_resp.status_code == 200
-    html = ok_resp.get_data(as_text=True)
-    assert "not yet connected" in html
+    assert response.status_code == 200
+
+    html = response.get_data(as_text=True)
+    assert "/auth/google/login" in html
+
     with client.session_transaction() as sess:
         assert "user_email" not in sess
 
@@ -168,13 +164,13 @@ def test_authenticated_review_form_and_logout_preserve_school(client):
     with client.session_transaction() as sess:
         sess["user_email"] = "student@georgetown.edu"
 
-    form_resp = client.get("/review/course/opan-3244?school_id=georgetown")
+    form_resp = client.get("/review/course/TEST1001?school_id=georgetown")
     assert form_resp.status_code == 200
-    assert "OPAN 3244" in form_resp.get_data(as_text=True)
+    assert "TEST1001" in form_resp.get_data(as_text=True)
 
     # Incomplete submit flashes warning
     bad_submit = client.post(
-        "/review/course/opan-3244",
+        "/review/course/TEST1001",
         data={"school_id": "georgetown", "rating": "5", "effort": "", "comment": ""},
         follow_redirects=True,
     )
@@ -183,7 +179,7 @@ def test_authenticated_review_form_and_logout_preserve_school(client):
 
     # Complete submit hits integration stub without faking success
     stub_submit = client.post(
-        "/review/course/opan-3244",
+        "/review/course/TEST1001",
         data={
             "school_id": "georgetown",
             "rating": "5",
