@@ -2,12 +2,8 @@
 
 from flask import Blueprint, flash, redirect, render_template, request, session, url_for
 
-from web_app.services import (
-    SAMPLE_COURSES,
-    get_course,
-    get_school,
-    search_courses,
-)
+from app.course_filter import (df, sem_time, calculate_course_average, course_professors, per_sem_course_average, data_table, plot_rating)
+from web_app.services import (COURSES, get_course, get_school, search_courses)
 
 course_routes = Blueprint("course_routes", __name__)
 
@@ -47,8 +43,12 @@ def course_search(school_id):
     else:
         query = ""
         searched = False
-        # Display temporary sample courses so users can explore course pages right away.
-        results = [c for c in SAMPLE_COURSES if c["school_id"] == school["school_id"]]
+
+        results = []
+
+        for course in COURSES:
+            if course["school_id"] == school["school_id"]:
+                results.append(course)
 
     return render_template(
         "courses.html",
@@ -69,14 +69,27 @@ def course_detail(school_id, course_id):
 
     session["school_id"] = school["school_id"]
 
-    # TODO: Integrate course rating lookup and reviews from app-body branch
     course = get_course(school["school_id"], course_id)
     if not course:
         flash("No matching results found.", "info")
-        return redirect(url_for("course_routes.course_search", school_id=school["school_id"]))
+        return redirect(
+            url_for("course_routes.course_search", school_id=school["school_id"])
+        )
+
+    # Assumes get_course() returns the code under "course_code", e.g. ACCT1101.
+    course_code = course["course_code"]
+
+    average = calculate_course_average(df, course_code)
+    professors = course_professors(df, course_code)
+    sem_average = per_sem_course_average(df, course_code, sem_time)
+
+    semester_table = data_table(sem_time, sem_average)
+    chart = plot_rating(
+        sem_time,
+        sem_average,
+        "Course Rating Over Semesters",
+        "Overall Course Rating"
+    )
 
     return render_template(
-        "course_detail.html",
-        school=school,
-        course=course,
-    )
+        "course_detail.html", school=school, course=course, average_rating=average, professors=professors, semester_rows=semester_table.to_dict("records"), chart_html=chart.to_html(full_html=False))
